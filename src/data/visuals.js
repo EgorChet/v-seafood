@@ -59,19 +59,19 @@ export function productKind(p) {
 export const brandVisuals = {
   avacha: {
     bg: 'photos/avacha-hero.webp',
-    accent: '#2f7fd1', logoBg: '#fff',
+    accent: '#2f7fd1', logoBg: 'transparent', shade: 'linear-gradient(90deg, #163851 40%, rgba(23,23,23,0) 70%)', pos: 'top center', posM: 'top center',
     tag: { ru: 'Солёная рыба · красная икра', en: 'Salted fish · red caviar' },
     cta: { ru: 'Смотреть продукцию', en: 'View products' },
   },
   korsakov: {
     bg: 'photos/caviar-dark.webp',
-    accent: '#b3262f', logoBg: '#fff',
+    accent: '#b3262f', logoBg: 'transparent', shade: 'linear-gradient(90deg, #1e2023 40%, rgba(23,23,23,0) 70%)', pos: 'top center', posM: '72% center',
     tag: { ru: 'Красная икра · премиум', en: 'Red caviar · premium' },
     cta: { ru: 'Смотреть продукцию', en: 'View products' },
   },
   'krasnoe-zoloto': {
     bg: 'photos/kz-salmon.webp',
-    accent: '#d9a441', logoBg: '#1d232c',
+    accent: '#d9a441', logoBg: 'transparent', shade: 'linear-gradient(90deg, rgba(0,0,0,.64) 40%, rgba(23,23,23,.31) 70%)', pos: 'center', posM: '88% center',
     tag: { ru: 'Красная рыба · премиум', en: 'Red fish · premium' },
     cta: { ru: 'Смотреть продукцию', en: 'View products' },
   },
@@ -121,20 +121,34 @@ export function brandSections(brand, items, loc) {
     const salted = by((p) => /слабосол/i.test(p.name))
     const dried = by((p) => /вялен|Палочки|Корюшк|Балык/i.test(p.name))
     const caviar = by((p) => productKind(p) === 'caviar' && !/вялен/i.test(p.name))
+    const fish = by((p) => !dried.includes(p) && !caviar.includes(p))
+    const g = (ru, e, fn, src) => ({ title: T(ru, e), items: src.filter(fn) })
     return [
       {
         id: 'salted', title: T('Солёная рыба', 'Salted fish'), img: 'photos/fish-teal.webp',
+        groups: [
+          g('Продукция из Форели', 'Trout products', (p) => /^Форель/.test(p.name), fish),
+          g('Продукция из Нерки', 'Sockeye products', (p) => /^Нерка/.test(p.name), fish),
+          g('Продукция из Горбуши', 'Pink salmon products', (p) => /^Горбуша/.test(p.name), fish),
+          g('Продукция из Кеты', 'Chum products', (p) => /^Кета/.test(p.name), fish),
+        ].filter((x) => x.items.length),
         text: T('Солёная рыба бренда «Авача» производится из свежего улова, добытого в чистых водах Дальнего Востока. Щадящие технологии обработки и традиционные рецепты позволяют сохранить натуральный вкус, нежную текстуру и всю пользу рыбы, чтобы каждая порция радовала своим качеством.', 'Avacha salted fish is made from fresh catch from the clean waters of the Far East. Gentle processing and traditional recipes preserve the natural taste, tender texture and all the benefits of the fish.'),
-        items: salted,
+        items: fish,
       },
       {
         id: 'dried', title: T('Вяленая продукция', 'Dried products'), img: 'photos/dried.webp',
         text: T('Вяленая продукция бренда «Авача» изготавливается из отборной рыбы, добытой в экологически чистых водах Камчатки. Традиционные методы вяления и минимальная обработка позволяют сохранить насыщенный вкус, плотную текстуру и полезные свойства рыбы, делая её идеальной закуской для истинных ценителей.', 'Avacha dried products are made from selected fish caught in the ecologically clean waters of Kamchatka. Traditional drying and minimal processing keep the rich taste, firm texture and natural benefits.'),
+        groups: [g('Линейка продукции', 'Product line', () => true, dried)],
         items: dried,
       },
       {
         id: 'caviar', title: T('Икорная продукция', 'Caviar products'), img: 'photos/jars.webp',
         text: T('Икра бренда «Авача» отличается исключительным качеством и природным вкусом благодаря традиционным методам сбора и особой технологии приготовления. Каждая баночка сохраняет нежную текстуру и богатый аромат, идеально дополняя блюда и делая любое застолье особенным.', 'Avacha caviar stands out for exceptional quality and natural taste thanks to traditional collection methods and a special recipe. Every jar keeps a delicate texture and rich aroma.'),
+        groups: [
+          g('Красная икра', 'Red caviar', (p) => /"Авача"/.test(p.name), caviar),
+          g('Структурированная икра', 'Structured caviar', (p) => /Структурированная|Имитированная/.test(p.name), caviar),
+          g('Икра частиковых рыб', 'Whitefish roe', (p) => /пробойная|сельди/.test(p.name), caviar),
+        ].filter((x) => x.items.length),
         items: caviar,
       },
     ]
@@ -174,7 +188,7 @@ export const brandStory = {
     h1: { ru: 'Продукция бренда Авача', en: 'Avacha brand products' },
     introTitle: { ru: 'Красная рыба', en: 'Red fish' },
     intro: { ru: 'Красная рыба сочетает в себе нежный вкус, уникальный состав витаминов и минералов, а также высокую питательную ценность. Этот деликатес богат белками, омега-3 жирными кислотами и антиоксидантами, которые способствуют укреплению здоровья и поддержанию красоты. Красная рыба идеально подходит как для повседневного рациона, так и для праздничных блюд.', en: 'Red fish combines a delicate taste, a unique set of vitamins and minerals and high nutritional value. Rich in protein, omega-3 fatty acids and antioxidants, it suits both everyday meals and festive dishes.' },
-    infoImg: 'products/avacha_brand3-min.webp',
+    infoImg: 'products/v_foto45-1.webp',
   },
   korsakov: {
     h1: { ru: 'Продукция бренда Корсаков', en: 'Korsakov brand products' },

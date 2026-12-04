@@ -23,6 +23,8 @@ const vis = computed(() => brandVisuals[brand.value.slug])
 const path = computed(() => (isEn.value ? `/en/products/${brand.value.slugEn}` : `/products/${brand.value.slug}`))
 const L = (ru, en) => (isEn.value ? en : ru)
 const isKors = computed(() => brand.value.slug === 'korsakov')
+const esc = (t) => t.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c])
+const accentLast = (t) => { const w = t.split(' '); return `${esc(w.slice(0, -1).join(' '))} <span class="accent">${esc(w[w.length - 1])}</span>` }
 const bandTitle = (s) => (isKors.value ? tx(story.value.bandTitle) : s.title)
 const bandText = (s) => (isKors.value ? tx(story.value.intro) : s.text)
 
@@ -40,21 +42,16 @@ useSeo({
 
 <template>
   <header class="vs-bhero">
-    <img class="vs-bhero__bg" :src="img(vis.bg)" :alt="tx(brand.name)" width="1600" height="900" fetchpriority="high" />
-    <span class="vs-bhero__shade" />
+    <img class="vs-bhero__bg" :src="img(vis.bg)" :style="{ '--pos': vis.pos, '--pos-m': vis.posM }" :alt="tx(brand.name)" width="1600" height="900" fetchpriority="high" />
+    <span class="vs-bhero__shade" :style="{ backgroundImage: vis.shade }" />
+    <span class="vs-bhero__top" />
     <div class="container vs-bhero__in">
-      <img class="vs-bhero__logo" :style="{ background: vis.logoBg }" :src="img(brand.logo)" :alt="tx(brand.name)" width="160" height="120" />
-      <p class="eyebrow">{{ tx(vis.tag) }}</p>
+      <img class="vs-bhero__logo" :src="img(brand.logo)" :alt="tx(brand.name)" width="160" height="120" />
       <h1>{{ tx(story.h1).split(' ').slice(0, -1).join(' ') }} <span class="accent">{{ tx(story.h1).split(' ').slice(-1)[0] }}</span></h1>
-      <p class="vs-bhero__lead">{{ tx(brand.blurb) }}</p>
       <div class="hero__cta">
         <a class="btn js-primary-cta" href="#lead">{{ ui.ctaOffer }}</a>
         <a class="btn btn--ghost" href="#catalog">{{ L('Смотреть линейку', 'View the range') }}</a>
       </div>
-      <ul class="vs-bhero__facts">
-        <li><b>{{ items.length }}</b> {{ L('позиций', 'products') }}</li>
-        <li v-for="s in sections" :key="s.id"><a :href="`#${s.id}`">{{ s.title }}</a></li>
-      </ul>
     </div>
   </header>
 
@@ -74,27 +71,28 @@ useSeo({
           </div>
         </div>
       </div>
-      <figure class="vs-intro__pic"><img :src="img(story.infoImg)" :alt="tx(brand.name)" width="900" height="600" loading="lazy" /></figure>
+      <figure class="vs-intro__pic" :class="{ 'vs-intro__pic--free': brand.slug === 'avacha' }"><img :src="img(story.infoImg)" :alt="tx(brand.name)" width="900" height="600" loading="lazy" /></figure>
     </div>
   </section>
 
   <template v-for="(s, si) in sections" :key="s.id">
-    <section :id="s.id" class="vs-band">
+    <section :id="s.id" class="vs-band" :class="{ 'vs-band--flat': s.groups }">
       <img class="vs-band__bg" :src="img(s.img)" :alt="s.title" width="1600" height="900" loading="lazy" />
       <span class="vs-band__shade" />
       <div class="container vs-band__in" v-reveal>
-        <p class="eyebrow">{{ L('Линейка продукции', 'Product line') }}</p>
         <h2><span class="accent">{{ bandTitle(s).split(' ')[0] }}</span> {{ bandTitle(s).split(' ').slice(1).join(' ') }}</h2>
         <p class="vs-band__text">{{ bandText(s) }}</p>
-        <a class="btn" href="#lead">{{ ui.ctaPrice }}</a>
       </div>
     </section>
-    <section class="section vs-lineup">
+    <section class="section vs-lineup" :class="{ 'vs-lineup--titled': s.groups }">
       <div v-if="si === 0" id="catalog" class="vs-anchor" />
       <div class="container">
-        <div class="vs-pgrid vs-pgrid--top">
-          <ProductCard v-for="(p, i) in s.items" :key="p.name + p.weight" :p="p" v-reveal="(i % 4) * 50" />
-        </div>
+        <template v-for="(g, gi) in (s.groups || [{ items: s.items }])" :key="gi">
+          <h3 v-if="g.title" class="vs-gtitle" v-reveal><span v-html="accentLast(g.title)" /></h3>
+          <div class="vs-pgrid" :class="{ 'vs-pgrid--top': !g.title }">
+            <ProductCard v-for="(p, i) in g.items" :key="p.name + p.weight" :p="p" v-reveal="(i % 4) * 50" />
+          </div>
+        </template>
       </div>
     </section>
   </template>

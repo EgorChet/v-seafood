@@ -13,7 +13,8 @@ const { menu, ui, homeTo, otherLangTo, site, companyName, address, isEn } = useL
 /** Home keeps a transparent header over the dark video hero until the user scrolls. */
 const isHome = computed(() => {
   const p = route.path.replace(/\/$/, '') || '/'
-  return p === '/' || p === '/en'
+  // brand pages open with a full-screen photo hero, header floats over it like on the original
+  return p === '/' || p === '/en' || /^(\/en)?\/products\/[^/]+$/.test(p)
 })
 
 /** Solid bar: always on inner pages; on home after a short scroll; also while menu is open. */
