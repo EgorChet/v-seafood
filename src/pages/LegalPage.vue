@@ -21,13 +21,12 @@ useSeo({
 </script>
 
 <template>
-  <header class="page-hero has-img vs-phero">
-    <div class="page-hero__img" aria-hidden="true"><img :src="img('photos/sunset-beach.webp')" alt="" width="1600" height="900" fetchpriority="high" /></div>
-    <div class="container" style="max-width: 760px">
-      <h1>{{ page.h1 }}</h1>
-    </div>
+  <header class="vs-ph">
+    <img class="vs-ph__bg" :src="img('career/hero.webp')" alt="" width="1920" height="600" fetchpriority="high" />
+    <span class="vs-ph__shade" />
+    <div class="container vs-wide"><h1>{{ page.h1 }}</h1></div>
   </header>
-  <section class="section" style="padding-top: 0">
+  <section class="section vs-post">
     <div class="container" style="max-width: 760px" v-reveal>
       <template v-if="isEn">
         <p>This Privacy Policy describes how {{ site.legalName }} (“we”) processes personal data collected via {{ site.name.en }} website forms.</p>
