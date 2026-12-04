@@ -18,11 +18,10 @@ useSeo({
 </script>
 
 <template>
-  <header class="page-hero has-img vs-phero">
-    <div class="page-hero__img" aria-hidden="true"><img :src="img('photos/sea-sky.webp')" alt="" width="1600" height="900" fetchpriority="high" /></div>
-    <div class="container">
-      <h1>{{ page.h1 }}</h1>
-    </div>
+  <header class="vs-ph">
+    <img class="vs-ph__bg" :src="img('career/hero.webp')" alt="" width="1920" height="600" fetchpriority="high" />
+    <span class="vs-ph__shade" />
+    <div class="container vs-wide"><h1>{{ page.h1 }}</h1></div>
   </header>
   <section class="section" style="padding-top: 0">
     <div class="container vs-press">

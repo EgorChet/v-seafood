@@ -1166,3 +1166,25 @@ a:hover > .pc, .pc:hover { transform: translateY(-4px); }
 .vs-ccta__slogan { color: var(--accent) !important; font-size: clamp(1.2rem, 2vw, 1.6rem); font-weight: 600; margin-top: 1.5rem !important; }
 .vs-badge text { font-size: 12.5px; letter-spacing: 0; }
 .vs-cprice__in > div:first-child { max-width: 760px; }
+
+/* ===== Contacts / press ===== */
+.vs-contacts { padding-top: clamp(2rem, 5vw, 3.5rem); }
+.vs-ccard { background: #fff; border-radius: 20px; padding: clamp(1.25rem, 3.5vw, 2.5rem); display: grid; gap: 2rem; box-shadow: 0 14px 44px -26px rgba(8, 10, 14, 0.3); }
+@media (min-width: 900px) { .vs-ccard { grid-template-columns: 1fr 1fr; gap: 0; } .vs-ccard__info { padding-right: 3rem; border-right: 2px solid #f0b894; } .vs-ccard__form { padding-left: 3rem; } }
+.vs-ccard h3 { font-family: var(--font); font-weight: 700; font-size: clamp(1.4rem, 2.2vw, 1.8rem); margin: 0 0 0.5rem; color: var(--text); }
+.vs-ccard__row { display: grid; gap: 1rem 2rem; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); margin-bottom: 1.25rem; }
+.vs-ccard__info > a, .vs-ccard__row a { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.3rem; color: var(--text-dim); font-size: clamp(1rem, 1.3vw, 1.1rem); }
+.vs-ccard__info a .line-icon, .vs-ccard__addr .line-icon { color: var(--accent); flex: none; }
+.vs-ccard__info a:hover { color: var(--accent); }
+.vs-ccard__info small { color: var(--text-dim); opacity: 0.8; }
+.vs-ccard__addr { display: flex; gap: 0.6rem; align-items: flex-start; margin: 0 0 1rem; color: var(--text-dim); font-size: clamp(1rem, 1.3vw, 1.1rem); }
+.vs-ccard__info h3:not(:first-child) { margin-top: 1.4rem; }
+.vs-ccard__form h2, .vs-ccard__form h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); }
+.vs-press { padding-top: clamp(1.5rem, 4vw, 3rem); }
+.vs-ph__date { margin: 0 0 0.5rem; color: rgba(255, 255, 255, 0.85); font-size: 0.95rem; }
+.vs-ph h1.vs-ph__h1--post { font-size: clamp(1.8rem, 4.2vw, 3.2rem); max-width: 22ch; }
+.vs-post { padding-top: clamp(2rem, 5vw, 3.5rem); }
+.vs-post__pic { width: 100%; height: auto; border-radius: 18px; margin-bottom: 1.5rem; }
+.vs-post p { color: var(--text-dim); font-size: clamp(1rem, 1.25vw, 1.1rem); line-height: 1.7; margin: 0 0 1.1rem; }
+.vs-post__h { font-family: var(--font); font-weight: 700; font-size: clamp(1.4rem, 2.4vw, 1.9rem); margin: 1.8rem 0 0.6rem; color: var(--text); }
+.vs-post .btn { margin-top: 1rem; }

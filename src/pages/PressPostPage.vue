@@ -26,18 +26,22 @@ useSeo({
 
 <template>
   <article>
-    <header class="page-hero has-img vs-phero">
-    <div class="page-hero__img" aria-hidden="true"><img :src="img('photos/dusk-boat.webp')" alt="" width="1600" height="900" fetchpriority="high" /></div>
-    <div class="container" style="max-width: 760px">
-        <p class="eyebrow">{{ post.date }}</p>
-        <h1>{{ t(post.title, locale) }}</h1>
+    <header class="vs-ph">
+      <img class="vs-ph__bg" :src="img('career/hero.webp')" alt="" width="1920" height="600" fetchpriority="high" />
+      <span class="vs-ph__shade" />
+      <div class="container vs-wide">
+        <p class="vs-ph__date">{{ post.date }}</p>
+        <h1 class="vs-ph__h1--post">{{ t(post.title, locale) }}</h1>
       </div>
     </header>
-    <section class="section" style="padding-top: 0">
-      <div class="container" style="max-width: 760px">
-        <img :src="img(post.image)" :alt="t(post.title, locale)" width="1200" height="750" style="border-radius: var(--radius); margin-bottom: 1.5rem" />
-        <p v-for="(para, i) in t(post.body, locale)" :key="i">{{ para }}</p>
-        <router-link class="btn btn--ghost" :to="isEn ? '/en/press' : '/press'">← {{ ui.ctaMore }}</router-link>
+    <section class="section vs-post">
+      <div class="container" style="max-width: 860px">
+        <img :src="img(post.image)" :alt="t(post.title, locale)" width="1200" height="675" class="vs-post__pic" />
+        <template v-for="(para, i) in t(post.body, locale)" :key="i">
+          <h2 v-if="para.startsWith('## ')" class="vs-post__h">{{ para.slice(3) }}</h2>
+          <p v-else>{{ para }}</p>
+        </template>
+        <router-link class="btn" :to="isEn ? '/en/press' : '/press'">← {{ ui.ctaMore }}</router-link>
       </div>
     </section>
   </article>
