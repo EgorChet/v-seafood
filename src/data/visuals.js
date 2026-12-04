@@ -172,16 +172,20 @@ export function brandSections(brand, items, loc) {
 export const brandStory = {
   avacha: {
     h1: { ru: 'Продукция бренда Авача', en: 'Avacha brand products' },
+    introTitle: { ru: 'Красная рыба', en: 'Red fish' },
     intro: { ru: 'Красная рыба сочетает в себе нежный вкус, уникальный состав витаминов и минералов, а также высокую питательную ценность. Этот деликатес богат белками, омега-3 жирными кислотами и антиоксидантами, которые способствуют укреплению здоровья и поддержанию красоты. Красная рыба идеально подходит как для повседневного рациона, так и для праздничных блюд.', en: 'Red fish combines a delicate taste, a unique set of vitamins and minerals and high nutritional value. Rich in protein, omega-3 fatty acids and antioxidants, it suits both everyday meals and festive dishes.' },
     infoImg: 'products/avacha_brand3-min.webp',
   },
   korsakov: {
     h1: { ru: 'Продукция бренда Корсаков', en: 'Korsakov brand products' },
+    introTitle: { ru: 'Красная икра', en: 'Red caviar' },
+    bandTitle: { ru: 'Корсаков — премиальная красная икра', en: 'Korsakov — premium red caviar' },
     intro: { ru: 'Бренд «Корсаков» — это красная икра премиум-класса для истинных ценителей. Мы отбираем только лучшие икринки, чтобы гарантировать богатый вкус, идеальную текстуру и высочайшее качество. Каждая баночка «Корсакова» станет украшением вашего стола и подарит незабываемые впечатления.', en: 'Korsakov is premium-class red caviar for true connoisseurs. We select only the best eggs to guarantee rich taste, perfect texture and the highest quality.' },
     infoImg: 'products/v_red_caviar-1.webp',
   },
   'krasnoe-zoloto': {
     h1: { ru: 'Продукция бренда Красное Золото', en: 'Red Gold brand products' },
+    introTitle: { ru: 'Премиальный стандарт качества', en: 'Premium quality standard' },
     intro: { ru: 'Красное Золото — это продукция эталонного качества, которая проходит усиленный контроль с участием ведущих специалистов. В производстве используется только отборное сырьё, современные технологии обработки и строгие стандарты качества. Для выпуска продукции компания «Виктория» сотрудничает с ведущими добывающими предприятиями Камчатки.', en: 'Red Gold is reference-quality produce under enhanced control by leading specialists. Only selected raw materials, modern processing technology and strict standards are used. Victoria works with the leading Kamchatka fishing companies.' },
     infoImg: 'products/ryba_kz_1-min.webp',
   },

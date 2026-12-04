@@ -22,6 +22,9 @@ const story = computed(() => brandStory[brand.value.slug])
 const vis = computed(() => brandVisuals[brand.value.slug])
 const path = computed(() => (isEn.value ? `/en/products/${brand.value.slugEn}` : `/products/${brand.value.slug}`))
 const L = (ru, en) => (isEn.value ? en : ru)
+const isKors = computed(() => brand.value.slug === 'korsakov')
+const bandTitle = (s) => (isKors.value ? tx(story.value.bandTitle) : s.title)
+const bandText = (s) => (isKors.value ? tx(story.value.intro) : s.text)
 
 useSeo({
   title: `${t(brand.value.name, locale.value)} — ${isEn.value ? 'Victoria' : 'Виктория'}`,
@@ -59,8 +62,11 @@ useSeo({
     <div class="container vs-split" v-reveal>
       <div>
         <p class="eyebrow">{{ tx(brand.name) }}</p>
-        <h2>{{ tx(brand.title) }}</h2>
-        <p>{{ tx(story.intro) }}</p>
+        <h2>{{ tx(story.introTitle) }}</h2>
+        <p>{{ isKors ? sections[0].text : tx(story.intro) }}</p>
+        <dl v-if="isKors && sections[0].facts" class="vs-facts">
+          <div v-for="f in sections[0].facts" :key="f.k"><dt>{{ f.k }}</dt><dd>{{ f.v }}</dd></div>
+        </dl>
         <div v-if="brand.slug === 'krasnoe-zoloto'" class="vs-producers">
           <h3>{{ L('Наши поставщики сырья на Камчатке', 'Our raw material suppliers in Kamchatka') }}</h3>
           <div class="partners">
@@ -78,11 +84,8 @@ useSeo({
       <span class="vs-band__shade" />
       <div class="container vs-band__in" v-reveal>
         <p class="eyebrow">{{ L('Линейка продукции', 'Product line') }}</p>
-        <h2><span class="accent">{{ s.title.split(' ')[0] }}</span> {{ s.title.split(' ').slice(1).join(' ') }}</h2>
-        <p class="vs-band__text">{{ s.text }}</p>
-        <dl v-if="s.facts" class="vs-facts vs-facts--dark">
-          <div v-for="f in s.facts" :key="f.k"><dt>{{ f.k }}</dt><dd>{{ f.v }}</dd></div>
-        </dl>
+        <h2><span class="accent">{{ bandTitle(s).split(' ')[0] }}</span> {{ bandTitle(s).split(' ').slice(1).join(' ') }}</h2>
+        <p class="vs-band__text">{{ bandText(s) }}</p>
         <a class="btn" href="#lead">{{ ui.ctaPrice }}</a>
       </div>
     </section>
@@ -96,8 +99,9 @@ useSeo({
     </section>
   </template>
 
-  <section id="lead" class="section section--dark">
-    <div class="container" style="max-width: 640px" v-reveal>
+  <section id="lead" class="section section--dark vs-formband">
+    <img class="vs-formband__bg" :src="img('photos/price-bg.webp')" alt="" width="1920" height="849" loading="lazy" />
+    <div class="container" style="max-width: 640px; position: relative" v-reveal>
       <LeadForm :source="`brand-${brand.slug}`" :title="L('Получите актуальный прайс-лист и каталог', 'Get the current price list and catalogue')" with-email with-city />
     </div>
   </section>
