@@ -1,24 +1,45 @@
 <script setup>
-import { ref, onMounted, onBeforeUnmount, watch } from 'vue'
+import { ref, computed, onMounted, onBeforeUnmount, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import SocialIcon from './SocialIcon.vue'
 import { img } from '../data/site.js'
 import { useLocale } from '../composables/useLocale.js'
 
-const solid = ref(false)
+const scrolled = ref(false)
 const open = ref(false)
 const route = useRoute()
-const { menu, ui, homeTo, otherLangTo, site, companyName, address } = useLocale()
+const { menu, ui, homeTo, otherLangTo, site, companyName, address, isEn } = useLocale()
 
-const onScroll = () => (solid.value = window.scrollY > 24)
+/** Home keeps a transparent header over the dark video hero until the user scrolls. */
+const isHome = computed(() => {
+  const p = route.path.replace(/\/$/, '') || '/'
+  return p === '/' || p === '/en'
+})
+
+/** Solid bar: always on inner pages; on home after a short scroll; also while menu is open. */
+const solid = computed(() => open.value || !isHome.value || scrolled.value)
+
+const onScroll = () => {
+  scrolled.value = window.scrollY > 16
+}
+const onKey = (e) => {
+  if (e.key === 'Escape') open.value = false
+}
 onMounted(() => {
   onScroll()
   window.addEventListener('scroll', onScroll, { passive: true })
+  window.addEventListener('keydown', onKey)
 })
-onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
+onBeforeUnmount(() => {
+  window.removeEventListener('scroll', onScroll)
+  window.removeEventListener('keydown', onKey)
+})
 watch(
   () => route.fullPath,
-  () => (open.value = false),
+  () => {
+    open.value = false
+    onScroll()
+  },
 )
 watch(open, (v) => {
   if (typeof document !== 'undefined') document.body.style.overflow = v ? 'hidden' : ''
@@ -26,15 +47,22 @@ watch(open, (v) => {
 </script>
 
 <template>
-  <header class="site-header" :class="{ 'is-solid': solid, 'is-open': open }">
+  <header class="site-header" :class="{ 'is-solid': solid, 'is-open': open, 'is-home': isHome }">
     <div class="container">
-      <div class="header-actions" style="justify-content: flex-start">
+      <div class="header-actions header-actions--start">
         <a class="header-phone" :href="`tel:${site.phones.sales[0].href}`" data-track="phone_click">
           {{ site.phones.sales[0].label }}
         </a>
       </div>
       <router-link class="logo" :to="homeTo" :aria-label="`${companyName} — ${ui.home}`">
-        <img :src="img('logo-white.webp')" :alt="companyName" width="156" height="137" />
+        <!-- Opaque dark bar uses white logo; only transparent home-top needs white over video -->
+        <img
+          class="logo__img logo__img--light"
+          :src="img('logo-white.webp')"
+          :alt="companyName"
+          width="180"
+          height="158"
+        />
       </router-link>
       <div class="header-actions">
         <nav class="nav" aria-label="Main">
@@ -50,15 +78,24 @@ watch(open, (v) => {
           </template>
         </nav>
         <router-link class="lang-switch" :to="otherLangTo">{{ ui.lang }}</router-link>
-        <button class="burger" :aria-expanded="open" :aria-label="ui.home === 'Home' ? 'Menu' : 'Меню'" @click="open = !open">
+        <button
+          class="burger"
+          :aria-expanded="open"
+          :aria-label="isEn ? 'Menu' : 'Меню'"
+          @click="open = !open"
+        >
           <span /><span /><span />
         </button>
       </div>
     </div>
   </header>
 
-  <div class="mobile-menu" :class="{ 'is-open': open }">
-    <nav class="mm__links" :aria-label="ui.home === 'Home' ? 'Mobile menu' : 'Мобильное меню'">
+  <div
+    class="mobile-menu"
+    :class="{ 'is-open': open }"
+    @click.self="open = false"
+  >
+    <nav class="mm__links" :aria-label="isEn ? 'Mobile menu' : 'Мобильное меню'">
       <template v-for="n in menu" :key="n.to">
         <router-link :to="n.to">{{ n.label }}</router-link>
         <div v-if="n.children" class="mm__sub">
