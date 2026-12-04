@@ -14,7 +14,7 @@ const { menu, ui, homeTo, otherLangTo, site, companyName, address, isEn } = useL
 const isHome = computed(() => {
   const p = route.path.replace(/\/$/, '') || '/'
   // brand pages open with a full-screen photo hero, header floats over it like on the original
-  return p === '/' || p === '/en' || /^(\/en)?\/products\/[^/]+$/.test(p) || /^(\/en)?\/(career)$/.test(p)
+  return p === '/' || p === '/en' || /^(\/en)?\/products\/[^/]+$/.test(p) || /^(\/en)?\/(career|about)$/.test(p)
 })
 
 /** Solid bar: always on inner pages; on home after a short scroll; also while menu is open. */
