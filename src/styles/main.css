@@ -1235,3 +1235,12 @@ a:hover > .pc, .pc:hover { transform: translateY(-4px); }
 .brand-krasnoe-zoloto .vs-formband .accent { color: var(--gold) !important; }
 .brand-krasnoe-zoloto .vs-producers h3 { color: #fff; }
 .brand-krasnoe-zoloto .vs-producers .partners__item { background: #fff; }
+
+/* sans headings in forms / press cards like on the original (Manrope everywhere) */
+.lead h2, .lead h3, .vs-post h3, .vs-post h2, .vs-cprice h2, .vs-formband h2 { font-family: var(--font); font-weight: 800; }
+@media (max-width: 899px) {
+  /* rotating badge no longer floats over the stat tiles: small, tucked at the end of the hero */
+  .vs-badge { width: 96px; margin: 1rem 0 0.25rem; align-self: flex-start; }
+  .vs-badge svg { display: none; }
+  .vs-badge span { width: 100%; font-size: 0.62rem; }
+}
