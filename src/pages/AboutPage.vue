@@ -1,23 +1,21 @@
 <script setup>
-import { computed, ref } from 'vue'
+import { computed } from 'vue'
 import { img } from '../data/site.js'
 import { content } from '../data/content.js'
 import { aboutContent } from '../data/about.js'
 import { useLocale } from '../composables/useLocale.js'
 import { useSeo } from '../composables/useSeo.js'
 import CountUp from '../components/CountUp.vue'
+import JourneySlider from '../components/JourneySlider.vue'
 import VideoPoster from '../components/VideoPoster.vue'
 
 const { locale, isEn } = useLocale()
 const page = computed(() => content.pages.about[locale.value])
 const c = computed(() => aboutContent[locale.value])
 const path = isEn.value ? '/en/about' : '/about'
-const slide = ref(0)
-const go = (d) => { slide.value = (slide.value + d + c.value.slides.length) % c.value.slides.length }
 const accentLast = (t) => { const w = t.split(' '); return { a: w.slice(0, -1).join(' '), b: w[w.length - 1] } }
 const accentFirst = (t) => { const w = t.split(' '); return { a: w[0], b: w.slice(1).join(' ') } }
 const mid = (t) => { const w = t.split(' '); return { a: w[0], b: w.slice(1, 3).join(' '), c: w.slice(3).join(' ') } }
-const num = (i) => String(i + 1).padStart(2, '0')
 
 useSeo({
   title: page.value.title,
@@ -62,19 +60,7 @@ useSeo({
   <section class="section vs-journey">
     <div class="container vs-wide">
       <h2 v-reveal>{{ mid(c.journeyTitle).a }} <span class="accent">{{ mid(c.journeyTitle).b }}</span> {{ mid(c.journeyTitle).c }}</h2>
-      <div class="vs-slider" v-reveal>
-        <div class="vs-slider__track" :style="{ transform: `translateX(-${slide * 100}%)` }">
-          <article v-for="(s, i) in c.slides" :key="s.t" class="vs-slide" :aria-hidden="i !== slide">
-            <div class="vs-slide__text"><h3>{{ s.t }}</h3><p>{{ s.d }}</p></div>
-            <img :src="img(s.img)" :alt="s.t" width="600" height="600" loading="lazy" />
-          </article>
-        </div>
-        <div class="vs-slider__bar"><span>{{ num(slide) }}</span><i><b :style="{ width: ((slide + 1) / c.slides.length) * 100 + '%' }" /></i><span>{{ num(c.slides.length - 1) }}</span></div>
-      </div>
-      <div class="vs-slider__nav">
-        <button type="button" aria-label="←" @click="go(-1)">←</button>
-        <button type="button" aria-label="→" @click="go(1)">→</button>
-      </div>
+      <JourneySlider :slides="c.slides" />
     </div>
   </section>
 

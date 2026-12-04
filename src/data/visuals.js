@@ -87,14 +87,14 @@ export const qualityTiles = [
 
 export const fishCards = {
   ru: [
-    { name: 'Форель', whole: 'products/forel.webp', cut: 'products/forel2-1.webp', taste: 'Нежный, мягкий, с лёгкой сладостью. Часто считается деликатесной и универсальной.', color: 'Розово-оранжевый, равномерный. Может быть ярким, особенно у выращенной в условиях фермы.', structure: 'Нежная, маслянистая, с высокой жирностью. Легко разделяется на волокна.' },
-    { name: 'Нерка', whole: 'products/nerka2.webp', cut: 'products/nerka_lomtiki100.webp', taste: 'Яркий, насыщенный, с выраженными рыбными нотами. Один из самых ароматных видов.', color: 'Глубокий красно-оранжевый, насыщенный и очень яркий.', structure: 'Плотная, упругая, менее жирная, чем у форели и кеты.' },
-    { name: 'Кета', whole: 'products/keta.webp', cut: 'products/keta2.webp', taste: 'Мягкий и сбалансированный, с лёгкой сладостью. Менее жирная, чем нерка.', color: 'Светло-розовая, бледнее, чем у нерки.', structure: 'Плотная, сочная, с хорошей волокнистостью.' },
-    { name: 'Горбуша', whole: 'products/gorbusha4-1.webp', cut: 'products/gorbusha2-1.webp', taste: 'Нежный и мягкий, с лёгкими сладкими нотами. Самая нейтральная из лососёвых.', color: 'Светло-розовая, нежная.', structure: 'Нежная, мягкая, менее жирная. Хорошо подходит для лёгких блюд.' },
+    { name: 'Форель', whole: 'products/forel.webp', cut: 'products/forel2-1.webp', taste: 'Нежный, мягкий, с лёгкой сладостью. Часто считается деликатесной и универсальной.', color: 'Розово-оранжевый, равномерный. Может быть ярким, особенно у выращенной на ферме.', structure: 'Нежная, маслянистая, с высокой жирностью. Легко разделяется на волокна.' },
+    { name: 'Нерка', whole: 'products/sockeye_salmon-1.webp', cut: 'products/nerka2.webp', taste: 'Яркий, насыщенный, с выраженными рыбными нотками. Один из самых ароматных видов.', color: 'Глубокий красно-оранжевый, насыщенный и яркий. Отличительный и очень выразительный.', structure: 'Плотная, мясистая, с выраженной текстурой. Наименее жирная, но очень сочная при готовке.' },
+    { name: 'Кета', whole: 'products/keta.webp', cut: 'products/keta2.webp', taste: 'Умеренно насыщенный, мягкий, с легкой \"морской\" ноткой. Менее жирная, чем форель.', color: 'Светло-оранжевый, более пастельный, чем у форели и нерки.', structure: 'Средней плотности, более сухая по сравнению с форелью. Легко разделяется на крупные куски.' },
+    { name: 'Горбуша', whole: 'products/gorbusha4-1.webp', cut: 'products/gorbusha2-1.webp', taste: 'Менее насыщенный, чем у других видов. Иногда может быть суховатым.', color: 'Светло-розовый, иногда ближе к белесому. Наименее яркая среди перечисленных рыб.', structure: 'Мясо суховатое, менее жирное, чем у других видов. Может показаться плотным.' },
   ],
   en: [
     { name: 'Trout', whole: 'products/forel.webp', cut: 'products/forel2-1.webp', taste: 'Delicate, mild, with a slight sweetness. Often considered a delicacy and very versatile.', color: 'Pink-orange, uniform. Can be bright, especially in farm-raised fish.', structure: 'Tender and buttery, high in fat. Separates easily into fibers.' },
-    { name: 'Sockeye salmon', whole: 'products/nerka2.webp', cut: 'products/nerka_lomtiki100.webp', taste: 'Bright, rich, with pronounced fishy notes. One of the most aromatic species.', color: 'Deep red-orange, rich and very vibrant.', structure: 'Dense and elastic, leaner than trout and chum.' },
+    { name: 'Sockeye salmon', whole: 'products/sockeye_salmon-1.webp', cut: 'products/nerka2.webp', taste: 'Bright, rich, with pronounced fishy notes. One of the most aromatic species.', color: 'Deep red-orange, rich and very vibrant.', structure: 'Dense and elastic, leaner than trout and chum.' },
     { name: 'Chum salmon', whole: 'products/keta.webp', cut: 'products/keta2.webp', taste: 'Soft and balanced, with light sweetness. Leaner than sockeye.', color: 'Light pink, paler than sockeye.', structure: 'Firm, juicy, with good fibrousness.' },
     { name: 'Pink salmon', whole: 'products/gorbusha4-1.webp', cut: 'products/gorbusha2-1.webp', taste: 'Delicate and mild with light sweet notes. The most neutral of the salmons.', color: 'Light pink, gentle.', structure: 'Tender and soft, lower in fat. Great for light dishes.' },
   ],
@@ -202,5 +202,28 @@ export const brandStory = {
     introTitle: { ru: 'Премиальный стандарт качества', en: 'Premium quality standard' },
     intro: { ru: 'Красное Золото — это продукция эталонного качества, которая проходит усиленный контроль с участием ведущих специалистов. В производстве используется только отборное сырьё, современные технологии обработки и строгие стандарты качества. Для выпуска продукции компания «Виктория» сотрудничает с ведущими добывающими предприятиями Камчатки.', en: 'Red Gold is reference-quality produce under enhanced control by leading specialists. Only selected raw materials, modern processing technology and strict standards are used. Victoria works with the leading Kamchatka fishing companies.' },
     infoImg: 'products/ryba_kz_1-min.webp',
+  },
+}
+
+// Тексты блока «Наши бренды» на странице «Продукция» (по оригиналу)
+export const brandsIntro = {
+  title: { ru: 'Наши бренды', en: 'Our brands' },
+  text: {
+    ru: 'Компания «Виктория» представляет три уникальных бренда — «Авача», «Корсаков» и «Красное Золото», каждый из которых создан для того, чтобы дарить вам лучшие морские деликатесы. Мы тщательно следим за качеством нашей продукции, чтобы каждый продукт соответствовал самым высоким стандартам.',
+    en: 'Victoria presents three unique brands — Avacha, Korsakov and Red Gold, each created to give you the best seafood delicacies. We carefully monitor the quality of our products so that every product meets the highest standards.',
+  },
+  bands: {
+    avacha: {
+      title: { ru: 'Авача — настоящие морепродукты', en: 'Avacha — real seafood' },
+      text: { ru: 'Под брендом «Авача» мы производим широкий ассортимент натуральных морепродуктов. Это идеальный выбор для тех, кто ценит качество, свежесть и богатый вкус. «Авача» сочетает традиционные рецепты и современные технологии, чтобы каждый продукт приносил удовольствие.', en: 'Under the Avacha brand we produce a wide range of natural seafood. It is the ideal choice for those who value quality, freshness and rich taste. Avacha combines traditional recipes and modern technology so that every product brings pleasure.' },
+    },
+    korsakov: {
+      title: { ru: 'Корсаков — премиальная красная икра', en: 'Korsakov — premium red caviar' },
+      text: { ru: '«Корсаков» — это бренд, специализирующийся на красной икре премиум-класса. Мы отбираем только лучшие икринки, чтобы гарантировать уникальный вкус, качество и свежесть, для истинных ценителей роскошных деликатесов.', en: 'Korsakov is a brand specialising in premium red caviar. We select only the best eggs to guarantee unique taste, quality and freshness for true connoisseurs of luxury delicacies.' },
+    },
+    'krasnoe-zoloto': {
+      title: { ru: 'Красное Золото — премиальная красная рыба', en: 'Red Gold — premium red fish' },
+      text: { ru: '«Красное Золото» — это премиальная линейка продукции из отборной красной рыбы лососевых пород. Под этим брендом мы предлагаем слабосолёную и рыбу холодного копчения, изготовленную по традиционным рецептам с использованием щадящих технологий.', en: 'Red Gold is a premium line made from selected red salmon fish. Under this brand we offer lightly salted and cold-smoked fish made to traditional recipes using gentle technologies.' },
+    },
   },
 }
