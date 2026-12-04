@@ -933,3 +933,10 @@ a:hover > .pc, .pc:hover { transform: translateY(-4px); }
 .tile h3 { color: var(--text); }
 .vs-map { margin-top: 1.5rem; min-height: 320px; border-radius: 20px; overflow: hidden; background: #dfe3ea; box-shadow: var(--shadow); }
 .vs-phero h1 { max-width: 20ch; }
+.vs-press { display: grid; gap: 1.25rem; }
+.vs-press .card { display: grid; background: #fff; }
+@media (min-width: 800px) { .vs-press .card:first-child { grid-template-columns: 1.1fr 1fr; } .vs-press .card:first-child .card__media { aspect-ratio: auto; min-height: 320px; } .vs-press .card:first-child .card__body { align-self: center; padding: 2rem; } .vs-press .card:first-child h3 { font-size: 1.7rem; } }
+.card { transform: none; }
+.card__body h3 { color: var(--text); }
+.card__body p { color: var(--text-dim); }
+.page-hero + .section { padding-top: clamp(2rem, 5vw, 3.25rem) !important; }

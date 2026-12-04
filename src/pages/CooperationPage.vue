@@ -20,7 +20,8 @@ useSeo({
 </script>
 
 <template>
-  <header class="page-hero">
+  <header class="page-hero has-img vs-phero">
+    <div class="page-hero__img" aria-hidden="true"><img :src="img('photos/production.webp')" alt="" width="1600" height="900" fetchpriority="high" /></div>
     <div class="container">
       <p class="eyebrow">B2B</p>
       <h1>{{ page.h1 }}</h1>

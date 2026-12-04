@@ -18,13 +18,14 @@ useSeo({
 </script>
 
 <template>
-  <header class="page-hero">
+  <header class="page-hero has-img vs-phero">
+    <div class="page-hero__img" aria-hidden="true"><img :src="img('photos/sea-sky.webp')" alt="" width="1600" height="900" fetchpriority="high" /></div>
     <div class="container">
       <h1>{{ page.h1 }}</h1>
     </div>
   </header>
   <section class="section" style="padding-top: 0">
-    <div class="container grid-3">
+    <div class="container vs-press">
       <router-link
         v-for="(post, i) in content.press"
         :key="post.slug"

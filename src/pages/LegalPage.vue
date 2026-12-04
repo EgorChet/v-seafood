@@ -1,4 +1,5 @@
 <script setup>
+import { img } from '../data/site.js'
 import { computed } from 'vue'
 import { content } from '../data/content.js'
 import { useLocale } from '../composables/useLocale.js'
@@ -20,7 +21,8 @@ useSeo({
 </script>
 
 <template>
-  <header class="page-hero">
+  <header class="page-hero has-img vs-phero">
+    <div class="page-hero__img" aria-hidden="true"><img :src="img('photos/sunset-beach.webp')" alt="" width="1600" height="900" fetchpriority="high" /></div>
     <div class="container" style="max-width: 760px">
       <h1>{{ page.h1 }}</h1>
     </div>

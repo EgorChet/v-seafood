@@ -26,8 +26,9 @@ useSeo({
 
 <template>
   <article>
-    <header class="page-hero">
-      <div class="container" style="max-width: 760px">
+    <header class="page-hero has-img vs-phero">
+    <div class="page-hero__img" aria-hidden="true"><img :src="img('photos/dusk-boat.webp')" alt="" width="1600" height="900" fetchpriority="high" /></div>
+    <div class="container" style="max-width: 760px">
         <p class="eyebrow">{{ post.date }}</p>
         <h1>{{ t(post.title, locale) }}</h1>
       </div>
