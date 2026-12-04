@@ -6,13 +6,13 @@ import { aboutContent } from '../data/about.js'
 import { useLocale } from '../composables/useLocale.js'
 import { useSeo } from '../composables/useSeo.js'
 import CountUp from '../components/CountUp.vue'
+import VideoPoster from '../components/VideoPoster.vue'
 
 const { locale, isEn } = useLocale()
 const page = computed(() => content.pages.about[locale.value])
 const c = computed(() => aboutContent[locale.value])
 const path = isEn.value ? '/en/about' : '/about'
 const slide = ref(0)
-const playing = ref(false)
 const go = (d) => { slide.value = (slide.value + d + c.value.slides.length) % c.value.slides.length }
 const accentLast = (t) => { const w = t.split(' '); return { a: w.slice(0, -1).join(' '), b: w[w.length - 1] } }
 const accentFirst = (t) => { const w = t.split(' '); return { a: w[0], b: w.slice(1).join(' ') } }
@@ -39,13 +39,7 @@ useSeo({
     <div class="container vs-wide">
       <p class="vs-bigword" aria-hidden="true" :style="{ backgroundImage: `url(${img('about/leaders-bg.webp')})` }">{{ c.bigWord }}</p>
       <div class="vs-about1__grid">
-        <div class="vs-video" v-reveal>
-          <video v-if="playing" src="/video/victoria.mp4" :poster="img('about/video-poster.webp')" controls autoplay playsinline />
-          <button v-else type="button" :aria-label="c.play" @click="playing = true">
-            <img :src="img('about/video-poster.webp')" alt="" width="900" height="600" loading="lazy" />
-            <span class="vs-video__btn"><i /></span>
-          </button>
-        </div>
+        <VideoPoster v-reveal :label="c.play" />
         <div v-reveal="80"><p v-for="t in c.text" :key="t">{{ t }}</p></div>
       </div>
     </div>

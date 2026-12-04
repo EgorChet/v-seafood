@@ -1120,3 +1120,49 @@ a:hover > .pc, .pc:hover { transform: translateY(-4px); }
 .vs-lstat b em, .vs-lstat b .count em { display: inline !important; font-size: 0.36em !important; color: var(--accent) !important; margin-left: 0.25em; font-style: normal; }
 .vs-lstat b { display: block; white-space: nowrap; }
 .vs-about1__grid p, .vs-slide p, .vs-val__row p { font-size: clamp(1rem, 1.2vw, 1.1rem); line-height: 1.65; }
+
+/* ===== Cooperation page ===== */
+.vs-chero { min-height: 100svh; }
+.vs-chero__in { justify-content: center; position: relative; padding-bottom: 3rem; }
+.vs-chero h1 { max-width: 16ch; margin: 0; font-size: clamp(2.4rem, 6vw, 4.2rem); }
+.vs-chero h1 .accent { color: var(--accent); }
+.vs-chero__lead { margin: 1.1rem 0 1.75rem; font-size: clamp(1rem, 1.5vw, 1.2rem); color: rgba(255, 255, 255, 0.9); max-width: 40rem; }
+.vs-usps { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; width: 100%; padding: 0; margin: 0; }
+@media (min-width: 900px) { .vs-usps { grid-template-columns: repeat(4, 1fr); gap: 1.1rem; } }
+.vs-usps li { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.7rem; text-align: center; padding: 1.2rem 0.8rem; min-height: 150px; border: 1px solid rgba(255, 255, 255, 0.5); border-radius: 12px; background: rgba(20, 26, 34, 0.25); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); font-weight: 700; font-size: clamp(0.88rem, 1.2vw, 1.05rem); color: #fff; }
+.vs-usps .line-icon { color: var(--accent); width: 40px; height: 40px; }
+.vs-badge { position: absolute; right: clamp(0.5rem, 6vw, 7rem); top: calc(var(--header-h) + 3rem); width: clamp(110px, 14vw, 190px); aspect-ratio: 1; display: grid; place-items: center; color: var(--accent); text-decoration: none; }
+.vs-badge svg { position: absolute; inset: 0; width: 100%; height: 100%; animation: vs-spin 22s linear infinite; }
+.vs-badge text { font-size: 15px; font-weight: 700; letter-spacing: 0.06em; fill: var(--accent); }
+.vs-badge span { width: 58%; aspect-ratio: 1; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; text-align: center; font-size: clamp(0.6rem, 0.9vw, 0.8rem); font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.5rem; }
+@keyframes vs-spin { to { transform: rotate(360deg); } }
+@media (max-width: 899px) { .vs-badge { position: static; margin-top: 1.5rem; width: 120px; } }
+@media (prefers-reduced-motion: reduce) { .vs-badge svg { animation: none; } }
+.vs-cprod h2, .vs-cabout h2, .vs-cwhy h2 { font-family: var(--font); font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; font-size: clamp(2.2rem, 5.4vw, 4rem); margin: 0 0 1.5rem; }
+.vs-cprod__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
+@media (min-width: 900px) { .vs-cprod__grid { grid-template-columns: repeat(4, 1fr); gap: 1.1rem; } }
+.vs-cprod__card { position: relative; background: #fff; border-radius: 14px; padding: 1.4rem 0.9rem 1.2rem; text-align: center; box-shadow: 0 6px 22px -14px rgba(8, 10, 14, 0.25); display: flex; flex-direction: column; align-items: center; gap: 0.35rem; }
+.vs-cprod__tag { position: absolute; top: 10px; right: 10px; background: var(--accent); color: #fff; font-size: 0.7rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 999px; }
+.vs-cprod__card img { width: 100%; max-width: 280px; aspect-ratio: 6 / 5; object-fit: contain; margin-top: 0.8rem; }
+.vs-cprod__card h3 { margin: 0.4rem 0 0; font-size: 1.15rem; font-family: var(--font); font-weight: 700; color: var(--text); }
+.vs-cprod__card p { margin: 0 0 0.6rem; font-size: 0.85rem; color: var(--text-dim); }
+.btn--sm { padding: 0.55rem 1rem; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; min-height: 0; }
+.vs-cprice { padding: clamp(3rem, 7vw, 5.5rem) 0; }
+.vs-cprice__in { position: relative; display: grid; gap: 1.5rem; align-items: center; }
+@media (min-width: 900px) { .vs-cprice__in { grid-template-columns: 1.25fr 0.75fr; } }
+.vs-cprice h2 { font-family: var(--font); font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; font-size: clamp(2.1rem, 5vw, 3.6rem); color: #fff; margin: 0 0 1rem; }
+.vs-cprice p { color: rgba(255, 255, 255, 0.88); max-width: 40rem; }
+.vs-cprice__cover { width: min(300px, 70%); justify-self: center; transform: rotate(6deg); filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.4)); }
+.vs-cabout__in { display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 900px) { .vs-cabout__in { grid-template-columns: 1fr 1fr; gap: 4rem; } }
+.vs-cabout p { color: var(--text-dim); font-size: clamp(1rem, 1.2vw, 1.1rem); line-height: 1.65; margin: 0 0 1rem; }
+.vs-cwhy h2 { text-align: center; color: #fff; }
+.vs-why { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
+@media (min-width: 900px) { .vs-why { grid-template-columns: repeat(4, 1fr); gap: 1.1rem; } }
+.vs-why article { text-align: center; padding: 1.4rem 1rem; border: 1px solid rgba(255, 255, 255, 0.4); border-radius: 14px; background: rgba(12, 18, 28, 0.3); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.vs-why .line-icon { color: var(--accent); margin-bottom: 0.6rem; }
+.vs-why h3 { margin: 0 0 0.4rem; color: #fff; font-size: 1.1rem; font-family: var(--font); font-weight: 700; }
+.vs-why p { margin: 0; color: rgba(255, 255, 255, 0.82); font-size: 0.88rem; }
+.vs-ccta__slogan { color: var(--accent) !important; font-size: clamp(1.2rem, 2vw, 1.6rem); font-weight: 600; margin-top: 1.5rem !important; }
+.vs-badge text { font-size: 12.5px; letter-spacing: 0; }
+.vs-cprice__in > div:first-child { max-width: 760px; }
