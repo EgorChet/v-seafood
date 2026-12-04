@@ -57,19 +57,19 @@ export function productKind(p) {
 
 export const brandVisuals = {
   avacha: {
-    bg: 'photos/fish-teal.webp',
+    bg: 'photos/avacha-hero.webp',
     accent: '#2f7fd1', logoBg: '#fff',
     tag: { ru: 'Солёная рыба · красная икра', en: 'Salted fish · red caviar' },
     cta: { ru: 'Смотреть продукцию', en: 'View products' },
   },
   korsakov: {
-    bg: 'photos/caviar-bg.webp',
+    bg: 'photos/caviar-dark.webp',
     accent: '#b3262f', logoBg: '#fff',
     tag: { ru: 'Красная икра · премиум', en: 'Red caviar · premium' },
     cta: { ru: 'Смотреть продукцию', en: 'View products' },
   },
   'krasnoe-zoloto': {
-    bg: 'photos/gold-board.webp',
+    bg: 'photos/kz-salmon.webp',
     accent: '#d9a441', logoBg: '#1d232c',
     tag: { ru: 'Красная рыба · премиум', en: 'Red fish · premium' },
     cta: { ru: 'Смотреть продукцию', en: 'View products' },
@@ -122,7 +122,7 @@ export function brandSections(brand, items, loc) {
     const caviar = by((p) => productKind(p) === 'caviar' && !/вялен/i.test(p.name))
     return [
       {
-        id: 'salted', title: T('Солёная рыба', 'Salted fish'), img: 'products/v_fish1-min.webp',
+        id: 'salted', title: T('Солёная рыба', 'Salted fish'), img: 'photos/fish-teal.webp',
         text: T('Солёная рыба бренда «Авача» производится из свежего улова, добытого в чистых водах Дальнего Востока. Щадящие технологии обработки и традиционные рецепты позволяют сохранить натуральный вкус, нежную текстуру и всю пользу рыбы, чтобы каждая порция радовала своим качеством.', 'Avacha salted fish is made from fresh catch from the clean waters of the Far East. Gentle processing and traditional recipes preserve the natural taste, tender texture and all the benefits of the fish.'),
         items: salted,
       },
@@ -156,7 +156,7 @@ export function brandSections(brand, items, loc) {
   const smoked = by((p) => /копчен/i.test(p.name))
   return [
     {
-      id: 'salted', title: T('Слабосолёная рыба', 'Lightly salted fish'), img: 'photos/kz-salmon.webp',
+      id: 'salted', title: T('Слабосолёная рыба', 'Lightly salted fish'), img: 'photos/gold-board.webp',
       text: T('Слабосолёная рыба «Красное Золото» — это гармония природного вкуса, высочайшего качества и бережной обработки. Мы используем только отборную нерку и форель, выловленную в экологически чистых водах, сохраняя их природную пользу и насыщенный вкус.', 'Red Gold lightly salted fish is a harmony of natural taste, top quality and careful processing. Only selected sockeye and trout from ecologically clean waters.'),
       items: salted,
     },
