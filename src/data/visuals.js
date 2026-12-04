@@ -4,6 +4,7 @@ const P = (f) => `products/${f}.webp`
 const fish = (n) => (/форел/i.test(n) ? 'forel' : /нерк/i.test(n) ? 'nerka' : /горбуш/i.test(n) ? 'gorbusha' : /кет/i.test(n) ? 'keta' : '')
 
 export function productImage(p) {
+  if (p.image) return p.image // точное соответствие со старым сайтом
   const n = p.name
   const w = parseInt(p.weight, 10)
   const f = fish(n)
