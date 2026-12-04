@@ -23,22 +23,27 @@ const solid = computed(() => open.value || !isHome.value || scrolled.value)
 const onScroll = () => {
   scrolled.value = window.scrollY > 16
 }
+const closeDrops = () => document.querySelectorAll('.nav-drop[open]').forEach((d) => d.removeAttribute('open'))
+const onDoc = (e) => { if (!e.target.closest?.('.nav-drop')) closeDrops() }
 const onKey = (e) => {
-  if (e.key === 'Escape') open.value = false
+  if (e.key === 'Escape') { open.value = false; closeDrops() }
 }
 onMounted(() => {
   onScroll()
   window.addEventListener('scroll', onScroll, { passive: true })
   window.addEventListener('keydown', onKey)
+  document.addEventListener('click', onDoc)
 })
 onBeforeUnmount(() => {
   window.removeEventListener('scroll', onScroll)
   window.removeEventListener('keydown', onKey)
+  document.removeEventListener('click', onDoc)
 })
 watch(
   () => route.fullPath,
   () => {
     open.value = false
+    closeDrops()
     onScroll()
   },
 )
