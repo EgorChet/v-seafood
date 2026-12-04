@@ -142,7 +142,7 @@ export function brandSections(brand, items, loc) {
   if (brand === 'korsakov') {
     return [
       {
-        id: 'caviar', title: T('Красная икра', 'Red caviar'), img: 'products/v_red_caviar-1.webp', contain: true,
+        id: 'caviar', title: T('Красная икра', 'Red caviar'), img: 'photos/caviar-bg.webp',
         text: T('Икра — это настоящий источник полезных веществ и энергии, подаренный самой природой. Она не только украшает праздничный стол, но и является одним из самых ценных в пищевом отношении продуктов. Красная икра добывается из лососевых рыб и сочетает в себе богатый вкус, уникальный состав и питательную ценность.', 'Caviar is a true source of nutrients and energy given by nature. It decorates the festive table and is among the most valuable foods. Red caviar comes from salmon and combines rich taste, unique composition and nutritional value.'),
         facts: [
           { k: T('Состав', 'Ingredients'), v: T('Икра лососевых рыб, соль пищевая, масло растительное, консерванты Е200, Е211', 'Salmon caviar, food salt, vegetable oil, preservatives E200, E211') },
@@ -178,7 +178,7 @@ export const brandStory = {
   korsakov: {
     h1: { ru: 'Продукция бренда Корсаков', en: 'Korsakov brand products' },
     intro: { ru: 'Бренд «Корсаков» — это красная икра премиум-класса для истинных ценителей. Мы отбираем только лучшие икринки, чтобы гарантировать богатый вкус, идеальную текстуру и высочайшее качество. Каждая баночка «Корсакова» станет украшением вашего стола и подарит незабываемые впечатления.', en: 'Korsakov is premium-class red caviar for true connoisseurs. We select only the best eggs to guarantee rich taste, perfect texture and the highest quality.' },
-    infoImg: 'korsakov-cover.webp',
+    infoImg: 'products/v_red_caviar-1.webp',
   },
   'krasnoe-zoloto': {
     h1: { ru: 'Продукция бренда Красное Золото', en: 'Red Gold brand products' },

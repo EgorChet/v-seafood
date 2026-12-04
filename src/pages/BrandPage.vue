@@ -42,7 +42,7 @@ useSeo({
     <div class="container vs-bhero__in">
       <img class="vs-bhero__logo" :style="{ background: vis.logoBg }" :src="img(brand.logo)" :alt="tx(brand.name)" width="160" height="120" />
       <p class="eyebrow">{{ tx(vis.tag) }}</p>
-      <h1>{{ tx(story.h1) }}</h1>
+      <h1>{{ tx(story.h1).split(' ').slice(0, -1).join(' ') }} <span class="accent">{{ tx(story.h1).split(' ').slice(-1)[0] }}</span></h1>
       <p class="vs-bhero__lead">{{ tx(brand.blurb) }}</p>
       <div class="hero__cta">
         <a class="btn js-primary-cta" href="#lead">{{ ui.ctaOffer }}</a>
@@ -72,26 +72,29 @@ useSeo({
     </div>
   </section>
 
-  <section v-for="(s, si) in sections" :id="s.id" :key="s.id" class="section vs-lineup" :class="{ 'vs-lineup--alt': si % 2 }">
-    <div id="catalog" v-if="si === 0" class="vs-anchor" />
-    <div class="container">
-      <div class="vs-lhead" v-reveal>
-        <figure v-if="s.img" class="vs-lhead__pic" :class="{ 'is-contain': s.contain }"><img :src="img(s.img)" :alt="s.title" width="900" height="600" loading="lazy" /></figure>
-        <div>
-          <p class="eyebrow">{{ L('Линейка продукции', 'Product line') }}</p>
-          <h2>{{ s.title }}</h2>
-          <p>{{ s.text }}</p>
-          <dl v-if="s.facts" class="vs-facts">
-            <div v-for="f in s.facts" :key="f.k"><dt>{{ f.k }}</dt><dd>{{ f.v }}</dd></div>
-          </dl>
-          <a class="btn btn--dark" href="#lead">{{ ui.ctaPrice }}</a>
+  <template v-for="(s, si) in sections" :key="s.id">
+    <section :id="s.id" class="vs-band">
+      <img class="vs-band__bg" :src="img(s.img)" :alt="s.title" width="1600" height="900" loading="lazy" />
+      <span class="vs-band__shade" />
+      <div class="container vs-band__in" v-reveal>
+        <p class="eyebrow">{{ L('Линейка продукции', 'Product line') }}</p>
+        <h2><span class="accent">{{ s.title.split(' ')[0] }}</span> {{ s.title.split(' ').slice(1).join(' ') }}</h2>
+        <p class="vs-band__text">{{ s.text }}</p>
+        <dl v-if="s.facts" class="vs-facts vs-facts--dark">
+          <div v-for="f in s.facts" :key="f.k"><dt>{{ f.k }}</dt><dd>{{ f.v }}</dd></div>
+        </dl>
+        <a class="btn" href="#lead">{{ ui.ctaPrice }}</a>
+      </div>
+    </section>
+    <section class="section vs-lineup">
+      <div v-if="si === 0" id="catalog" class="vs-anchor" />
+      <div class="container">
+        <div class="vs-pgrid vs-pgrid--top">
+          <ProductCard v-for="(p, i) in s.items" :key="p.name + p.weight" :p="p" v-reveal="(i % 4) * 50" />
         </div>
       </div>
-      <div class="vs-pgrid">
-        <ProductCard v-for="(p, i) in s.items" :key="p.name + p.weight" :p="p" v-reveal="(i % 4) * 50" />
-      </div>
-    </div>
-  </section>
+    </section>
+  </template>
 
   <section id="lead" class="section section--dark">
     <div class="container" style="max-width: 640px" v-reveal>
