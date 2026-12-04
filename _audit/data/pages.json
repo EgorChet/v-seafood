@@ -1,0 +1,9328 @@
+[
+ {
+  "url": "https://v-seafood.ru/",
+  "title": "Виктория - Рыба и икра",
+  "desc": "Компания “Виктория” - производитель высококачественной рыбы и икры. Соленая, вяленая рыба, красная икра оптом. Бренды \"Авача\" и \"Корсаков\".",
+  "canon": "https://v-seafood.ru/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "ru-RU",
+  "og": {
+   "og:locale": "ru_RU",
+   "og:locale:alternate": "en_US",
+   "og:type": "website",
+   "og:title": "Виктория - Рыба и икра",
+   "og:description": "Компания “Виктория” - производитель высококачественной рыбы и икры. Соленая, вяленая рыба, красная икра оптом. Бренды \"Авача\" и \"Корсаков\".",
+   "og:url": "https://v-seafood.ru/",
+   "og:site_name": "Виктория",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/10/ENloOW4d1Ck.jpg",
+   "og:image:width": "960",
+   "og:image:height": "960",
+   "og:image:type": "image/jpeg"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/home-page/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Откройте вкус настоящих морских деликатесов"
+   ],
+   [
+    "h1",
+    "Откройте вкус настоящих морских деликатесов"
+   ],
+   [
+    "h2",
+    "Традиции и качество в одной компании"
+   ],
+   [
+    "h2",
+    "Качество, которому доверяют"
+   ],
+   [
+    "h2",
+    "Наши партнеры"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 28,
+  "imgs": 28
+ },
+ {
+  "url": "https://v-seafood.ru/about/",
+  "title": "О компании - Виктория",
+  "desc": "Компания “Виктория” - надежный производитель высококачественной рыбы и икры, включает известные бренды “Авача” и “Корсаков”.",
+  "canon": "https://v-seafood.ru/about/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "ru-RU",
+  "og": {
+   "og:locale": "ru_RU",
+   "og:locale:alternate": "en_US",
+   "og:type": "article",
+   "og:title": "О компании - Виктория",
+   "og:description": "Компания “Виктория” - надежный производитель высококачественной рыбы и икры, включает известные бренды “Авача” и “Корсаков”.",
+   "og:url": "https://v-seafood.ru/about/",
+   "og:site_name": "Виктория",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/11/v_foto26-min.png"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/about/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/about-company/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "О компании"
+   ],
+   [
+    "h2",
+    "Лидеры на рынке морепродуктов"
+   ],
+   [
+    "h2",
+    "От чистых вод до вашего стола"
+   ],
+   [
+    "h2",
+    "Наши ключевые ценности"
+   ],
+   [
+    "h5",
+    "Высокие стандарты качества"
+   ],
+   [
+    "h5",
+    "Ответственность за экологию"
+   ],
+   [
+    "h5",
+    "Инновации и развитие"
+   ],
+   [
+    "h5",
+    "Забота о потребителях"
+   ],
+   [
+    "h2",
+    "Наши партнеры"
+   ],
+   [
+    "h5",
+    "Торговые сети"
+   ],
+   [
+    "h5",
+    "Добывающие компании"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 43,
+  "imgs": 43
+ },
+ {
+  "url": "https://v-seafood.ru/brands/",
+  "title": "Продукция - Виктория",
+  "desc": null,
+  "canon": "https://v-seafood.ru/brands/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "ru-RU",
+  "og": {
+   "og:locale": "ru_RU",
+   "og:locale:alternate": "en_US",
+   "og:type": "article",
+   "og:title": "Продукция - Виктория",
+   "og:description": "Продукция Наши бренды Компания “Виктория” представляет три уникальных бренда — “Авача”, “Корсаков” и “Красное Золото”, каждый из которых создан для того, чтобы дарить вам лучшие морские деликатесы. Мы тщательно следим за качеством нашей продукции, чтобы каждый продукт соответствовал самым высоким стандартам. Авача — настоящие морепродукты Под брендом “Авача” мы производим широкий ассортимент натуральных морепродуктов. Это […]",
+   "og:url": "https://v-seafood.ru/brands/",
+   "og:site_name": "Виктория",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/12/avacha_logo.png",
+   "og:image:width": "567",
+   "og:image:height": "425",
+   "og:image:type": "image/png"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/brands/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/products/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Продукция"
+   ],
+   [
+    "h2",
+    "Наши бренды"
+   ],
+   [
+    "h2",
+    "Авача — настоящие морепродукты"
+   ],
+   [
+    "h2",
+    "Корсаков — премиальная красная икра"
+   ],
+   [
+    "h2",
+    "Красное Золото — премиальная красная рыба"
+   ],
+   [
+    "h2",
+    "От чистых вод до вашего стола"
+   ],
+   [
+    "h2",
+    "Виды рыбы"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 26,
+  "imgs": 26
+ },
+ {
+  "url": "https://v-seafood.ru/avacha/",
+  "title": "Продукция бренда Авача - Виктория",
+  "desc": "Продукция бренда Авача - широкий ассортимент настоящих морепродуктов. Соленая рыба, вяленая рыба, красная икра, структурированная икра.",
+  "canon": "https://v-seafood.ru/avacha/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "ru-RU",
+  "og": {
+   "og:locale": "ru_RU",
+   "og:locale:alternate": "en_US",
+   "og:type": "article",
+   "og:title": "Продукция бренда Авача - Виктория",
+   "og:description": "Продукция бренда Авача - широкий ассортимент настоящих морепродуктов. Соленая рыба, вяленая рыба, красная икра, структурированная икра.",
+   "og:url": "https://v-seafood.ru/avacha/",
+   "og:site_name": "Виктория",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/12/avacha_logo.png",
+   "og:image:width": "567",
+   "og:image:height": "425",
+   "og:image:type": "image/png"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/avacha/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/avacha-brand/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Продукция бренда Авача"
+   ],
+   [
+    "h2",
+    "Красная рыба"
+   ],
+   [
+    "h2",
+    "Соленая рыба"
+   ],
+   [
+    "h2",
+    "Продукция из Форели"
+   ],
+   [
+    "h3",
+    "Форель филе кусок слабосоленый"
+   ],
+   [
+    "h3",
+    "Форель ломтики слабосоленые"
+   ],
+   [
+    "h3",
+    "Форель ломтики слабосоленые СТМ FishHouse"
+   ],
+   [
+    "h2",
+    "Продукция из Нерки"
+   ],
+   [
+    "h3",
+    "Нерка филе кусок слабосоленый"
+   ],
+   [
+    "h3",
+    "Нерка ломтики слабосоленые"
+   ],
+   [
+    "h2",
+    "Продукция из Горбуши"
+   ],
+   [
+    "h3",
+    "Горбуша ломтики слабосоленые"
+   ],
+   [
+    "h2",
+    "Продукция из Кеты"
+   ],
+   [
+    "h3",
+    "Кета филе кусок слабосоленый"
+   ],
+   [
+    "h3",
+    "Кета ломтики слабосоленые"
+   ],
+   [
+    "h3",
+    "Кета кусочки на коже холодного копчения"
+   ],
+   [
+    "h3",
+    "Кета ломтики слабосоленые СТМ FishHouse"
+   ],
+   [
+    "h2",
+    "Вяленая продукция"
+   ],
+   [
+    "h2",
+    "Линейка продукции"
+   ],
+   [
+    "h3",
+    "Икра минтая вяленая"
+   ],
+   [
+    "h3",
+    "Палочки форели вяленые"
+   ],
+   [
+    "h3",
+    "Корюшка"
+   ],
+   [
+    "h3",
+    "Балык горбуши"
+   ],
+   [
+    "h3",
+    "Балык нерки"
+   ],
+   [
+    "h2",
+    "Икорная продукция"
+   ],
+   [
+    "h2",
+    "Красная икра"
+   ],
+   [
+    "h2",
+    "Красная икра"
+   ],
+   [
+    "h3",
+    "Икра кеты \"Авача\""
+   ],
+   [
+    "h3",
+    "Икра горбуши \"Авача\""
+   ],
+   [
+    "h3",
+    "Икра лососевая \"Авача\""
+   ],
+   [
+    "h3",
+    "Икра лососевая \"Авача\""
+   ],
+   [
+    "h3",
+    "Икра горбуши \"Авача\""
+   ],
+   [
+    "h3",
+    "Икра кеты \"Авача\""
+   ],
+   [
+    "h3",
+    "Икра лососевая зернистая \"Авача\""
+   ],
+   [
+    "h3",
+    "Икра лососевая зернистая \"Авача\""
+   ],
+   [
+    "h2",
+    "Структурированная икра"
+   ],
+   [
+    "h3",
+    "Икра палтуса \"Структурированная\""
+   ],
+   [
+    "h3",
+    "Икра лососевая \"Структурированная\""
+   ],
+   [
+    "h3",
+    "Икра лососевая \"Структурированная\""
+   ],
+   [
+    "h3",
+    "Икра \"Имитированная\" красная СТМ"
+   ],
+   [
+    "h3",
+    "Икра \"Имитированная\" черная СТМ"
+   ],
+   [
+    "h2",
+    "Икра частиковых рыб"
+   ],
+   [
+    "h3",
+    "Икра минтая пробойная соленая"
+   ],
+   [
+    "h3",
+    "Икра трески пробойная соленая"
+   ],
+   [
+    "h3",
+    "Икра палтуса пробойная соленая (черная)"
+   ],
+   [
+    "h3",
+    "Икра сельди деликатесная соленая"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 15,
+  "imgs": 47
+ },
+ {
+  "url": "https://v-seafood.ru/korsakov/",
+  "title": "Продукция бренда Корсаков - Виктория",
+  "desc": "Продукция бренда Корсаков - премиальная красная икра лососевых рыб. Икра лососевая зернистая \"Корсаков 1853\" оптом. Высокое качество.",
+  "canon": "https://v-seafood.ru/korsakov/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "ru-RU",
+  "og": {
+   "og:locale": "ru_RU",
+   "og:locale:alternate": "en_US",
+   "og:type": "article",
+   "og:title": "Продукция бренда Корсаков - Виктория",
+   "og:description": "Продукция бренда Корсаков - премиальная красная икра лососевых рыб. Икра лососевая зернистая \"Корсаков 1853\" оптом. Высокое качество.",
+   "og:url": "https://v-seafood.ru/korsakov/",
+   "og:site_name": "Виктория",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/10/korsakov-min.png",
+   "og:image:width": "567",
+   "og:image:height": "425",
+   "og:image:type": "image/png"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/korsakov/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/korsakov-brand/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Продукция бренда Корсаков"
+   ],
+   [
+    "h2",
+    "Красная икра"
+   ],
+   [
+    "h2",
+    "Красная икра"
+   ],
+   [
+    "h2",
+    "Корсаков — премиальная красная икра"
+   ],
+   [
+    "h2",
+    "Линейка продукции"
+   ],
+   [
+    "h3",
+    "Икра лососевая зернистая горбуша \"Корсаков\""
+   ],
+   [
+    "h3",
+    "Икра лососевая зернистая кета \"Корсаков\""
+   ],
+   [
+    "h3",
+    "Икра лососевая зернистая форель \"Корсаков\""
+   ],
+   [
+    "h3",
+    "Икра лососевая зернистая горбуша \"Корсаков\""
+   ],
+   [
+    "h3",
+    "Икра лососевая зернистая кета \"Корсаков\""
+   ],
+   [
+    "h3",
+    "Икра лососевая зернистая форель \"Корсаков\""
+   ],
+   [
+    "h3",
+    "Икра лососевая зернистая нерка \"Корсаков\""
+   ],
+   [
+    "h3",
+    "Икра лососевая зернистая горбуша \"Корсаков\""
+   ],
+   [
+    "h3",
+    "Икра лососевая зернистая кета \"Корсаков\""
+   ],
+   [
+    "h3",
+    "Икра лососевая зернистая форель \"Корсаков\""
+   ],
+   [
+    "h3",
+    "Икра лососевая зернистая нерка \"Корсаков\""
+   ],
+   [
+    "h3",
+    "Икра лососевая зернистая кета \"Корсаков\""
+   ],
+   [
+    "h3",
+    "Икра лососевая зернистая нерка \"Корсаков\""
+   ],
+   [
+    "h3",
+    "Икра лососевая зернистая \"Корсаков\""
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 14,
+  "imgs": 28
+ },
+ {
+  "url": "https://v-seafood.ru/krasnoe-zoloto/",
+  "title": "Продукция бренда Красное Золото - Виктория",
+  "desc": "Премиальная продукция бренда Красное Золото - широкий ассортимент слабосоленой рыбы и рыбы холодного копчения эталонного качества.",
+  "canon": "https://v-seafood.ru/krasnoe-zoloto/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "ru-RU",
+  "og": {
+   "og:locale": "ru_RU",
+   "og:locale:alternate": "en_US",
+   "og:type": "article",
+   "og:title": "Продукция бренда Красное Золото - Виктория",
+   "og:description": "Премиальная продукция бренда Красное Золото - широкий ассортимент слабосоленой рыбы и рыбы холодного копчения эталонного качества.",
+   "og:url": "https://v-seafood.ru/krasnoe-zoloto/",
+   "og:site_name": "Виктория",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2025/05/nerka_kz_lomtiki_hk_100-min.jpg",
+   "og:image:width": "800",
+   "og:image:height": "800",
+   "og:image:type": "image/jpeg"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/krasnoe-zoloto/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/red-gold/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Продукция бренда Красное Золото"
+   ],
+   [
+    "h2",
+    "Премиальный стандарт качества"
+   ],
+   [
+    "h2",
+    "Слабосоленая рыба"
+   ],
+   [
+    "h2",
+    "Линейка продукции"
+   ],
+   [
+    "h3",
+    "Форель филе кусок слабосоленый"
+   ],
+   [
+    "h3",
+    "Форель ломтики слабосоленые"
+   ],
+   [
+    "h3",
+    "Нерка филе кусок слабосоленый"
+   ],
+   [
+    "h3",
+    "Нерка ломтики слабосоленые"
+   ],
+   [
+    "h3",
+    "Горбуша ломтики слабосоленые"
+   ],
+   [
+    "h2",
+    "Рыба холодного копчения"
+   ],
+   [
+    "h2",
+    "Линейка продукции"
+   ],
+   [
+    "h3",
+    "Форель филе кусок холодного копчения"
+   ],
+   [
+    "h3",
+    "Форель ломтики холодного копчения"
+   ],
+   [
+    "h3",
+    "Нерка филе кусок холодного копчения"
+   ],
+   [
+    "h3",
+    "Нерка ломтики холодного копчения"
+   ],
+   [
+    "h3",
+    "Кета филе кусок холодного копчения"
+   ],
+   [
+    "h3",
+    "Кета ломтики холодного копчения"
+   ],
+   [
+    "h3",
+    "Горбуша ломтики холодного копчения"
+   ],
+   [
+    "h2",
+    "Получите актуальный прайс-лист и каталог"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[email]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_bc87d1c]",
+      null,
+      true
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 14,
+  "imgs": 26
+ },
+ {
+  "url": "https://v-seafood.ru/cooperation/",
+  "title": "Рыба и икра оптом от производителя - Виктория",
+  "desc": "Рыба и икра оптом от производителя компании \"Виктория\". Соленая рыба, вяленая рыба, красная икра, морепродукты. Бренды \"Авача\" и \"Корсаков\".",
+  "canon": "https://v-seafood.ru/cooperation/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "ru-RU",
+  "og": {
+   "og:locale": "ru_RU",
+   "og:locale:alternate": "en_US",
+   "og:type": "article",
+   "og:title": "Рыба и икра оптом от производителя - Виктория",
+   "og:description": "Рыба и икра оптом от производителя компании \"Виктория\". Соленая рыба, вяленая рыба, красная икра, морепродукты. Бренды \"Авача\" и \"Корсаков\".",
+   "og:url": "https://v-seafood.ru/cooperation/",
+   "og:site_name": "Виктория",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/12/v_foto55-min.jpg"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/cooperation/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/cooperation-2/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Рыба и икра оптом от производителя"
+   ],
+   [
+    "h3",
+    "Более 25 лет на рынке морепродуктов"
+   ],
+   [
+    "h3",
+    "Быстрая доставка по всей РФ"
+   ],
+   [
+    "h3",
+    "Выпускаем более 2000 тонн продукции"
+   ],
+   [
+    "h3",
+    "Широкая линейка продукции"
+   ],
+   [
+    "h2",
+    "Наша продукция"
+   ],
+   [
+    "h3",
+    "Красная икра"
+   ],
+   [
+    "h3",
+    "Икорная продукция"
+   ],
+   [
+    "h3",
+    "Соленая рыба"
+   ],
+   [
+    "h3",
+    "Вяленая продукция"
+   ],
+   [
+    "h2",
+    "Получите актуальный прайс-лист и каталог"
+   ],
+   [
+    "h2",
+    "О компании"
+   ],
+   [
+    "h2",
+    "Почему с нами выгодно и надежно?"
+   ],
+   [
+    "h3",
+    "Строгий контроль на каждом этапе"
+   ],
+   [
+    "h3",
+    "Бренды, которые знают и любят"
+   ],
+   [
+    "h3",
+    "Скидки и персональные условия"
+   ],
+   [
+    "h3",
+    "Гарантия качества"
+   ],
+   [
+    "h2",
+    "Получите индивидуальное предложение"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_bc87d1c]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "select",
+      null,
+      "form_fields[field_0aad989]",
+      null,
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[field_65fc30d]",
+      "Город или регион",
+      false
+     ],
+     [
+      "textarea",
+      null,
+      "form_fields[message]",
+      "Сообщение",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_488de8a]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 18,
+  "imgs": 18
+ },
+ {
+  "url": "https://v-seafood.ru/career/",
+  "title": "Вакансии - Виктория",
+  "desc": "Работа в компании “Виктория” — это не просто профессия, а вклад в производство высококачественных морепродуктов, которыми мы гордимся. Вакансии.",
+  "canon": "https://v-seafood.ru/career/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "ru-RU",
+  "og": {
+   "og:locale": "ru_RU",
+   "og:type": "article",
+   "og:title": "Вакансии - Виктория",
+   "og:description": "Работа в компании “Виктория” — это не просто профессия, а вклад в производство высококачественных морепродуктов, которыми мы гордимся. Вакансии.",
+   "og:url": "https://v-seafood.ru/career/",
+   "og:site_name": "Виктория",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/11/growth.png",
+   "og:image:width": "256",
+   "og:image:height": "256",
+   "og:image:type": "image/png"
+  },
+  "hreflang": [],
+  "h": [
+   [
+    "h1",
+    "Вакансии"
+   ],
+   [
+    "h2",
+    "Вместе создаем качество и доверие"
+   ],
+   [
+    "h2",
+    "Мы предлагаем"
+   ],
+   [
+    "h2",
+    "Вакансии компании"
+   ],
+   [
+    "h3",
+    "Оператор системы \"Честный знак\"/специалист по маркировке"
+   ],
+   [
+    "h3",
+    "Менеджер по продажам рыбы и морепродуктов"
+   ],
+   [
+    "h3",
+    "Оператор производственной линии (рыбной продукции)"
+   ],
+   [
+    "h2",
+    "Начните свою карьеру с нами!"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "ФИО",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      true
+     ],
+     [
+      "textarea",
+      null,
+      "form_fields[message]",
+      "Сообщение",
+      false
+     ],
+     [
+      "input",
+      "file",
+      "form_fields[field_0eead42]",
+      null,
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f625c8e]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [
+   "mailto:job@v-seafood.ru"
+  ],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "job@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 18,
+  "imgs": 18
+ },
+ {
+  "url": "https://v-seafood.ru/info/",
+  "title": "Пресс-центр - Виктория",
+  "desc": "Новости про морепродукты. Рыба и икра от компании Виктория. Бренды Авача и Корсаков.",
+  "canon": "https://v-seafood.ru/info/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "ru-RU",
+  "og": {
+   "og:locale": "ru_RU",
+   "og:locale:alternate": "en_US",
+   "og:type": "article",
+   "og:title": "Пресс-центр - Виктория",
+   "og:description": "Новости про морепродукты. Рыба и икра от компании Виктория. Бренды Авача и Корсаков.",
+   "og:url": "https://v-seafood.ru/info/",
+   "og:site_name": "Виктория"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/info/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/press-center/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Пресс-центр"
+   ],
+   [
+    "h3",
+    "Новая линейка слабосоленой лососевой рыбы под брендом АВАЧА"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 13,
+  "imgs": 13
+ },
+ {
+  "url": "https://v-seafood.ru/contacts/",
+  "title": "Контакты - Виктория",
+  "desc": "Компания \"Виктория\". Отдел продаж: +7 (495) 419-00-65, +7 (985) 465-55-75. Адрес: МО, Пушкинский р-н, п. Лесные Поляны, ул. Центральная, д. 7",
+  "canon": "https://v-seafood.ru/contacts/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "ru-RU",
+  "og": {
+   "og:locale": "ru_RU",
+   "og:locale:alternate": "en_US",
+   "og:type": "article",
+   "og:title": "Контакты - Виктория",
+   "og:description": "Компания \"Виктория\". Отдел продаж: +7 (495) 419-00-65, +7 (985) 465-55-75. Адрес: МО, Пушкинский р-н, п. Лесные Поляны, ул. Центральная, д. 7",
+   "og:url": "https://v-seafood.ru/contacts/",
+   "og:site_name": "Виктория"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/contacts/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/contact/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Контакты"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "textarea",
+      null,
+      "form_fields[message]",
+      "Сообщение",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[phone]",
+      null,
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_4ff1d63]",
+      null,
+      true
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75",
+   "+7(495)419-00-65"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 12,
+  "imgs": 12
+ },
+ {
+  "url": "https://v-seafood.ru/privacy-policy/",
+  "title": "Политика конфиденциальности - Виктория",
+  "desc": null,
+  "canon": "https://v-seafood.ru/privacy-policy/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "ru-RU",
+  "og": {
+   "og:locale": "ru_RU",
+   "og:locale:alternate": "en_US",
+   "og:type": "article",
+   "og:title": "Политика конфиденциальности - Виктория",
+   "og:description": "Политика конфиденциальности Политика в отношении обработки персональных данных 1. Общие положения Настоящая политика обработки персональных данных составлена в соответствии с требованиями Федерального закона от 27.07.2006. № 152-ФЗ «О персональных данных» (далее — Закон о персональных данных) и определяет порядок обработки персональных данных и меры по обеспечению безопасности персональных данных, предпринимаемые ООО «Виктория» (далее — Оператор).1.1. Оператор ставит своей важнейшей целью и условием осуществления своей деятельности соблюдение прав и свобод человека и гражданина […]",
+   "og:url": "https://v-seafood.ru/privacy-policy/",
+   "og:site_name": "Виктория"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/privacy-policy/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/privacy-policy-en/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Политика конфиденциальности"
+   ],
+   [
+    "h4",
+    "Политика в отношении обработки персональных данных"
+   ],
+   [
+    "h5",
+    "1. Общие положения"
+   ],
+   [
+    "h5",
+    "2. Основные понятия, используемые в Политике"
+   ],
+   [
+    "h5",
+    "3. Основные права и обязанности Оператора"
+   ],
+   [
+    "h5",
+    "4. Основные права и обязанности субъектов персональных данных"
+   ],
+   [
+    "h5",
+    "5. Принципы обработки персональных данных"
+   ],
+   [
+    "h5",
+    "6. Цели обработки персональных данных"
+   ],
+   [
+    "h5",
+    "7. Условия обработки персональных данных"
+   ],
+   [
+    "h5",
+    "8. Порядок сбора, хранения, передачи и других видов обработки персональных данных"
+   ],
+   [
+    "h5",
+    "9. Перечень действий, производимых Оператором с полученными персональными данными"
+   ],
+   [
+    "h5",
+    "10. Трансграничная передача персональных данных"
+   ],
+   [
+    "h5",
+    "11. Конфиденциальность персональных данных"
+   ],
+   [
+    "h5",
+    "12. Заключительные положения"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 12,
+  "imgs": 12
+ },
+ {
+  "url": "https://v-seafood.ru/thanks/",
+  "title": "Спасибо - Виктория",
+  "desc": null,
+  "canon": "https://v-seafood.ru/thanks/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "ru-RU",
+  "og": {
+   "og:locale": "ru_RU",
+   "og:locale:alternate": "en_US",
+   "og:type": "article",
+   "og:title": "Спасибо - Виктория",
+   "og:description": "Спасибо за заявку В ближайшее время наш менеджер свяжется с вами в рабочее время и проконсультирует по всем вопросам. Вернуться на главную",
+   "og:url": "https://v-seafood.ru/thanks/",
+   "og:site_name": "Виктория"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/thanks/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/thanks-page/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Спасибо за заявку"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 12,
+  "imgs": 12
+ },
+ {
+  "url": "https://v-seafood.ru/sample-page/",
+  "title": "Пример страницы - Виктория",
+  "desc": null,
+  "canon": "https://v-seafood.ru/sample-page/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "ru-RU",
+  "og": {
+   "og:locale": "ru_RU",
+   "og:type": "article",
+   "og:title": "Пример страницы - Виктория",
+   "og:description": "Это пример страницы. От записей в блоге она отличается тем, что остаётся на одном месте и отображается в меню сайта (в большинстве тем). На странице «Детали» владельцы сайтов обычно рассказывают о себе потенциальным посетителям. Например, так: Привет! Днём я курьер, а вечером — подающий надежды актёр. Это мой блог. Я живу в Ростове-на-Дону, люблю своего […]",
+   "og:url": "https://v-seafood.ru/sample-page/",
+   "og:site_name": "Виктория"
+  },
+  "hreflang": [],
+  "h": [
+   [
+    "h1",
+    "Пример страницы"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 12,
+  "imgs": 12
+ },
+ {
+  "url": "https://v-seafood.ru/novaya-linejka-slabosolenoj-lososevoj-ryby-pod-brendom-avacha/",
+  "title": "Новая линейка слабосоленой лососевой рыбы под брендом АВАЧА - Виктория",
+  "desc": null,
+  "canon": "https://v-seafood.ru/novaya-linejka-slabosolenoj-lososevoj-ryby-pod-brendom-avacha/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "ru-RU",
+  "og": {
+   "og:locale": "ru_RU",
+   "og:locale:alternate": "en_US",
+   "og:type": "article",
+   "og:title": "Новая линейка слабосоленой лососевой рыбы под брендом АВАЧА - Виктория",
+   "og:description": "С удовольствием представляем вам нашу новую линейку слабосоленой лососевой рыбы — истинного деликатеса для гурманов! В этой категории вы найдете разнообразные виды, такие как горбуша, нерка и кета. Продукция ООО «Виктория» под брендом АВАЧА создается в тесном сотрудничестве с ведущими предприятиями Камчатки, в числе которых — ООО “Восточный Берег”, ООО «РПЗ Максимовский», АО «Колхоз имени […]",
+   "og:url": "https://v-seafood.ru/novaya-linejka-slabosolenoj-lososevoj-ryby-pod-brendom-avacha/",
+   "og:site_name": "Виктория",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/12/avacha_brand3-min.jpg",
+   "og:image:width": "1920",
+   "og:image:height": "1080",
+   "og:image:type": "image/jpeg"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/novaya-linejka-slabosolenoj-lososevoj-ryby-pod-brendom-avacha/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/new-line-of-lightly-salted-salmon-fish-under-avacha-brand/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Новая линейка слабосоленой лососевой рыбы под брендом АВАЧА"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 16,
+  "imgs": 16
+ },
+ {
+  "url": "https://v-seafood.ru/category/news/",
+  "title": "Архивы Новости - Виктория",
+  "desc": null,
+  "canon": "https://v-seafood.ru/category/news/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "ru-RU",
+  "og": {
+   "og:locale": "ru_RU",
+   "og:locale:alternate": "en_US",
+   "og:type": "article",
+   "og:title": "Архивы Новости - Виктория",
+   "og:url": "https://v-seafood.ru/category/news/",
+   "og:site_name": "Виктория"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/category/news/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/category/news-en/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Новости"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 12,
+  "imgs": 12
+ },
+ {
+  "url": "https://v-seafood.ru/products/",
+  "title": "Products - Victoria",
+  "desc": null,
+  "canon": "https://v-seafood.ru/en/products/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "en-US",
+  "og": {
+   "og:locale": "en_US",
+   "og:locale:alternate": "ru_RU",
+   "og:type": "article",
+   "og:title": "Products - Victoria",
+   "og:description": "Products Our brands Victoria Company represents three unique brands – Avacha, Korsakov and Red Gold, each created to give you the best sea delicacies. We carefully monitor the quality of our products to ensure that each product meets the highest standards. Avacha — authentic seafood Under the Avacha brand we produce a wide range of natural […]",
+   "og:url": "https://v-seafood.ru/en/products/",
+   "og:site_name": "Victoria",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/12/avacha_logo.png",
+   "og:image:width": "567",
+   "og:image:height": "425",
+   "og:image:type": "image/png"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/brands/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/products/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Products"
+   ],
+   [
+    "h2",
+    "Our brands"
+   ],
+   [
+    "h2",
+    "Avacha — authentic seafood"
+   ],
+   [
+    "h2",
+    "Korsakov — premium red caviar"
+   ],
+   [
+    "h2",
+    "Red Gold — premium red fish"
+   ],
+   [
+    "h2",
+    "From clean water to your desk."
+   ],
+   [
+    "h2",
+    "Types of fish"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 26,
+  "imgs": 26
+ },
+ {
+  "url": "https://v-seafood.ru/en/",
+  "title": "Victoria - Fish and Red caviar",
+  "desc": "Victoria Company is a manufacturer of high quality fish and caviar. Salted, dried fish, red caviar in bulk. Avacha and Korsakov brands.",
+  "canon": "https://v-seafood.ru/en/home-page/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "en-US",
+  "og": {
+   "og:locale": "en_US",
+   "og:locale:alternate": "ru_RU",
+   "og:type": "website",
+   "og:title": "Victoria - Fish and Red caviar",
+   "og:description": "Victoria Company is a manufacturer of high quality fish and caviar. Salted, dried fish, red caviar in bulk. Avacha and Korsakov brands.",
+   "og:url": "https://v-seafood.ru/en/home-page/",
+   "og:site_name": "Victoria",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/10/ENloOW4d1Ck.jpg",
+   "og:image:width": "960",
+   "og:image:height": "960",
+   "og:image:type": "image/jpeg"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/home-page/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Discover the taste of authentic seafood delicacies"
+   ],
+   [
+    "h1",
+    "Discover the taste of authentic seafood delicacies"
+   ],
+   [
+    "h2",
+    "Tradition and quality in one company"
+   ],
+   [
+    "h2",
+    "Quality that is trusted"
+   ],
+   [
+    "h2",
+    "Our partners"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 28,
+  "imgs": 28
+ },
+ {
+  "url": "https://v-seafood.ru/en/home-page/",
+  "title": "Victoria - Fish and Red caviar",
+  "desc": "Victoria Company is a manufacturer of high quality fish and caviar. Salted, dried fish, red caviar in bulk. Avacha and Korsakov brands.",
+  "canon": "https://v-seafood.ru/en/home-page/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "en-US",
+  "og": {
+   "og:locale": "en_US",
+   "og:locale:alternate": "ru_RU",
+   "og:type": "website",
+   "og:title": "Victoria - Fish and Red caviar",
+   "og:description": "Victoria Company is a manufacturer of high quality fish and caviar. Salted, dried fish, red caviar in bulk. Avacha and Korsakov brands.",
+   "og:url": "https://v-seafood.ru/en/home-page/",
+   "og:site_name": "Victoria",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/10/ENloOW4d1Ck.jpg",
+   "og:image:width": "960",
+   "og:image:height": "960",
+   "og:image:type": "image/jpeg"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/home-page/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Discover the taste of authentic seafood delicacies"
+   ],
+   [
+    "h1",
+    "Discover the taste of authentic seafood delicacies"
+   ],
+   [
+    "h2",
+    "Tradition and quality in one company"
+   ],
+   [
+    "h2",
+    "Quality that is trusted"
+   ],
+   [
+    "h2",
+    "Our partners"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 28,
+  "imgs": 28
+ },
+ {
+  "url": "https://v-seafood.ru/en/about-company/",
+  "title": "About company - Victoria",
+  "desc": "Victoria is a reliable producer of high quality fish and caviar and includes the well-known brands Avacha and Korsakov.",
+  "canon": "https://v-seafood.ru/en/about-company/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "en-US",
+  "og": {
+   "og:locale": "en_US",
+   "og:locale:alternate": "ru_RU",
+   "og:type": "article",
+   "og:title": "About company - Victoria",
+   "og:description": "Victoria is a reliable producer of high quality fish and caviar and includes the well-known brands Avacha and Korsakov.",
+   "og:url": "https://v-seafood.ru/en/about-company/",
+   "og:site_name": "Victoria",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/11/v_foto26-min.png"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/about/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/about-company/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "About company"
+   ],
+   [
+    "h2",
+    "Leaders in the seafood market"
+   ],
+   [
+    "h2",
+    "From clean water to your desk"
+   ],
+   [
+    "h2",
+    "Our key values"
+   ],
+   [
+    "h5",
+    "High quality standards"
+   ],
+   [
+    "h5",
+    "Environmental responsibility"
+   ],
+   [
+    "h5",
+    "Innovation and development"
+   ],
+   [
+    "h5",
+    "Consumer care"
+   ],
+   [
+    "h2",
+    "Our partners"
+   ],
+   [
+    "h5",
+    "Trading networks"
+   ],
+   [
+    "h5",
+    "Mining companies"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 43,
+  "imgs": 43
+ },
+ {
+  "url": "https://v-seafood.ru/en/products/",
+  "title": "Products - Victoria",
+  "desc": null,
+  "canon": "https://v-seafood.ru/en/products/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "en-US",
+  "og": {
+   "og:locale": "en_US",
+   "og:locale:alternate": "ru_RU",
+   "og:type": "article",
+   "og:title": "Products - Victoria",
+   "og:description": "Products Our brands Victoria Company represents three unique brands – Avacha, Korsakov and Red Gold, each created to give you the best sea delicacies. We carefully monitor the quality of our products to ensure that each product meets the highest standards. Avacha — authentic seafood Under the Avacha brand we produce a wide range of natural […]",
+   "og:url": "https://v-seafood.ru/en/products/",
+   "og:site_name": "Victoria",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/12/avacha_logo.png",
+   "og:image:width": "567",
+   "og:image:height": "425",
+   "og:image:type": "image/png"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/brands/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/products/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Products"
+   ],
+   [
+    "h2",
+    "Our brands"
+   ],
+   [
+    "h2",
+    "Avacha — authentic seafood"
+   ],
+   [
+    "h2",
+    "Korsakov — premium red caviar"
+   ],
+   [
+    "h2",
+    "Red Gold — premium red fish"
+   ],
+   [
+    "h2",
+    "From clean water to your desk."
+   ],
+   [
+    "h2",
+    "Types of fish"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 26,
+  "imgs": 26
+ },
+ {
+  "url": "https://v-seafood.ru/en/avacha-brand/",
+  "title": "Avacha brand products - Victoria",
+  "desc": "Avacha brand products - a wide range of real seafood. Salted fish, dried fish, red caviar, structured caviar.",
+  "canon": "https://v-seafood.ru/en/avacha-brand/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "en-US",
+  "og": {
+   "og:locale": "en_US",
+   "og:locale:alternate": "ru_RU",
+   "og:type": "article",
+   "og:title": "Avacha brand products - Victoria",
+   "og:description": "Avacha brand products - a wide range of real seafood. Salted fish, dried fish, red caviar, structured caviar.",
+   "og:url": "https://v-seafood.ru/en/avacha-brand/",
+   "og:site_name": "Victoria",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/12/avacha_logo.png",
+   "og:image:width": "567",
+   "og:image:height": "425",
+   "og:image:type": "image/png"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/avacha/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/avacha-brand/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Products of the brand Avacha"
+   ],
+   [
+    "h2",
+    "Red fish"
+   ],
+   [
+    "h2",
+    "Salted fish"
+   ],
+   [
+    "h2",
+    "Products from Trout"
+   ],
+   [
+    "h3",
+    "Trout fillet piece lightly salted"
+   ],
+   [
+    "h3",
+    "Trout slices lightly salted"
+   ],
+   [
+    "h3",
+    "Trout slices lightly salted Private Label FishHouse"
+   ],
+   [
+    "h2",
+    "Products from Sockeye Salmon"
+   ],
+   [
+    "h3",
+    "Sockeye salmon fillet piece lightly salted"
+   ],
+   [
+    "h3",
+    "Sockeye salmon slices lightly salted"
+   ],
+   [
+    "h2",
+    "Products from Pink Salmon"
+   ],
+   [
+    "h3",
+    "Pink salmon slices lightly salted"
+   ],
+   [
+    "h2",
+    "Products from Chum Salmon"
+   ],
+   [
+    "h3",
+    "Chum salmon lightly salted clothing file"
+   ],
+   [
+    "h3",
+    "Chum salmon slices lightly salted"
+   ],
+   [
+    "h3",
+    "Cold smoked chum salmon pieces on skin"
+   ],
+   [
+    "h3",
+    "Chum salmon slices lightly salted Private Label FishHouse"
+   ],
+   [
+    "h2",
+    "Dried products"
+   ],
+   [
+    "h2",
+    "The product line"
+   ],
+   [
+    "h3",
+    "Dried pollock caviar"
+   ],
+   [
+    "h3",
+    "Trout sticks dried"
+   ],
+   [
+    "h3",
+    "Smelt"
+   ],
+   [
+    "h3",
+    "Pink salmon balyk"
+   ],
+   [
+    "h3",
+    "Sockeye salmon balyk"
+   ],
+   [
+    "h2",
+    "Caviar products"
+   ],
+   [
+    "h2",
+    "Red caviar"
+   ],
+   [
+    "h3",
+    "Chum salmon caviar Avacha"
+   ],
+   [
+    "h3",
+    "Pink salmon caviar Avacha"
+   ],
+   [
+    "h3",
+    "Salmon caviar Avacha"
+   ],
+   [
+    "h3",
+    "Salmon caviar Avacha"
+   ],
+   [
+    "h3",
+    "Pink salmon caviar Avacha"
+   ],
+   [
+    "h3",
+    "Chum salmon caviar Avacha"
+   ],
+   [
+    "h3",
+    "Granular salmon caviar Avacha"
+   ],
+   [
+    "h3",
+    "Granular salmon caviar Avacha"
+   ],
+   [
+    "h2",
+    "Structured caviar"
+   ],
+   [
+    "h3",
+    "Halibut caviar \"Structured\""
+   ],
+   [
+    "h3",
+    "Salmon caviar \"Structured\""
+   ],
+   [
+    "h3",
+    "Salmon caviar \"Structured\""
+   ],
+   [
+    "h3",
+    "Red caviar “Imitated” Private Label"
+   ],
+   [
+    "h3",
+    "Black caviar “Imitated” Private Label"
+   ],
+   [
+    "h2",
+    "Caviar of partial fish"
+   ],
+   [
+    "h3",
+    "Pollock caviar pierced salted salty"
+   ],
+   [
+    "h3",
+    "Cod caviar pierced salted salty"
+   ],
+   [
+    "h3",
+    "Salted pierced halibut caviar (black)"
+   ],
+   [
+    "h3",
+    "Delicacy salted herring caviar"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 14,
+  "imgs": 46
+ },
+ {
+  "url": "https://v-seafood.ru/en/korsakov-brand/",
+  "title": "Korsakov brand products - Victoria",
+  "desc": "Korsakov brand products - premium red caviar of salmon fish. Salmon caviar grainy “Korsakov 1853” wholesale. High quality.",
+  "canon": "https://v-seafood.ru/en/korsakov-brand/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "en-US",
+  "og": {
+   "og:locale": "en_US",
+   "og:locale:alternate": "ru_RU",
+   "og:type": "article",
+   "og:title": "Korsakov brand products - Victoria",
+   "og:description": "Korsakov brand products - premium red caviar of salmon fish. Salmon caviar grainy “Korsakov 1853” wholesale. High quality.",
+   "og:url": "https://v-seafood.ru/en/korsakov-brand/",
+   "og:site_name": "Victoria",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/10/korsakov-min.png",
+   "og:image:width": "567",
+   "og:image:height": "425",
+   "og:image:type": "image/png"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/korsakov/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/korsakov-brand/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Products of the brand Korsakov"
+   ],
+   [
+    "h2",
+    "Red caviar"
+   ],
+   [
+    "h2",
+    "Красная икра"
+   ],
+   [
+    "h2",
+    "Korsakov - premium red caviar"
+   ],
+   [
+    "h2",
+    "The product line"
+   ],
+   [
+    "h3",
+    "Pink salmon caviar granular Korsakov"
+   ],
+   [
+    "h3",
+    "Chum salmon caviar granular Korsakov"
+   ],
+   [
+    "h3",
+    "Trout caviar granular Korsakov"
+   ],
+   [
+    "h3",
+    "Pink salmon caviar granular Korsakov"
+   ],
+   [
+    "h3",
+    "Pink salmon caviar granular Korsakov"
+   ],
+   [
+    "h3",
+    "Chum salmon caviar granular Korsakov"
+   ],
+   [
+    "h3",
+    "Trout caviar granular Korsakov"
+   ],
+   [
+    "h3",
+    "Red salmon caviar granular Korsakov"
+   ],
+   [
+    "h3",
+    "Pink salmon caviar granular Korsakov"
+   ],
+   [
+    "h3",
+    "Chum salmon caviar granular Korsakov"
+   ],
+   [
+    "h3",
+    "Trout caviar granular Korsakov"
+   ],
+   [
+    "h3",
+    "Red salmon caviar granular Korsakov"
+   ],
+   [
+    "h3",
+    "Chum salmon caviar granular Korsakov"
+   ],
+   [
+    "h3",
+    "Red salmon caviar granular Korsakov"
+   ],
+   [
+    "h3",
+    "Salmon caviar granular Korsakov"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 14,
+  "imgs": 29
+ },
+ {
+  "url": "https://v-seafood.ru/en/red-gold/",
+  "title": "Red Gold brand products - Victoria",
+  "desc": "Red Gold brand premium products - a wide range of lightly salted fish and cold smoked fish of reference quality.",
+  "canon": "https://v-seafood.ru/en/red-gold/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "en-US",
+  "og": {
+   "og:locale": "en_US",
+   "og:locale:alternate": "ru_RU",
+   "og:type": "article",
+   "og:title": "Red Gold brand products - Victoria",
+   "og:description": "Red Gold brand premium products - a wide range of lightly salted fish and cold smoked fish of reference quality.",
+   "og:url": "https://v-seafood.ru/en/red-gold/",
+   "og:site_name": "Victoria",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2025/05/ryba_kz_2-min.png",
+   "og:image:width": "947",
+   "og:image:height": "855",
+   "og:image:type": "image/png"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/krasnoe-zoloto/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/red-gold/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Products of the brand Red Gold"
+   ],
+   [
+    "h2",
+    "Premium quality standard"
+   ],
+   [
+    "h2",
+    "Lightly salted fish"
+   ],
+   [
+    "h2",
+    "The product line"
+   ],
+   [
+    "h3",
+    "Trout fillet piece lightly salted"
+   ],
+   [
+    "h3",
+    "Trout slices lightly salted"
+   ],
+   [
+    "h3",
+    "Sockeye salmon fillet piece lightly salted"
+   ],
+   [
+    "h3",
+    "Sockeye salmon slices lightly salted"
+   ],
+   [
+    "h3",
+    "Pink salmon slices lightly salted"
+   ],
+   [
+    "h2",
+    "Cold smoked fish"
+   ],
+   [
+    "h2",
+    "The product line"
+   ],
+   [
+    "h3",
+    "Cold smoked trout fillet piece"
+   ],
+   [
+    "h3",
+    "Cold smoked trout slices"
+   ],
+   [
+    "h3",
+    "Cold smoked sockeye salmon fillet piece"
+   ],
+   [
+    "h3",
+    "Cold smoked sockeye salmon slices"
+   ],
+   [
+    "h3",
+    "Cold smoked chum salmon piece"
+   ],
+   [
+    "h3",
+    "Cold smoked chum salmon slices"
+   ],
+   [
+    "h3",
+    "Cold smoked pink salmon slices"
+   ],
+   [
+    "h2",
+    "Get the current price list and catalog"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[email]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_bc7ac8c]",
+      null,
+      true
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 14,
+  "imgs": 26
+ },
+ {
+  "url": "https://v-seafood.ru/en/cooperation-2/",
+  "title": "Fish and caviar wholesale from the manufacturer - Victoria",
+  "desc": "Fish and caviar wholesale from the manufacturer Victoria. Salted fish, dried fish, red caviar, seafood. Brands “Avacha” and “Korsakov”.",
+  "canon": "https://v-seafood.ru/en/cooperation-2/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "en-US",
+  "og": {
+   "og:locale": "en_US",
+   "og:locale:alternate": "ru_RU",
+   "og:type": "article",
+   "og:title": "Fish and caviar wholesale from the manufacturer - Victoria",
+   "og:description": "Fish and caviar wholesale from the manufacturer Victoria. Salted fish, dried fish, red caviar, seafood. Brands “Avacha” and “Korsakov”.",
+   "og:url": "https://v-seafood.ru/en/cooperation-2/",
+   "og:site_name": "Victoria",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/12/v_foto55-min.jpg"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/cooperation/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/cooperation-2/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Fish and caviar wholesale from the manufacturer"
+   ],
+   [
+    "h3",
+    "More than 25 years in the seafood market"
+   ],
+   [
+    "h3",
+    "Fast delivery throughout the Russia"
+   ],
+   [
+    "h3",
+    "We produce more than 2000 tons of products"
+   ],
+   [
+    "h3",
+    "Wide product line"
+   ],
+   [
+    "h2",
+    "Our products"
+   ],
+   [
+    "h3",
+    "Red caviar"
+   ],
+   [
+    "h3",
+    "Caviar products"
+   ],
+   [
+    "h3",
+    "Salted fish"
+   ],
+   [
+    "h3",
+    "Dried products"
+   ],
+   [
+    "h2",
+    "Get the current price list and catalog"
+   ],
+   [
+    "h2",
+    "About company"
+   ],
+   [
+    "h2",
+    "Why it's beneficial and reliable with us?"
+   ],
+   [
+    "h3",
+    "Strict control at every stage"
+   ],
+   [
+    "h3",
+    "Brands that are known and loved"
+   ],
+   [
+    "h3",
+    "Discounts and personal conditions"
+   ],
+   [
+    "h3",
+    "Quality guarantee"
+   ],
+   [
+    "h2",
+    "Get a personalized offer"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_bc7ac8c]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "select",
+      null,
+      "form_fields[field_0aad989]",
+      null,
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[field_65fc30d]",
+      "City or region",
+      false
+     ],
+     [
+      "textarea",
+      null,
+      "form_fields[message]",
+      "Message",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_975fc73]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 18,
+  "imgs": 18
+ },
+ {
+  "url": "https://v-seafood.ru/en/vacancies/",
+  "title": "Vacancies - Victoria",
+  "desc": "Working at Victoria is not just a profession, but a contribution to the production of high quality seafood that we are proud of. Vacancies.",
+  "canon": "https://v-seafood.ru/en/vacancies/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "en-US",
+  "og": {
+   "og:locale": "en_US",
+   "og:type": "article",
+   "og:title": "Vacancies - Victoria",
+   "og:description": "Working at Victoria is not just a profession, but a contribution to the production of high quality seafood that we are proud of. Vacancies.",
+   "og:url": "https://v-seafood.ru/en/vacancies/",
+   "og:site_name": "Victoria",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/11/growth.png",
+   "og:image:width": "256",
+   "og:image:height": "256",
+   "og:image:type": "image/png"
+  },
+  "hreflang": [],
+  "h": [
+   [
+    "h1",
+    "Vacancies"
+   ],
+   [
+    "h2",
+    "Together creating quality and trust"
+   ],
+   [
+    "h2",
+    "We offer"
+   ],
+   [
+    "h2",
+    "Company vacancies"
+   ],
+   [
+    "h3",
+    "Operator of the \"Honest Sign\" system/labeling specialist"
+   ],
+   [
+    "h3",
+    "Fish and seafood sales manager"
+   ],
+   [
+    "h3",
+    "Production line operator (fish products)"
+   ],
+   [
+    "h2",
+    "Start your career with us!"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "FULL NAME",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      true
+     ],
+     [
+      "textarea",
+      null,
+      "form_fields[message]",
+      "Message",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_1be0d65]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [
+   "mailto:job@v-seafood.ru"
+  ],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "job@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 18,
+  "imgs": 18
+ },
+ {
+  "url": "https://v-seafood.ru/en/press-center/",
+  "title": "Press Center - Victoria",
+  "desc": "News about seafood. Fish and caviar from the company Victoria. Avacha and Korsakov brands.",
+  "canon": "https://v-seafood.ru/en/press-center/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "en-US",
+  "og": {
+   "og:locale": "en_US",
+   "og:locale:alternate": "ru_RU",
+   "og:type": "article",
+   "og:title": "Press Center - Victoria",
+   "og:description": "News about seafood. Fish and caviar from the company Victoria. Avacha and Korsakov brands.",
+   "og:url": "https://v-seafood.ru/en/press-center/",
+   "og:site_name": "Victoria"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/info/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/press-center/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Press Center"
+   ],
+   [
+    "h3",
+    "New line of lightly salted salmon fish under AVACHA brand"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 13,
+  "imgs": 13
+ },
+ {
+  "url": "https://v-seafood.ru/en/contact/",
+  "title": "Contacts - Victoria",
+  "desc": "Victoria Company. Sales department: +7 (495) 419-00-65, +7 (985) 465-55-75. Address: Moscow region, Pushkinsky district, Lesniye Polyany village, 7, Tsentralnaya str.",
+  "canon": "https://v-seafood.ru/en/contact/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "en-US",
+  "og": {
+   "og:locale": "en_US",
+   "og:locale:alternate": "ru_RU",
+   "og:type": "article",
+   "og:title": "Contacts - Victoria",
+   "og:description": "Victoria Company. Sales department: +7 (495) 419-00-65, +7 (985) 465-55-75. Address: Moscow region, Pushkinsky district, Lesniye Polyany village, 7, Tsentralnaya str.",
+   "og:url": "https://v-seafood.ru/en/contact/",
+   "og:site_name": "Victoria"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/contacts/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/contact/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Contacts"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "textarea",
+      null,
+      "form_fields[message]",
+      "Message",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_bfe221b]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75",
+   "+7(495)419-00-65"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 12,
+  "imgs": 12
+ },
+ {
+  "url": "https://v-seafood.ru/en/privacy-policy-en/",
+  "title": "Privacy Policy - Victoria",
+  "desc": null,
+  "canon": "https://v-seafood.ru/en/privacy-policy-en/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "en-US",
+  "og": {
+   "og:locale": "en_US",
+   "og:locale:alternate": "ru_RU",
+   "og:type": "article",
+   "og:title": "Privacy Policy - Victoria",
+   "og:description": "Privacy Policy Policy on personal data processing 1. General Provisions This personal data processing policy has been drawn up in accordance with the requirements of the Federal Law of 27.07.2006. No. 152-FL “On Personal Data” (hereinafter referred to as the Law on Personal Data) and defines the procedure for processing personal data and measures to […]",
+   "og:url": "https://v-seafood.ru/en/privacy-policy-en/",
+   "og:site_name": "Victoria"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/privacy-policy/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/privacy-policy-en/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Privacy Policy"
+   ],
+   [
+    "h4",
+    "Policy on personal data processing"
+   ],
+   [
+    "h5",
+    "1. General Provisions"
+   ],
+   [
+    "h5",
+    "2. Basic concepts used in the Policy"
+   ],
+   [
+    "h5",
+    "3. Basic rights and obligations of the Operator"
+   ],
+   [
+    "h5",
+    "4. Basic rights and obligations of personal data subjects"
+   ],
+   [
+    "h5",
+    "5. Principles of personal data processing"
+   ],
+   [
+    "h5",
+    "6. Purposes of personal data processing"
+   ],
+   [
+    "h5",
+    "7. Conditions of personal data processing"
+   ],
+   [
+    "h5",
+    "8. Procedure for collection, storage, transfer and other types of personal data processing"
+   ],
+   [
+    "h5",
+    "9. List of actions performed by the Operator with the received personal data"
+   ],
+   [
+    "h5",
+    "10. Cross-border transfer of personal data"
+   ],
+   [
+    "h5",
+    "11. Confidentiality of personal data"
+   ],
+   [
+    "h5",
+    "12. Final provisions"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 12,
+  "imgs": 12
+ },
+ {
+  "url": "https://v-seafood.ru/en/thanks-page/",
+  "title": "Thanks page - Victoria",
+  "desc": null,
+  "canon": "https://v-seafood.ru/en/thanks-page/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "en-US",
+  "og": {
+   "og:locale": "en_US",
+   "og:locale:alternate": "ru_RU",
+   "og:type": "article",
+   "og:title": "Thanks page - Victoria",
+   "og:description": "Thank you for your request Soon our manager will contact you during working hours and advise you on all questions. Return to home page",
+   "og:url": "https://v-seafood.ru/en/thanks-page/",
+   "og:site_name": "Victoria"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/thanks/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/thanks-page/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "Thank you for your request"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 12,
+  "imgs": 12
+ },
+ {
+  "url": "https://v-seafood.ru/en/new-line-of-lightly-salted-salmon-fish-under-avacha-brand/",
+  "title": "New line of lightly salted salmon fish under AVACHA brand - Victoria",
+  "desc": null,
+  "canon": "https://v-seafood.ru/en/new-line-of-lightly-salted-salmon-fish-under-avacha-brand/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "en-US",
+  "og": {
+   "og:locale": "en_US",
+   "og:locale:alternate": "ru_RU",
+   "og:type": "article",
+   "og:title": "New line of lightly salted salmon fish under AVACHA brand - Victoria",
+   "og:description": "We are pleased to introduce our new range of lightly salted salmon fish – a true gourmet delicacy! In this category you will find a variety of species such as pink salmon, sockeye and chum salmon. Victoria LLC products under AVACHA brand are created in close cooperation with the leading enterprises of Kamchatka, including Vostochny […]",
+   "og:url": "https://v-seafood.ru/en/new-line-of-lightly-salted-salmon-fish-under-avacha-brand/",
+   "og:site_name": "Victoria",
+   "og:image": "https://v-seafood.ru/viktoria/uploads/2024/12/avacha_brand3-min.jpg",
+   "og:image:width": "1920",
+   "og:image:height": "1080",
+   "og:image:type": "image/jpeg"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/novaya-linejka-slabosolenoj-lososevoj-ryby-pod-brendom-avacha/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/new-line-of-lightly-salted-salmon-fish-under-avacha-brand/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "New line of lightly salted salmon fish under AVACHA brand"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 13,
+  "imgs": 13
+ },
+ {
+  "url": "https://v-seafood.ru/en/category/news-en/",
+  "title": "Архивы News - Victoria",
+  "desc": null,
+  "canon": "https://v-seafood.ru/en/category/news-en/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "lang": "en-US",
+  "og": {
+   "og:locale": "en_US",
+   "og:locale:alternate": "ru_RU",
+   "og:type": "article",
+   "og:title": "Архивы News - Victoria",
+   "og:url": "https://v-seafood.ru/en/category/news-en/",
+   "og:site_name": "Victoria"
+  },
+  "hreflang": [
+   [
+    "ru",
+    "https://v-seafood.ru/category/news/"
+   ],
+   [
+    "en",
+    "https://v-seafood.ru/en/category/news-en/"
+   ]
+  ],
+  "h": [
+   [
+    "h1",
+    "News"
+   ]
+  ],
+  "forms": [
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Name",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Phone*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "City or region",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_f4b00a0]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   },
+   {
+    "action": null,
+    "id": null,
+    "fields": [
+     [
+      "input",
+      "text",
+      "form_fields[name]",
+      "Имя",
+      false
+     ],
+     [
+      "input",
+      "tel",
+      "form_fields[tel]",
+      "Телефон*",
+      true
+     ],
+     [
+      "input",
+      "email",
+      "form_fields[field_7ef8e8a]",
+      "Email",
+      false
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[field_12321be]",
+      "Город или регион",
+      false
+     ],
+     [
+      "input",
+      "checkbox",
+      "form_fields[field_b920522]",
+      null,
+      true
+     ],
+     [
+      "input",
+      "text",
+      "form_fields[mail]",
+      null,
+      false
+     ]
+    ]
+   }
+  ],
+  "tel": [
+   "tel:+74954190065",
+   "tel:+74954190065,117",
+   "tel:+79854655575"
+  ],
+  "mail": [],
+  "emails_txt": [
+   "info@v-seafood.ru",
+   "sales@v-seafood.ru"
+  ],
+  "phones_txt": [
+   "+7 (495) 419-00-65",
+   "+7 (985) 465-55-75"
+  ],
+  "ext": [
+   "https://t.me/vseafood",
+   "https://vk.com/vseafood"
+  ],
+  "noalt": 12,
+  "imgs": 12
+ }
+]

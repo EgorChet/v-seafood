@@ -1,0 +1,109 @@
+<script setup>
+import { ref, watch, nextTick, onMounted, onBeforeUnmount } from 'vue'
+import { useRoute } from 'vue-router'
+import { useHead } from '@unhead/vue'
+import manropeCyr from '@fontsource-variable/manrope/files/manrope-cyrillic-wght-normal.woff2?url'
+import manropeLat from '@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2?url'
+import serifCyr from '@fontsource-variable/source-serif-4/files/source-serif-4-cyrillic-wght-normal.woff2?url'
+import serifLat from '@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-normal.woff2?url'
+import SiteHeader from './components/SiteHeader.vue'
+import SiteFooter from './components/SiteFooter.vue'
+import AppUpdateBanner from './components/AppUpdateBanner.vue'
+import { useLocale } from './composables/useLocale.js'
+
+useHead({
+  link: [manropeCyr, manropeLat, serifCyr, serifLat].map((href) => ({
+    rel: 'preload',
+    as: 'font',
+    type: 'font/woff2',
+    href,
+    crossorigin: 'anonymous',
+  })),
+})
+
+const bar = ref(null)
+const route = useRoute()
+const { ui, isEn, homeTo } = useLocale()
+
+const barHidden = ref(false)
+const CTA_SEL = 'main .lead, main .cta-band, main .js-primary-cta'
+let io = null
+const visible = new Set()
+const watchCta = () => {
+  io?.disconnect()
+  visible.clear()
+  barHidden.value = false
+  if (typeof IntersectionObserver === 'undefined') return
+  io = new IntersectionObserver((entries) => {
+    for (const e of entries) e.isIntersecting ? visible.add(e.target) : visible.delete(e.target)
+    barHidden.value = visible.size > 0
+  })
+  document.querySelectorAll(CTA_SEL).forEach((el) => io.observe(el))
+}
+watch(
+  () => route.fullPath,
+  () => nextTick(() => setTimeout(watchCta, 350)),
+)
+
+let raf = 0
+const onScroll = () => {
+  if (raf) return
+  raf = requestAnimationFrame(() => {
+    raf = 0
+    const y = window.scrollY
+    document.documentElement.style.setProperty('--scroll', y)
+    const max = document.documentElement.scrollHeight - window.innerHeight
+    if (bar.value) bar.value.style.transform = `scaleX(${max > 0 ? Math.min(y / max, 1) : 0})`
+  })
+}
+
+const SEL = '.card, .tile, .product'
+const move = (e) => {
+  const el = e.target.closest?.(SEL)
+  if (!el) return
+  const r = el.getBoundingClientRect()
+  const px = (e.clientX - r.left) / r.width
+  const py = (e.clientY - r.top) / r.height
+  el.style.setProperty('--rx', `${((px - 0.5) * 6).toFixed(2)}deg`)
+  el.style.setProperty('--ry', `${((0.5 - py) * 6).toFixed(2)}deg`)
+}
+const leave = (e) => {
+  const el = e.target.closest?.(SEL)
+  if (!el || el.contains(e.relatedTarget)) return
+  el.style.setProperty('--rx', '0deg')
+  el.style.setProperty('--ry', '0deg')
+}
+
+onMounted(() => {
+  window.addEventListener('scroll', onScroll, { passive: true })
+  onScroll()
+  setTimeout(watchCta, 350)
+  const fine =
+    window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
+    !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  if (fine) {
+    document.addEventListener('pointermove', move, { passive: true })
+    document.addEventListener('pointerout', leave, { passive: true })
+  }
+})
+onBeforeUnmount(() => {
+  io?.disconnect()
+  window.removeEventListener('scroll', onScroll)
+})
+</script>
+
+<template>
+  <div class="progress" ref="bar" aria-hidden="true" />
+  <SiteHeader />
+  <main>
+    <router-view />
+  </main>
+  <SiteFooter />
+  <AppUpdateBanner />
+  <div class="float-cta" :class="{ 'is-hidden': barHidden }">
+    <router-link class="float-cta__inner js-float-cta" :to="isEn ? '/en/contacts#lead' : '/contacts#lead'">
+      <span>{{ ui.floatCta }}</span>
+      <span aria-hidden="true">→</span>
+    </router-link>
+  </div>
+</template>
