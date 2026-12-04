@@ -56,8 +56,7 @@ const L = (ru, en) => (isEn.value ? en : ru)
     </div>
     <div class="hero__shade" aria-hidden="true" />
     <div class="hero__content container">
-      <p class="eyebrow">{{ site.founded }} · {{ tx(site.tagline) }}</p>
-      <h1>
+            <h1>
         <template v-for="(p, i) in h1parts" :key="i"><span :class="{ accent: p.a }">{{ p.t }}</span></template>
       </h1>
       <div class="hero__cta">
@@ -154,19 +153,13 @@ const L = (ru, en) => (isEn.value ? en : ru)
     </div>
   </section>
 
-  <section class="section vs-partners">
-    <div class="container">
-      <div class="vs-head" v-reveal>
-        <p class="eyebrow">{{ ui.partners }}</p>
-        <h2>{{ ui.retailers }}</h2>
-        <p>{{ L('Наша продукция представлена практически во всех федеральных сетях по всей России.', 'Our products are available in nearly all federal retail chains across Russia.') }}</p>
-      </div>
-      <div class="partners" v-reveal>
-        <div v-for="p in content.retailPartners" :key="p.file" class="partners__item">
-          <img :src="img(p.file)" :alt="p.name" width="160" height="80" loading="lazy" />
-        </div>
-      </div>
+  <section class="section vs-partners vs-hpart">
+    <div class="container vs-wide">
+      <h2 v-reveal>{{ L('Наши', 'Our') }} <span class="accent">{{ L('партнеры', 'partners') }}</span></h2>
+      <h3 class="vs-partners__h">{{ ui.retailers }}</h3>
+      <p>{{ L('Наша продукция представлена практически во всех федеральных сетях по всей России.', 'Our products are available in nearly all federal retail chains across Russia.') }}</p>
     </div>
+    <div class="vs-marquee"><div class="vs-marquee__track"><img v-for="(p, i) in [...content.retailPartners, ...content.retailPartners]" :key="i" :src="img(p.file)" :alt="p.name" height="64" loading="lazy" /></div></div>
   </section>
 
   <section id="lead" class="section vs-cta">
