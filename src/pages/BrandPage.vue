@@ -41,6 +41,7 @@ useSeo({
 </script>
 
 <template>
+  <div :class="`brand-${brand.slug}`">
   <header class="vs-bhero">
     <img class="vs-bhero__bg" :src="img(vis.bg)" :style="{ '--pos': vis.pos, '--pos-m': vis.posM }" :alt="tx(brand.name)" width="1600" height="900" fetchpriority="high" />
     <span class="vs-bhero__shade" :style="{ backgroundImage: vis.shade }" />
@@ -60,23 +61,15 @@ useSeo({
       <div>
         <p class="eyebrow">{{ tx(brand.name) }}</p>
         <h2>{{ tx(story.introTitle) }}</h2>
-        <p>{{ isKors ? sections[0].text : tx(story.intro) }}</p>
-        <dl v-if="isKors && sections[0].facts" class="vs-facts">
-          <div v-for="f in sections[0].facts" :key="f.k"><dt>{{ f.k }}</dt><dd>{{ f.v }}</dd></div>
-        </dl>
-        <div v-if="brand.slug === 'krasnoe-zoloto'" class="vs-producers">
-          <h3>{{ L('Наши поставщики сырья на Камчатке', 'Our raw material suppliers in Kamchatka') }}</h3>
-          <div class="partners">
-            <div v-for="p in content.producers" :key="p.file" class="partners__item"><img :src="img(p.file)" :alt="p.name" width="160" height="80" loading="lazy" /></div>
-          </div>
-        </div>
-      </div>
-      <figure class="vs-intro__pic" :class="{ 'vs-intro__pic--free': brand.slug === 'avacha' }"><img :src="img(story.infoImg)" :alt="tx(brand.name)" width="900" height="600" loading="lazy" /></figure>
+        <p v-for="(t, ti) in (isKors ? sections[0].text : tx(story.intro)).split('\n\n')" :key="ti">{{ t }}</p>
+        
+              </div>
+      <figure class="vs-intro__pic vs-intro__pic--free"><img :src="img(story.infoImg)" :alt="tx(brand.name)" width="900" height="600" loading="lazy" /></figure>
     </div>
   </section>
 
   <template v-for="(s, si) in sections" :key="s.id">
-    <section :id="s.id" class="vs-band" :class="{ 'vs-band--flat': s.groups }">
+    <section :id="s.id" class="vs-band vs-band--flat">
       <img class="vs-band__bg" :src="img(s.img)" :alt="s.title" width="1600" height="900" loading="lazy" />
       <span class="vs-band__shade" />
       <div class="container vs-band__in" v-reveal>
@@ -84,10 +77,10 @@ useSeo({
         <p class="vs-band__text">{{ bandText(s) }}</p>
       </div>
     </section>
-    <section class="section vs-lineup" :class="{ 'vs-lineup--titled': s.groups }">
+    <section class="section vs-lineup vs-lineup--titled">
       <div v-if="si === 0" id="catalog" class="vs-anchor" />
       <div class="container">
-        <template v-for="(g, gi) in (s.groups || [{ items: s.items }])" :key="gi">
+        <template v-for="(g, gi) in (s.groups || [{ title: L('Линейка продукции', 'Product line'), items: s.items }])" :key="gi">
           <h3 v-if="g.title" class="vs-gtitle" v-reveal><span v-html="accentLast(g.title)" /></h3>
           <div class="vs-pgrid" :class="{ 'vs-pgrid--top': !g.title }">
             <ProductCard v-for="(p, i) in g.items" :key="p.name + p.weight" :p="p" v-reveal="(i % 4) * 50" />
@@ -97,10 +90,16 @@ useSeo({
     </section>
   </template>
 
-  <section id="lead" class="section section--dark vs-formband">
-    <img class="vs-formband__bg" :src="img('photos/price-bg.webp')" alt="" width="1920" height="849" loading="lazy" />
-    <div class="container" style="max-width: 640px; position: relative" v-reveal>
-      <LeadForm :source="`brand-${brand.slug}`" :title="L('Получите актуальный прайс-лист и каталог', 'Get the current price list and catalogue')" with-email with-city />
+  <section id="lead" class="section section--dark vs-formband vs-cprice">
+    <img class="vs-formband__bg" :src="img('coop/price-bg.webp')" alt="" width="1920" height="700" loading="lazy" />
+    <div class="container vs-wide vs-cprice__in">
+      <div v-reveal>
+        <h2><span class="accent">{{ L('Получите', 'Get the') }}</span> {{ L('актуальный прайс-лист и каталог', 'current price list and catalogue') }}</h2>
+        <p>{{ L('Предоставим каталог с продукцией, актуальными ценами и коммерческим предложением.', 'We will provide a catalogue with products, current prices and a commercial offer.') }}</p>
+        <LeadForm :source="`brand-${brand.slug}`" title="" with-email with-city />
+      </div>
+      <img class="vs-cprice__cover" :src="img('coop/price-cover.webp')" alt="" width="300" height="410" loading="lazy" />
     </div>
   </section>
+  </div>
 </template>
