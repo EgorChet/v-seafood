@@ -52,12 +52,14 @@ export const site = {
     telegram: 'https://t.me/vseafood',
     vk: 'https://vk.com/vseafood',
   },
+  // Только проверяемые факты (на старом сайте цифр не было): год основания и состав каталога.
   stats: [
-    { to: 25, suffix: '+', label: { ru: 'лет на рынке', en: 'years on the market' } },
-    { to: 2000, suffix: ' т', label: { ru: 'продукции в год', en: 'tons per year' } },
-    { to: 150, suffix: '+', label: { ru: 'экспертов', en: 'experts' } },
-    { to: 70, suffix: '+', label: { ru: 'регионов', en: 'regions' } },
+    { to: 1999, suffix: '', plain: true, label: { ru: 'год основания', en: 'year founded' } },
+    { to: 3, suffix: '', label: { ru: 'собственных бренда', en: 'own brands' } },
+    { to: 58, suffix: '', label: { ru: 'позиций в каталоге', en: 'products in the catalogue' } },
+    { to: 11, suffix: '', label: { ru: 'торговых сетей-партнёров', en: 'retail chain partners' } },
   ],
+
   formEndpoint: import.meta.env.VITE_FORM_ENDPOINT || '',
   copyright: {
     ru: '©2024–2026 ООО «Виктория». Все права защищены. Использование материалов этого сайта возможно только со ссылкой на источник.',

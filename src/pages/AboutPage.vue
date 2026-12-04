@@ -20,7 +20,8 @@ useSeo({
 </script>
 
 <template>
-  <header class="page-hero">
+  <header class="page-hero has-img vs-phero">
+    <div class="page-hero__img" aria-hidden="true"><img :src="img('photos/factory.webp')" alt="" width="1500" height="853" fetchpriority="high" /></div>
     <div class="container">
       <p class="eyebrow">1999</p>
       <h1>{{ page.h1 }}</h1>
@@ -28,12 +29,12 @@ useSeo({
     </div>
   </header>
 
-  <section class="section" style="padding-top: 0">
+  <section class="section">
     <div class="container grid-2">
-      <img v-reveal :src="img('about-hero.webp')" :alt="page.h1" width="1200" height="1200" loading="lazy" style="border-radius: var(--radius)" />
-      <div v-reveal="80" class="grid-4">
-        <div v-for="(s, i) in site.stats" :key="i" class="stat">
-          <b><CountUp :to="s.to" />{{ s.suffix }}</b>
+      <figure v-reveal class="vs-about-pic"><img :src="img('about-hero.webp')" :alt="page.h1" width="1200" height="1200" loading="lazy" /></figure>
+      <div v-reveal="80" class="vs-stats vs-stats--2">
+        <div v-for="(s, i) in site.stats" :key="i" class="vs-stat">
+          <b><CountUp :to="s.to" :suffix="s.suffix" :plain="s.plain" /></b>
           <span>{{ tx(s.label) }}</span>
         </div>
       </div>
@@ -44,7 +45,8 @@ useSeo({
     <div class="container">
       <h2 v-reveal>{{ page.journeyTitle }}</h2>
       <div class="grid-3" style="margin-top: 1.25rem">
-        <article v-for="(j, i) in page.journey" :key="j.t" class="tile" v-reveal="i * 70">
+        <article v-for="(j, i) in page.journey" :key="j.t" class="tile vs-jtile" v-reveal="i * 70">
+          <img :src="img(['photos/sunset-beach.webp', 'photos/jars.webp', 'photos/quality.webp'][i])" alt="" width="600" height="340" loading="lazy" />
           <h3>{{ j.t }}</h3>
           <p>{{ j.d }}</p>
         </article>

@@ -1,4 +1,5 @@
 <script setup>
+import { img } from '../data/site.js'
 import { computed, onMounted } from 'vue'
 import { content } from '../data/content.js'
 import { useLocale } from '../composables/useLocale.js'
@@ -28,7 +29,8 @@ onMounted(() => {
 </script>
 
 <template>
-  <header class="page-hero">
+  <header class="page-hero has-img vs-phero">
+    <div class="page-hero__img" aria-hidden="true"><img :src="img('photos/beach-wide.webp')" alt="" width="1920" height="600" fetchpriority="high" /></div>
     <div class="container">
       <h1>{{ page.h1 }}</h1>
       <p>{{ address.full }}</p>
@@ -62,7 +64,7 @@ onMounted(() => {
           <a :href="site.social.vk" target="_blank" rel="noopener" data-track="vk_click" aria-label="VK"><SocialIcon name="vk" /></a>
         </div>
         <!-- TODO: точные lat/lng для JSON-LD -->
-        <div id="map" style="margin-top: 1.5rem; min-height: 320px; border-radius: var(--radius); overflow: hidden; background: #111" />
+        <div id="map" class="vs-map" />
       </div>
       <div id="lead" v-reveal="80">
         <LeadForm :source="'contacts'" :title="ui.ctaContact" with-email with-message />

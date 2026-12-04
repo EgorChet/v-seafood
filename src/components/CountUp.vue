@@ -7,6 +7,7 @@ const props = defineProps({
   to: { type: Number, required: true },
   suffix: { type: String, default: '' },
   duration: { type: Number, default: 2200 },
+  plain: Boolean,
 })
 
 const fmt = (n) => Math.round(n).toLocaleString('ru-RU').replace(/ /g, ' ')

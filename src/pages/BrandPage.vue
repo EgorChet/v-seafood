@@ -3,23 +3,25 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { img } from '../data/site.js'
 import { content, productsFor, t } from '../data/content.js'
+import { brandSections, brandStory, brandVisuals } from '../data/visuals.js'
 import { useLocale } from '../composables/useLocale.js'
 import { useSeo } from '../composables/useSeo.js'
 import LeadForm from '../components/LeadForm.vue'
+import ProductCard from '../components/ProductCard.vue'
 
 const route = useRoute()
 const { locale, ui, tx, isEn } = useLocale()
 
 const brand = computed(() => {
   const key = route.params.brand
-  return (
-    content.brands[key] ||
-    Object.values(content.brands).find((b) => b.slug === key || b.slugEn === key) ||
-    content.brands.avacha
-  )
+  return content.brands[key] || Object.values(content.brands).find((b) => b.slug === key || b.slugEn === key) || content.brands.avacha
 })
 const items = computed(() => productsFor(brand.value.slug))
+const sections = computed(() => brandSections(brand.value.slug, items.value, locale.value))
+const story = computed(() => brandStory[brand.value.slug])
+const vis = computed(() => brandVisuals[brand.value.slug])
 const path = computed(() => (isEn.value ? `/en/products/${brand.value.slugEn}` : `/products/${brand.value.slug}`))
+const L = (ru, en) => (isEn.value ? en : ru)
 
 useSeo({
   title: `${t(brand.value.name, locale.value)} — ${isEn.value ? 'Victoria' : 'Виктория'}`,
@@ -34,33 +36,66 @@ useSeo({
 </script>
 
 <template>
-  <header class="page-hero">
-    <div class="container">
-      <img :src="img(brand.logo)" :alt="tx(brand.name)" width="160" height="120" style="height: 64px; width: auto; margin-bottom: 1rem" />
-      <h1>{{ tx(brand.title) }}</h1>
-      <p>{{ tx(brand.blurb) }}</p>
-      <router-link class="btn js-primary-cta" style="margin-top: 0.5rem" :to="isEn ? '/en/contacts#lead' : '/contacts#lead'">{{ ui.ctaOffer }}</router-link>
+  <header class="vs-bhero">
+    <img class="vs-bhero__bg" :src="img(vis.bg)" :alt="tx(brand.name)" width="1600" height="900" fetchpriority="high" />
+    <span class="vs-bhero__shade" />
+    <div class="container vs-bhero__in">
+      <img class="vs-bhero__logo" :style="{ background: vis.logoBg }" :src="img(brand.logo)" :alt="tx(brand.name)" width="160" height="120" />
+      <p class="eyebrow">{{ tx(vis.tag) }}</p>
+      <h1>{{ tx(story.h1) }}</h1>
+      <p class="vs-bhero__lead">{{ tx(brand.blurb) }}</p>
+      <div class="hero__cta">
+        <a class="btn js-primary-cta" href="#lead">{{ ui.ctaOffer }}</a>
+        <a class="btn btn--ghost" href="#catalog">{{ L('Смотреть линейку', 'View the range') }}</a>
+      </div>
+      <ul class="vs-bhero__facts">
+        <li><b>{{ items.length }}</b> {{ L('позиций', 'products') }}</li>
+        <li v-for="s in sections" :key="s.id"><a :href="`#${s.id}`">{{ s.title }}</a></li>
+      </ul>
     </div>
   </header>
 
-  <section class="section" style="padding-top: 0">
-    <div class="container">
-      <div class="product-grid">
-        <article v-for="(p, i) in items" :key="p.name + p.weight" class="product" v-reveal="(i % 8) * 40">
-          <div class="product__body">
-            <h3>{{ p.name }}</h3>
-            <div class="product__meta">{{ p.weight }}</div>
-            <p style="font-size: 0.85rem; margin: 0.4rem 0 0">{{ p.details }}</p>
+  <section class="section vs-intro">
+    <div class="container vs-split" v-reveal>
+      <div>
+        <p class="eyebrow">{{ tx(brand.name) }}</p>
+        <h2>{{ tx(brand.title) }}</h2>
+        <p>{{ tx(story.intro) }}</p>
+        <div v-if="brand.slug === 'krasnoe-zoloto'" class="vs-producers">
+          <h3>{{ L('Наши поставщики сырья на Камчатке', 'Our raw material suppliers in Kamchatka') }}</h3>
+          <div class="partners">
+            <div v-for="p in content.producers" :key="p.file" class="partners__item"><img :src="img(p.file)" :alt="p.name" width="160" height="80" loading="lazy" /></div>
           </div>
-        </article>
+        </div>
       </div>
-      <p v-if="!items.length" class="muted">{{ isEn ? 'Catalogue is being updated.' : 'Каталог обновляется.' }}</p>
+      <figure class="vs-intro__pic"><img :src="img(story.infoImg)" :alt="tx(brand.name)" width="900" height="600" loading="lazy" /></figure>
     </div>
   </section>
 
-  <section id="lead" class="section section--soft">
+  <section v-for="(s, si) in sections" :id="s.id" :key="s.id" class="section vs-lineup" :class="{ 'vs-lineup--alt': si % 2 }">
+    <div id="catalog" v-if="si === 0" class="vs-anchor" />
+    <div class="container">
+      <div class="vs-lhead" v-reveal>
+        <figure v-if="s.img" class="vs-lhead__pic" :class="{ 'is-contain': s.contain }"><img :src="img(s.img)" :alt="s.title" width="900" height="600" loading="lazy" /></figure>
+        <div>
+          <p class="eyebrow">{{ L('Линейка продукции', 'Product line') }}</p>
+          <h2>{{ s.title }}</h2>
+          <p>{{ s.text }}</p>
+          <dl v-if="s.facts" class="vs-facts">
+            <div v-for="f in s.facts" :key="f.k"><dt>{{ f.k }}</dt><dd>{{ f.v }}</dd></div>
+          </dl>
+          <a class="btn btn--dark" href="#lead">{{ ui.ctaPrice }}</a>
+        </div>
+      </div>
+      <div class="vs-pgrid">
+        <ProductCard v-for="(p, i) in s.items" :key="p.name + p.weight" :p="p" v-reveal="(i % 4) * 50" />
+      </div>
+    </div>
+  </section>
+
+  <section id="lead" class="section section--dark">
     <div class="container" style="max-width: 640px" v-reveal>
-      <LeadForm :source="`brand-${brand.slug}`" :title="ui.ctaPrice" with-email with-city />
+      <LeadForm :source="`brand-${brand.slug}`" :title="L('Получите актуальный прайс-лист и каталог', 'Get the current price list and catalogue')" with-email with-city />
     </div>
   </section>
 </template>
