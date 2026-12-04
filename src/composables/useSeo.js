@@ -48,7 +48,10 @@ export function useSeo({
   const locale = localeFromPath(path)
   const name = site.name[locale]
   const isHome = path === '/' || path === '/en/'
-  const fullTitle = isHome ? title : `${title} — ${name}`
+  const bare = String(title || '')
+    .replace(/\s*[—|-]\s*(Виктория|Victoria)\s*$/i, '')
+    .trim()
+  const fullTitle = isHome ? title : `${bare || title} — ${name}`
   const url = abs(path)
   const alt = twinPath(path)
   const altUrl = abs(alt)

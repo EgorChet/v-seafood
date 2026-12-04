@@ -34,10 +34,14 @@ const watchCta = () => {
   visible.clear()
   barHidden.value = false
   if (typeof IntersectionObserver === 'undefined') return
-  io = new IntersectionObserver((entries) => {
-    for (const e of entries) e.isIntersecting ? visible.add(e.target) : visible.delete(e.target)
-    barHidden.value = visible.size > 0
-  })
+  io = new IntersectionObserver(
+    (entries) => {
+      for (const e of entries) e.isIntersecting ? visible.add(e.target) : visible.delete(e.target)
+      barHidden.value = visible.size > 0
+    },
+    /* Hide early so the bar never sits on top of primary CTAs / lead forms */
+    { rootMargin: '0px 0px 140px 0px', threshold: 0 },
+  )
   document.querySelectorAll(CTA_SEL).forEach((el) => io.observe(el))
 }
 watch(

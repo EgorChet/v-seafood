@@ -18,7 +18,7 @@
   --line-dark: rgba(43, 49, 58, 0.12);
   --radius: 18px;
   --radius-sm: 12px;
-  --header-h: 76px;
+  --header-h: 88px;
   --font: 'Manrope Variable', Manrope, system-ui, sans-serif;
   --serif: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -185,6 +185,7 @@ p {
   inset: 0 0 auto;
   z-index: 50;
   height: var(--header-h);
+  overflow: hidden;
   transition: background 0.28s var(--ease), border-color 0.28s, box-shadow 0.28s;
   border-bottom: 1px solid transparent;
   background: transparent;
@@ -210,12 +211,16 @@ p {
   display: grid;
   place-items: center;
   line-height: 0;
+  /* Keep mark inside the bar so it never spills over page content */
+  max-height: calc(var(--header-h) - 16px);
 }
 .logo__img,
 .logo img {
-  width: clamp(132px, 22vw, 176px);
-  height: auto;
+  width: auto;
+  height: clamp(52px, 7.2vw, 68px);
+  max-height: calc(var(--header-h) - 16px);
   display: block;
+  object-fit: contain;
 }
 .nav {
   display: none;
@@ -276,6 +281,10 @@ p {
   gap: 0.75rem;
 }
 .lang-switch {
+  display: inline-grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
   font-size: 0.82rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -473,17 +482,20 @@ p {
 
 .partners {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 0.75rem;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
 }
 @media (min-width: 720px) {
   .partners {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 @media (min-width: 1024px) {
   .partners {
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 }
 .partners__item {
@@ -493,6 +505,7 @@ p {
   display: grid;
   place-items: center;
   padding: 0.65rem;
+  min-width: 0;
 }
 .partners__item img {
   max-height: 42px;
@@ -636,6 +649,17 @@ p {
   justify-content: space-between;
 }
 
+main {
+  padding-bottom: 5.5rem;
+}
+@media (min-width: 900px) {
+  main {
+    padding-bottom: 0;
+  }
+  .float-cta {
+    display: none;
+  }
+}
 .float-cta {
   position: fixed;
   left: 0;

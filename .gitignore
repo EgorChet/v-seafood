@@ -10,3 +10,5 @@ dist/
 _audit/raw/
 .DS_Store
 .env
+
+_qa/

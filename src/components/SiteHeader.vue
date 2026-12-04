@@ -60,8 +60,8 @@ watch(open, (v) => {
           class="logo__img logo__img--light"
           :src="img('logo-white.webp')"
           :alt="companyName"
-          width="180"
-          height="158"
+          width="88"
+          height="78"
         />
       </router-link>
       <div class="header-actions">
