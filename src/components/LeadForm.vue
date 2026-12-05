@@ -2,7 +2,7 @@
 import { ref, computed } from 'vue'
 import { useRouter } from 'vue-router'
 import { site } from '../data/site.js'
-import { goal } from '../lib/analytics.js'
+import { goal, attribution, attributionLine } from '../lib/analytics.js'
 import { useLocale } from '../composables/useLocale.js'
 
 const props = defineProps({
@@ -47,6 +47,7 @@ async function submit() {
     source: props.source,
     locale: locale.value,
     page: typeof location !== 'undefined' ? location.href : '',
+    attribution: attribution(),
   }
   if (site.formEndpoint) {
     try {
@@ -62,7 +63,7 @@ async function submit() {
     }
   } else {
     const body = encodeURIComponent(
-      `Заявка / Lead (${props.source})\n${name.value}\n${phone.value}\n${email.value}\n${city.value}\n${clientType.value}\n${message.value}`,
+      `Заявка / Lead (${props.source})\n${name.value}\n${phone.value}\n${email.value}\n${city.value}\n${clientType.value}\n${message.value}${attributionLine() ? `\n\n${attributionLine()}` : ''}`,
     )
     window.location.href = `mailto:${site.emails.sales}?subject=${encodeURIComponent('Lead from website')}&body=${body}`
   }
