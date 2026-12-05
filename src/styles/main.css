@@ -1,6 +1,5 @@
 @import '@fontsource-variable/manrope';
 @import '@fontsource-variable/source-serif-4';
-@import '@fontsource-variable/inter';
 
 :root {
   --bg: #0c0e12;
@@ -459,6 +458,26 @@ p {
   background: #fff;
   border-color: var(--line-dark);
 }
+.tile--fish {
+  padding: 0;
+  overflow: hidden;
+}
+.tile--fish__img {
+  aspect-ratio: 4 / 3;
+  background: #0a0c10;
+  overflow: hidden;
+}
+.tile--fish__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.tile--fish__body {
+  padding: 1.15rem 1.25rem 1.35rem;
+}
+.section--soft .tile--fish__img {
+  background: #f0f2f5;
+}
 .stat {
   text-align: center;
   padding: 1.25rem 0.75rem;
@@ -709,6 +728,56 @@ main {
 }
 .page-hero p {
   max-width: 42rem;
+}
+.page-hero.has-img {
+  position: relative;
+  min-height: min(72vh, 640px);
+  display: grid;
+  align-items: end;
+  padding: 0;
+  overflow: hidden;
+  color: #fff;
+  background: #080a0e;
+}
+.page-hero__img {
+  position: absolute;
+  inset: 0;
+}
+.page-hero__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.page-hero__shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(8, 10, 14, 0.4) 0%, rgba(8, 10, 14, 0.2) 40%, rgba(8, 10, 14, 0.88) 100%),
+    linear-gradient(90deg, rgba(8, 10, 14, 0.65), transparent 55%);
+}
+.page-hero.has-img .container {
+  position: relative;
+  z-index: 1;
+  padding: calc(var(--header-h) + 2rem) 0 3rem;
+}
+.page-hero--brand .page-hero__brand-inner {
+  max-width: 40rem;
+}
+.page-hero__logo {
+  display: block;
+  width: auto;
+  height: clamp(52px, 10vw, 80px);
+  margin-bottom: 1.25rem;
+  filter: drop-shadow(0 6px 20px rgba(0, 0, 0, 0.45));
+}
+.page-hero.has-img h1 {
+  color: #fff;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.35);
+}
+.page-hero__lead {
+  max-width: 36rem;
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.88);
 }
 
 .reveal-pending {

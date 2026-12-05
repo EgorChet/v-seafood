@@ -20,7 +20,15 @@ useSeo({
 
 const showVideo = ref(false)
 onMounted(() => {
-  const start = () => (showVideo.value = true)
+  // Mobile LCP: keep static poster only. Desktop: defer video until idle after load.
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  const isNarrow = window.matchMedia('(max-width: 768px)').matches
+  if (prefersReduced || isNarrow) return
+  const start = () => {
+    const kick = () => (showVideo.value = true)
+    if ('requestIdleCallback' in window) requestIdleCallback(kick, { timeout: 2500 })
+    else setTimeout(kick, 1800)
+  }
   if (document.readyState === 'complete') start()
   else window.addEventListener('load', start, { once: true })
 })
@@ -42,7 +50,14 @@ const brands = Object.values(content.brands)
 <template>
   <section class="hero">
     <div class="hero__media">
-      <img :src="img('hero-poster.webp')" alt="" width="1600" height="900" fetchpriority="high" />
+      <img
+        :src="img('hero-poster.webp')"
+        alt=""
+        width="1280"
+        height="853"
+        fetchpriority="high"
+        decoding="async"
+      />
       <video
         v-if="showVideo"
         autoplay
@@ -52,7 +67,6 @@ const brands = Object.values(content.brands)
         preload="none"
         poster="/img/hero-poster.webp"
       >
-        <source :src="video('hero-mobile.mp4')" type="video/mp4" media="(max-width: 768px)" />
         <source :src="video('hero.mp4')" type="video/mp4" />
       </video>
     </div>

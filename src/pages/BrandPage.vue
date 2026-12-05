@@ -20,6 +20,7 @@ const brand = computed(() => {
 })
 const items = computed(() => productsFor(brand.value.slug))
 const path = computed(() => (isEn.value ? `/en/products/${brand.value.slugEn}` : `/products/${brand.value.slug}`))
+const productsIndexPath = computed(() => (isEn.value ? '/en/products' : '/products'))
 
 useSeo({
   title: `${t(brand.value.name, locale.value)} — ${isEn.value ? 'Victoria' : 'Виктория'}`,
@@ -27,19 +28,30 @@ useSeo({
   path: path.value,
   image: brand.value.cover,
   crumbs: [
-    { name: content.pages.products[locale.value].h1, path: isEn.value ? '/en/products' : '/products' },
+    { name: content.pages.products[locale.value].h1, path: productsIndexPath.value },
     { name: t(brand.value.name, locale.value), path: path.value },
   ],
 })
 </script>
 
 <template>
-  <header class="page-hero">
-    <div class="container">
-      <img :src="img(brand.logo)" :alt="tx(brand.name)" width="160" height="120" style="height: 64px; width: auto; margin-bottom: 1rem" />
+  <header class="page-hero page-hero--brand has-img">
+    <div class="page-hero__img" aria-hidden="true">
+      <img :src="img(brand.cover)" alt="" width="1600" height="900" fetchpriority="high" />
+    </div>
+    <div class="page-hero__shade" aria-hidden="true" />
+    <div class="container page-hero__brand-inner">
+      <img
+        class="page-hero__logo"
+        :src="img(brand.logo)"
+        :alt="tx(brand.name)"
+        width="200"
+        height="150"
+        fetchpriority="high"
+      />
       <h1>{{ tx(brand.title) }}</h1>
-      <p>{{ tx(brand.blurb) }}</p>
-      <router-link class="btn js-primary-cta" style="margin-top: 0.5rem" :to="isEn ? '/en/contacts#lead' : '/contacts#lead'">{{ ui.ctaOffer }}</router-link>
+      <p class="page-hero__lead">{{ tx(brand.blurb) }}</p>
+      <router-link class="btn js-primary-cta" :to="isEn ? '/en/contacts#lead' : '/contacts#lead'">{{ ui.ctaOffer }}</router-link>
     </div>
   </header>
 
@@ -47,6 +59,9 @@ useSeo({
     <div class="container">
       <div class="product-grid">
         <article v-for="(p, i) in items" :key="p.name + p.weight" class="product" v-reveal="(i % 8) * 40">
+          <div v-if="p.image" class="product__img">
+            <img :src="img(p.image)" :alt="p.name" width="400" height="400" loading="lazy" />
+          </div>
           <div class="product__body">
             <h3>{{ p.name }}</h3>
             <div class="product__meta">{{ p.weight }}</div>

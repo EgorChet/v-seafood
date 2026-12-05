@@ -52,14 +52,19 @@ useSeo({
   <section class="section section--soft">
     <div class="container">
       <h2 v-reveal>{{ page.fishTypesTitle }}</h2>
-      <div class="grid-4" style="margin-top: 1.25rem">
-        <article v-for="(f, i) in page.fishTypes" :key="f.name" class="tile" v-reveal="i * 60">
-          <h3>{{ f.name }}</h3>
-          <p>
-            <strong>{{ isEn ? 'Taste' : 'Вкус' }}:</strong> {{ f.taste }}<br />
-            <strong>{{ isEn ? 'Color' : 'Цвет' }}:</strong> {{ f.color }}<br />
-            <strong>{{ isEn ? 'Structure' : 'Структура' }}:</strong> {{ f.structure }}
-          </p>
+      <div class="grid-4 fish-types" style="margin-top: 1.25rem">
+        <article v-for="(f, i) in page.fishTypes" :key="f.name" class="tile tile--fish" v-reveal="i * 60">
+          <div v-if="f.image" class="tile--fish__img">
+            <img :src="img(f.image)" :alt="f.name" width="480" height="360" loading="lazy" />
+          </div>
+          <div class="tile--fish__body">
+            <h3>{{ f.name }}</h3>
+            <p>
+              <strong>{{ isEn ? 'Taste' : 'Вкус' }}:</strong> {{ f.taste }}<br />
+              <strong>{{ isEn ? 'Color' : 'Цвет' }}:</strong> {{ f.color }}<br />
+              <strong>{{ isEn ? 'Structure' : 'Структура' }}:</strong> {{ f.structure }}
+            </p>
+          </div>
         </article>
       </div>
     </div>

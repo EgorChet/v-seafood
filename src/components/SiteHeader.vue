@@ -10,14 +10,19 @@ const open = ref(false)
 const route = useRoute()
 const { menu, ui, homeTo, otherLangTo, site, companyName, address, isEn } = useLocale()
 
-/** Home keeps a transparent header over the dark video hero until the user scrolls. */
+/** Home / brand catalogue heroes keep a transparent header until scroll. */
 const isHome = computed(() => {
   const p = route.path.replace(/\/$/, '') || '/'
   return p === '/' || p === '/en'
 })
+const isBrandHero = computed(() => {
+  const p = route.path.replace(/\/$/, '') || '/'
+  return /^\/(en\/)?products\/[^/]+$/.test(p)
+})
+const overlayHero = computed(() => isHome.value || isBrandHero.value)
 
-/** Solid bar: always on inner pages; on home after a short scroll; also while menu is open. */
-const solid = computed(() => open.value || !isHome.value || scrolled.value)
+/** Solid bar: always on inner pages; on overlay heroes after a short scroll; also while menu is open. */
+const solid = computed(() => open.value || !overlayHero.value || scrolled.value)
 
 const onScroll = () => {
   scrolled.value = window.scrollY > 16
@@ -47,7 +52,7 @@ watch(open, (v) => {
 </script>
 
 <template>
-  <header class="site-header" :class="{ 'is-solid': solid, 'is-open': open, 'is-home': isHome }">
+  <header class="site-header" :class="{ 'is-solid': solid, 'is-open': open, 'is-home': overlayHero }">
     <div class="container">
       <div class="header-actions header-actions--start">
         <a class="header-phone" :href="`tel:${site.phones.sales[0].href}`" data-track="phone_click">
