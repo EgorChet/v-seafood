@@ -93,6 +93,6 @@ export function useSeo({
       { rel: 'alternate', hreflang: 'en', href: abs(locale === 'en' ? path : twinPath(path)) },
       { rel: 'alternate', hreflang: 'x-default', href: abs('/') },
     ],
-    script: graph.map((g) => ({ type: 'application/ld+json', children: JSON.stringify(g) })),
+    script: graph.map((g) => ({ type: 'application/ld+json', innerHTML: JSON.stringify(g) })),
   })
 }
