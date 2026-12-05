@@ -17,9 +17,18 @@ useSeo({ title: page.value.title, description: page.value.description, path, ima
 
 const showVideo = ref(false)
 onMounted(() => {
-  const start = () => (showVideo.value = true)
-  if (document.readyState === 'complete') start()
-  else window.addEventListener('load', start, { once: true })
+  // Видео стартует после загрузки; на телефоне — после первого касания/прокрутки (или через 8 с) и не при экономии трафика
+  if (navigator.connection && navigator.connection.saveData) return
+  const mobile = window.matchMedia('(max-width: 768px)').matches
+  let started = false
+  const start = () => { if (!started) { started = true; showVideo.value = true } }
+  const arm = () => {
+    if (!mobile) return setTimeout(start, 300)
+    ;['touchstart', 'scroll', 'pointerdown'].forEach((e) => window.addEventListener(e, start, { once: true, passive: true }))
+    setTimeout(start, 8000)
+  }
+  if (document.readyState === 'complete') arm()
+  else window.addEventListener('load', arm, { once: true })
 })
 
 function accentH1(text, accent) {
