@@ -1253,3 +1253,6 @@ a:hover > .pc, .pc:hover { transform: translateY(-4px); }
   .vs-badge svg { display: none; }
   .vs-badge span { width: 100%; font-size: 0.62rem; }
 }
+
+/* touch targets: comfortable footer links on phones */
+@media (max-width: 899px) { .site-footer a { display: inline-block; padding-top: 7px; padding-bottom: 7px; } }
