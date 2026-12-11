@@ -960,8 +960,17 @@ a:hover > .pc, .pc:hover { transform: translateY(-4px); }
 .vs-band__shade { background: linear-gradient(90deg, rgba(8, 10, 14, 0.78) 0%, rgba(8, 10, 14, 0.5) 50%, rgba(8, 10, 14, 0.08) 100%); }
 @media (max-width: 899px) { .vs-band__shade { background: rgba(8, 10, 14, 0.62); } }
 .vs-formband { position: relative; isolation: isolate; overflow: hidden; }
-.vs-formband__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1; opacity: 0.45; }
-.vs-formband .lead { background: rgba(21, 26, 34, 0.82); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 22px; padding: clamp(1.1rem, 3vw, 1.75rem); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.vs-formband__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; opacity: 0.38; }
+.vs-formband::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(105deg, rgba(12, 14, 18, 0.92) 0%, rgba(12, 14, 18, 0.78) 48%, rgba(12, 14, 18, 0.55) 100%); pointer-events: none; }
+.vs-formband .vs-cprice__in { position: relative; z-index: 1; }
+.vs-formband .lead { background: rgba(21, 26, 34, 0.92); border: 1px solid rgba(255, 255, 255, 0.16); border-radius: 22px; padding: clamp(1.1rem, 3vw, 1.75rem); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.vs-formband .lead label { color: rgba(255, 255, 255, 0.92); }
+.vs-formband .lead input,
+.vs-formband .lead textarea,
+.vs-formband .lead select { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.28); color: #fff; }
+.vs-formband .lead input::placeholder,
+.vs-formband .lead textarea::placeholder { color: rgba(255, 255, 255, 0.45); }
+.vs-formband .lead__consent { color: rgba(255, 255, 255, 0.72); }
 /* плотная стыковка: никаких светлых «дыр» между фото-полосой, интро и каталогом */
 .vs-intro { padding-bottom: clamp(2.25rem, 5vw, 3.5rem); }
 .vs-band { padding: clamp(3.5rem, 9vw, 6rem) 0 calc(clamp(3.5rem, 9vw, 6rem) + 3.5rem); min-height: 0; }
@@ -1223,7 +1232,7 @@ a:hover > .pc, .pc:hover { transform: translateY(-4px); }
 @media (min-width: 900px) { .vs-intro .vs-split > figure { order: -1; } .vs-intro .vs-split { grid-template-columns: 0.9fr 1.1fr; } }
 .vs-intro .vs-split p { font-size: clamp(1rem, 1.25vw, 1.1rem); line-height: 1.65; color: var(--text-dim); }
 .vs-formband .vs-cprice__in > div { max-width: 760px; }
-.vs-formband .lead { background: transparent; border: 0; padding: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
+/* form stays on a solid glass panel — never transparent over the busy photo */
 
 /* Red Gold: dark theme with gold accent (as on the original) */
 .brand-krasnoe-zoloto { --gold: #c9a36b; background: linear-gradient(180deg, #242424, #343434 50%, #2a2a2a); color: #fff; --text: #fff; --text-dim: rgba(255, 255, 255, 0.82); }
