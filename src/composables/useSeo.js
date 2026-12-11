@@ -35,6 +35,20 @@ export function organizationLd(locale = 'ru') {
   return ld
 }
 
+
+const clampTitle = (t, bare) => {
+  if (t.length <= 65) return t
+  const b = bare || t
+  if (b.length <= 65) return b
+  return b.slice(0, 62).replace(/\s+\S*$/, '') + '…'
+}
+const clampDesc = (d, name) => {
+  d = (d || '').trim()
+  if (d.length > 160) return d.slice(0, 157).replace(/\s+\S*$/, '') + '…'
+  if (d.length < 50 && name) return `${d.replace(/[.\s]+$/, '')}. ${name}.`
+  return d
+}
+
 export function useSeo({
   title,
   description,
@@ -51,7 +65,8 @@ export function useSeo({
   const bare = String(title || '')
     .replace(/\s*[—|-]\s*(Виктория|Victoria)\s*$/i, '')
     .trim()
-  const fullTitle = isHome ? title : `${bare || title} — ${name}`
+  const fullTitle0 = isHome ? title : `${bare || title} — ${name}`
+  const fullTitle = clampTitle(fullTitle0, title)
   const url = abs(path)
   const alt = twinPath(path)
   const altUrl = abs(alt)
@@ -76,13 +91,13 @@ export function useSeo({
     title: fullTitle,
     htmlAttrs: { lang: locale === 'en' ? 'en' : 'ru' },
     meta: [
-      { name: 'description', content: description },
+      { name: 'description', content: clampDesc(description, name) },
       { name: 'robots', content: noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large' },
       { property: 'og:type', content: type },
       { property: 'og:locale', content: locale === 'en' ? 'en_US' : 'ru_RU' },
       { property: 'og:site_name', content: name },
       { property: 'og:title', content: fullTitle },
-      { property: 'og:description', content: description },
+      { property: 'og:description', content: clampDesc(description, name) },
       { property: 'og:url', content: url },
       { property: 'og:image', content: og },
       { name: 'twitter:card', content: 'summary_large_image' },
