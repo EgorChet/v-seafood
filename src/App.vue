@@ -26,7 +26,7 @@ const route = useRoute()
 const { ui, isEn, homeTo } = useLocale()
 
 const barHidden = ref(false)
-const CTA_SEL = 'main .lead, main .cta-band, main .js-primary-cta'
+const CTA_SEL = 'main .lead, main .cta-band, main .js-primary-cta, .site-footer'
 let io = null
 const visible = new Set()
 const watchCta = () => {
