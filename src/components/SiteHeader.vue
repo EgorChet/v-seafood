@@ -55,11 +55,6 @@ watch(open, (v) => {
 <template>
   <header class="site-header" :class="{ 'is-solid': solid, 'is-open': open, 'is-home': isHome }">
     <div class="container">
-      <div class="header-actions header-actions--start">
-        <a class="header-phone" :href="`tel:${site.phones.sales[0].href}`" data-track="phone_click">
-          {{ site.phones.sales[0].label }}
-        </a>
-      </div>
       <router-link class="logo" :to="homeTo" :aria-label="`${companyName} — ${ui.home}`">
         <!-- Opaque dark bar uses white logo; only transparent home-top needs white over video -->
         <img
@@ -83,6 +78,9 @@ watch(open, (v) => {
             <router-link v-else :to="n.to">{{ n.label }}</router-link>
           </template>
         </nav>
+        <a class="header-phone" :href="`tel:${site.phones.sales[0].href}`" data-track="phone_click">
+          {{ site.phones.sales[0].label }}
+        </a>
         <router-link class="lang-switch" :to="otherLangTo">{{ ui.lang }}</router-link>
         <button
           class="burger"
