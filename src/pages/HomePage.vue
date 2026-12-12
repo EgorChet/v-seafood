@@ -130,7 +130,7 @@ const L = (ru, en) => (isEn.value ? en : ru)
           <p class="eyebrow">{{ L('Каталог', 'Catalogue') }}</p>
           <h2>{{ L('Хиты ассортимента', 'Bestsellers') }}</h2>
         </div>
-        <router-link class="btn btn--dark" :to="isEn ? '/en/products#catalog' : '/products#catalog'">{{ L('Весь каталог', 'Full catalogue') }} →</router-link>
+        <router-link class="btn btn--dark" :to="isEn ? '/en/products/all' : '/products/all'">{{ L('Весь каталог', 'Full catalogue') }} →</router-link>
       </div>
     </div>
     <div class="vs-rail" v-reveal>
