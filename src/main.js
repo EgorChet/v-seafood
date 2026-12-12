@@ -86,22 +86,5 @@ export const createApp = ViteSSG(
   ({ app, router, isClient }) => {
     app.directive('reveal', reveal)
     if (isClient) initAnalytics(router)
-    if (isClient) {
-      const el = document.getElementById('loader')
-      if (el) {
-        const t0 = performance.now()
-        // заставка: полная версия только при первом заходе за сессию, дальше не задерживает контент
-        let seen = false
-        try { seen = sessionStorage.getItem('splash-seen') === '1'; sessionStorage.setItem('splash-seen', '1') } catch {}
-        const MIN = seen ? 0 : 1000
-        const finish = () => {
-          if (el.classList.contains('done')) return
-          el.classList.add('done')
-          setTimeout(() => el.remove(), 1700)
-        }
-        setTimeout(finish, Math.max(0, MIN - (performance.now() - t0)))
-        setTimeout(finish, 5000)
-      }
-    }
   },
 )

@@ -6,36 +6,8 @@
     <meta name="theme-color" content="#0c0e12" />
     <link rel="icon" href="%BASE_URL%img/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="%BASE_URL%img/favicon.png" />
-    <style>
-#loader{position:fixed;inset:0;z-index:999;display:grid;place-items:center;pointer-events:all}
-#loader.done{pointer-events:none}
-#loader .pt,#loader .pb{position:absolute;left:0;right:0;height:50.6%;background:#0c0e12;transition:transform 1.05s cubic-bezier(.76,0,.24,1) .12s;will-change:transform}
-#loader .pt{top:0}#loader .pb{bottom:0}
-#loader .gl{position:absolute;inset:0;background:radial-gradient(540px 360px at 50% 50%,rgba(238,106,42,.2),transparent 70%);transition:opacity .6s ease;animation:lvg 3s ease-in-out infinite}
-#loader .lc{position:relative;display:grid;justify-items:center;gap:28px;transition:opacity .75s ease .1s,transform 1s cubic-bezier(.3,0,.2,1)}
-#loader .ll{width:min(210px,54vw);height:auto;animation:lvin 1s cubic-bezier(.2,.7,.2,1) both;-webkit-mask-image:linear-gradient(110deg,rgba(0,0,0,.55) 35%,#000 50%,rgba(0,0,0,.55) 65%);mask-image:linear-gradient(110deg,rgba(0,0,0,.55) 35%,#000 50%,rgba(0,0,0,.55) 65%);-webkit-mask-size:300% 100%;mask-size:300% 100%;animation:lvin 1s cubic-bezier(.2,.7,.2,1) both,lvm 2.4s linear infinite}
-#loader .ln{width:min(150px,40vw);height:2px;border-radius:2px;background:rgba(255,255,255,.12);position:relative;overflow:hidden;animation:lvin 1s .15s cubic-bezier(.2,.7,.2,1) both}
-#loader .ln::after{content:'';position:absolute;inset:0;width:42%;background:linear-gradient(90deg,transparent,#ee6a2a,transparent);animation:lvl 1.3s ease-in-out infinite}
-#loader.done .lc{opacity:0;transform:scale(1.08)}
-#loader.done .pt{transform:translateY(-101%)}
-#loader.done .pb{transform:translateY(101%)}
-#loader.done .gl{opacity:0}
-@keyframes lvm{from{-webkit-mask-position:100% 0;mask-position:100% 0}to{-webkit-mask-position:0 0;mask-position:0 0}}
-@keyframes lvl{from{transform:translateX(-100%)}to{transform:translateX(240%)}}
-@keyframes lvg{50%{opacity:.6}}
-@keyframes lvin{from{opacity:0;transform:translateY(14px) scale(.97)}}
-@media (prefers-reduced-motion:reduce){#loader *{animation:none!important}#loader .pt,#loader .pb,#loader .lc{transition-duration:.01s!important}}
-</style>
   </head>
   <body>
-    <div id="loader" aria-hidden="true">
-      <i class="pt"></i><i class="pb"></i><i class="gl"></i>
-      <div class="lc">
-        <img class="ll" src="%BASE_URL%img/logo-white.webp" alt="" width="180" height="158" />
-        <i class="ln"></i>
-      </div>
-    </div>
-    <noscript><style>#loader{display:none!important}</style></noscript>
     <div id="app"></div>
     <script type="module" src="/src/main.js"></script>
   </body>
