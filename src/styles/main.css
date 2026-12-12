@@ -1131,12 +1131,10 @@ a:hover > .pc, .pc:hover { transform: translateY(-4px); }
 .vs-val__pic { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px; display: block; }
 .vs-partners__h { font-family: var(--font); font-weight: 700; font-size: clamp(1.5rem, 2.6vw, 2.1rem); margin: 2rem 0 0.4rem; color: var(--text); }
 .vs-partners p { color: var(--text-dim); margin: 0 0 1rem; }
-.vs-marquee { overflow: hidden; padding: 1rem 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
-.vs-marquee__track { display: flex; align-items: center; gap: clamp(2.5rem, 6vw, 5rem); width: max-content; animation: vs-marq 38s linear infinite; }
-.vs-marquee__track--slow { animation-duration: 52s; }
-.vs-marquee__track img { height: 64px; width: auto; max-width: 180px; object-fit: contain; flex: none; }
-.vs-marquee:hover .vs-marquee__track { animation-play-state: paused; }
-@keyframes vs-marq { to { transform: translateX(-50%); } }
+.vs-marquee { overflow-x: auto; overflow-y: hidden; padding: 1rem 0; scrollbar-width: none; overscroll-behavior-x: contain; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.vs-marquee::-webkit-scrollbar { display: none; }
+.vs-marquee__track { display: flex; align-items: center; gap: clamp(2.5rem, 6vw, 5rem); width: max-content; padding-right: clamp(2.5rem, 6vw, 5rem); }
+.vs-marquee__track img { height: 64px; width: auto; max-width: 180px; object-fit: contain; flex: none; -webkit-user-drag: none; user-select: none; }
 @media (prefers-reduced-motion: reduce) { .vs-marquee__track { animation: none; } .vs-marquee { overflow-x: auto; } }
 .vs-lstat b, .vs-lstat b .count { font-size: clamp(2.4rem, 5vw, 3.6rem) !important; font-weight: 700; color: #fff; display: inline; font-family: var(--font); }
 .vs-lstat b em, .vs-lstat b .count em { display: inline !important; font-size: 0.36em !important; color: var(--accent) !important; margin-left: 0.25em; font-style: normal; }

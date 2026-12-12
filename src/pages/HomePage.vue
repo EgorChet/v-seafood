@@ -6,6 +6,7 @@ import { brandVisuals, qualityTiles, featured } from '../data/visuals.js'
 import { useLocale } from '../composables/useLocale.js'
 import { useSeo } from '../composables/useSeo.js'
 import CountUp from '../components/CountUp.vue'
+import LogoMarquee from '../components/LogoMarquee.vue'
 import LeadForm from '../components/LeadForm.vue'
 import ProductCard from '../components/ProductCard.vue'
 
@@ -163,7 +164,7 @@ const L = (ru, en) => (isEn.value ? en : ru)
       <h3 class="vs-partners__h">{{ ui.retailers }}</h3>
       <p>{{ L('Наша продукция представлена практически во всех федеральных сетях по всей России.', 'Our products are available in nearly all federal retail chains across Russia.') }}</p>
     </div>
-    <div class="vs-marquee"><div class="vs-marquee__track"><img v-for="(p, i) in [...content.retailPartners, ...content.retailPartners]" :key="i" :src="img(p.file)" :alt="p.name" height="64" loading="lazy" /></div></div>
+    <LogoMarquee :items="content.retailPartners" :height="64" />
   </section>
 
   <section id="lead" class="section vs-cta">

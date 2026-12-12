@@ -6,6 +6,7 @@ import { aboutContent } from '../data/about.js'
 import { useLocale } from '../composables/useLocale.js'
 import { useSeo } from '../composables/useSeo.js'
 import CountUp from '../components/CountUp.vue'
+import LogoMarquee from '../components/LogoMarquee.vue'
 import JourneySlider from '../components/JourneySlider.vue'
 import VideoPoster from '../components/VideoPoster.vue'
 
@@ -83,11 +84,11 @@ useSeo({
       <h3 class="vs-partners__h">{{ c.retail }}</h3>
       <p>{{ c.retailText }}</p>
     </div>
-    <div class="vs-marquee"><div class="vs-marquee__track"><img v-for="(p, i) in [...content.retailPartners, ...content.retailPartners]" :key="i" :src="img(p.file)" :alt="p.name" height="64" loading="lazy" /></div></div>
+    <LogoMarquee :items="content.retailPartners" :height="64" />
     <div class="container vs-wide">
       <h3 class="vs-partners__h">{{ c.producers }}</h3>
       <p>{{ c.producersText }}</p>
     </div>
-    <div class="vs-marquee"><div class="vs-marquee__track vs-marquee__track--slow"><img v-for="(p, i) in [...content.producers, ...content.producers]" :key="i" :src="img(p.file)" :alt="p.name" height="84" loading="lazy" /></div></div>
+    <LogoMarquee :items="content.producers" :height="84" :speed="25" />
   </section>
 </template>
