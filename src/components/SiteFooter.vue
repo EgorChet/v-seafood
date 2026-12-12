@@ -4,7 +4,7 @@ import { img } from '../data/site.js'
 import { useLocale } from '../composables/useLocale.js'
 import { track } from '../lib/analytics.js'
 
-const { ui, privacyTo, homeTo, companyName, copyright, site, address } = useLocale()
+const { menu, ui, privacyTo, homeTo, companyName, copyright, site, address } = useLocale()
 </script>
 
 <template>
@@ -52,6 +52,9 @@ const { ui, privacyTo, homeTo, companyName, copyright, site, address } = useLoca
           </div>
         </div>
       </div>
+      <ul class="site-footer__nav">
+        <li v-for="n in menu" :key="n.to"><router-link :to="n.to">{{ n.label }}</router-link></li>
+      </ul>
       <div class="site-footer__copy">
         <span>{{ copyright }}</span>
         <router-link :to="privacyTo">{{ ui.privacy }}</router-link>
