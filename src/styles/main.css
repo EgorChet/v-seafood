@@ -1395,3 +1395,5 @@ a:hover > .pc, .pc:hover { transform: translateY(-4px); }
 .site-footer__top .mm__soc a { min-width: 48px; min-height: 48px; }
 .site-footer__top .soc-ico { width: 30px; height: 30px; margin: 0; vertical-align: middle; }
 .mm__foot .soc-ico { width: 24px; height: 24px; margin-right: 10px; }
+.vs-bhero__in { justify-content: flex-end; }
+.vs-bhero h1 { margin-top: 0; }
