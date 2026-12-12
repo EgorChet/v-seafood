@@ -72,7 +72,9 @@ watch(open, (v) => {
               <summary>{{ n.label }}</summary>
               <div class="nav-drop__menu">
                 <router-link :to="n.to">{{ n.label }}</router-link>
-                <router-link v-for="c in n.children" :key="c.to" :to="c.to">{{ c.label }}</router-link>
+                <router-link v-for="c in n.children" :key="c.to" :to="c.to" :class="{ 'has-logo': c.logo }">
+                  <img v-if="c.logo" class="nav-logo" :src="img(c.logo)" alt="" width="40" height="32" loading="lazy" />{{ c.label }}
+                </router-link>
               </div>
             </details>
             <router-link v-else :to="n.to">{{ n.label }}</router-link>
@@ -103,7 +105,9 @@ watch(open, (v) => {
       <template v-for="n in menu" :key="n.to">
         <router-link :to="n.to">{{ n.label }}</router-link>
         <div v-if="n.children" class="mm__sub">
-          <router-link v-for="c in n.children" :key="c.to" :to="c.to">{{ c.label }}</router-link>
+          <router-link v-for="c in n.children" :key="c.to" :to="c.to" :class="{ 'has-logo': c.logo }">
+            <img v-if="c.logo" class="nav-logo" :src="img(c.logo)" alt="" width="40" height="32" loading="lazy" />{{ c.label }}
+          </router-link>
         </div>
       </template>
     </nav>

@@ -1387,3 +1387,7 @@ a:hover > .pc, .pc:hover { transform: translateY(-4px); }
 .vs-allbtn { margin-top: 1rem; }
 .vs-back { display: inline-flex; align-items: center; min-height: 44px; color: var(--text-dim); font-weight: 600; margin-bottom: 0.5rem; }
 .vs-back:hover { color: var(--accent); }
+
+.nav-logo { width: 52px; height: 42px; object-fit: contain; flex: none; }
+.nav-drop__menu a.has-logo, .mm__sub a.has-logo { display: flex; align-items: center; gap: 0.75rem; }
+.nav-drop__menu a.has-logo::after { margin-left: auto; }
