@@ -22,6 +22,11 @@ const story = computed(() => brandStory[brand.value.slug])
 const vis = computed(() => brandVisuals[brand.value.slug])
 const path = computed(() => (isEn.value ? `/en/products/${brand.value.slugEn}` : `/products/${brand.value.slug}`))
 const L = (ru, en) => (isEn.value ? en : ru)
+const h1p = computed(() => {
+  const h = tx(story.value.h1), n = tx(brand.value.name), i = h.indexOf(n)
+  if (i < 0) { const w = h.split(' '); return { pre: w.slice(0, -1).join(' ') + ' ', name: w[w.length - 1], post: '' } }
+  return { pre: h.slice(0, i), name: n, post: h.slice(i + n.length) }
+})
 const isKors = computed(() => brand.value.slug === 'korsakov')
 const esc = (t) => t.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c])
 const accentLast = (t) => { const w = t.split(' '); return `${esc(w.slice(0, -1).join(' '))} <span class="accent">${esc(w[w.length - 1])}</span>` }
@@ -47,7 +52,7 @@ useSeo({
     <span class="vs-bhero__shade" :style="{ backgroundImage: vis.shade }" />
     <span class="vs-bhero__top" />
     <div class="container vs-bhero__in">
-      <h1>{{ tx(story.h1).split(' ').slice(0, -1).join(' ') }} <span class="accent">{{ tx(story.h1).split(' ').slice(-1)[0] }}</span></h1>
+      <h1>{{ h1p.pre }}<span class="accent">{{ h1p.name }}</span>{{ h1p.post }}</h1>
       <div class="hero__cta">
         <a class="btn js-primary-cta" href="#lead">{{ ui.ctaOffer }}</a>
         <a class="btn btn--ghost" href="#catalog">{{ L('Смотреть линейку', 'View the range') }}</a>
