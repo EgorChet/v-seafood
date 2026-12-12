@@ -25,7 +25,7 @@ const { menu, ui, privacyTo, homeTo, companyName, copyright, site, address } = u
       </div>
       <div class="site-footer__grid">
         <div>
-          <p style="max-width: 18rem">{{ address.full }}</p>
+          <p class="site-footer__addr">{{ address.full }}</p>
         </div>
         <div>
           <h3>{{ ui.sales }}</h3>
@@ -34,22 +34,24 @@ const { menu, ui, privacyTo, homeTo, companyName, copyright, site, address } = u
               v-for="p in site.phones.sales"
               :key="p.href + p.label"
               :href="`tel:${p.href}`"
-              style="display: block; margin-bottom: 0.25rem"
+              class="site-footer__ph"
               data-track="phone_click"
               @click="track('phone_click')"
               >{{ p.label }}</a
             >
           </p>
-          <h3>{{ ui.quality }}</h3>
-          <p>
-            <a :href="`tel:${site.phones.quality.href}`" data-track="phone_click">{{ site.phones.quality.label }}</a>
-          </p>
         </div>
         <div>
           <h3>{{ ui.email }}</h3>
           <p>
-            <a :href="`mailto:${site.emails.info}`" data-track="email_click">{{ site.emails.info }}</a><br />
-            <a :href="`mailto:${site.emails.sales}`" data-track="email_click">{{ site.emails.sales }}</a>
+            <a :href="`mailto:${site.emails.info}`" class="site-footer__ph" data-track="email_click">{{ site.emails.info }}</a>
+            <a :href="`mailto:${site.emails.sales}`" class="site-footer__ph" data-track="email_click">{{ site.emails.sales }}</a>
+          </p>
+        </div>
+        <div class="site-footer__q">
+          <h3>{{ ui.quality }}</h3>
+          <p>
+            <a :href="`tel:${site.phones.quality.href}`" data-track="phone_click">{{ site.phones.quality.label }}</a>
           </p>
         </div>
       </div>
