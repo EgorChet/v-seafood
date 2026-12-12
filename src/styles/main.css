@@ -1392,3 +1392,6 @@ a:hover > .pc, .pc:hover { transform: translateY(-4px); }
 .nav-drop__menu a.has-logo, .mm__sub a.has-logo { display: flex; align-items: center; gap: 0.75rem; }
 .nav-drop__menu a.has-logo::after { margin-left: auto; }
 .logo--brand img { height: 62px; max-width: 84px; }
+.site-footer__top .mm__soc a { min-width: 48px; min-height: 48px; }
+.site-footer__top .soc-ico { width: 30px; height: 30px; margin: 0; vertical-align: middle; }
+.mm__foot .soc-ico { width: 24px; height: 24px; margin-right: 10px; }
