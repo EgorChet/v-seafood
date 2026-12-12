@@ -1338,3 +1338,19 @@ a:hover > .pc, .pc:hover { transform: translateY(-4px); }
 
 .site-footer__nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 1.25rem 0 0; padding: 1rem 0 0; border-top: 1px solid var(--line); list-style: none; }
 .site-footer__nav a { display: inline-block; padding: 11px 0; }
+
+.vs-catalog { background: var(--bg, #eceef2); scroll-margin-top: 90px; }
+.vs-catalog__h { font-family: var(--font); font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; font-size: clamp(2.1rem, 5.4vw, 4rem); margin: 0 0 1.25rem; color: var(--text); }
+.vs-chips { display: flex; gap: 0.5rem; overflow-x: auto; scrollbar-width: none; padding: 0.15rem 0 0.75rem; margin-inline: calc(-1 * clamp(1rem, 2.2vw, 1.75rem)); padding-inline: clamp(1rem, 2.2vw, 1.75rem); }
+.vs-chips::-webkit-scrollbar { display: none; }
+.vs-chips button { all: unset; box-sizing: border-box; flex: none; cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; gap: 0.45rem; padding: 0 1.1rem; border: 1px solid #d5d9e1; border-radius: 999px; background: #fff; color: var(--text); font-weight: 600; font-size: 0.95rem; }
+.vs-chips button small { color: var(--text-mute); font-weight: 500; }
+.vs-chips button[aria-pressed="true"] { background: #1d232c; border-color: #1d232c; color: #fff; }
+.vs-chips button[aria-pressed="true"] small { color: #c9ced8; }
+.vs-chips button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.vs-cgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin-top: 0.75rem; }
+@media (min-width: 720px) { .vs-cgrid { grid-template-columns: repeat(3, 1fr); gap: 1rem; } }
+@media (min-width: 1040px) { .vs-cgrid { grid-template-columns: repeat(4, 1fr); } }
+.vs-cgrid .pc { box-shadow: 0 6px 24px -10px rgba(8, 10, 14, 0.18); }
+.vs-cgrid { align-items: stretch; }
+.vs-cgrid .pc { height: auto; }

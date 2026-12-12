@@ -1,13 +1,14 @@
 <script setup>
-import { computed } from 'vue'
+import { computed, ref } from 'vue'
 import { img } from '../data/site.js'
-import { content } from '../data/content.js'
+import { content, productsFor } from '../data/content.js'
 import { brandVisuals, brandsIntro, fishCards } from '../data/visuals.js'
 import { useLocale } from '../composables/useLocale.js'
 import { useSeo } from '../composables/useSeo.js'
 import { aboutContent } from '../data/about.js'
 import JourneySlider from '../components/JourneySlider.vue'
 import LeadForm from '../components/LeadForm.vue'
+import ProductCard from '../components/ProductCard.vue'
 
 const { locale, ui, tx, isEn } = useLocale()
 const page = computed(() => content.pages.products[locale.value])
@@ -19,6 +20,11 @@ const about = computed(() => aboutContent[locale.value])
 const accentFirst = (t) => { const w = t.split(' '); return { a: w[0], b: w.slice(1).join(' ') } }
 const accentLast = (t) => { const w = t.split(' '); return { a: w.slice(0, -1).join(' '), b: w[w.length - 1] } }
 const L = (ru, en) => (isEn.value ? en : ru)
+
+const filter = ref('all')
+const catalog = computed(() => brands.flatMap((b) => productsFor(b.slug).map((p) => ({ p, b }))))
+const shown = computed(() => (filter.value === 'all' ? catalog.value : catalog.value.filter((x) => x.b.slug === filter.value)))
+const count = (slug) => catalog.value.filter((x) => x.b.slug === slug).length
 
 useSeo({ title: page.value.title, description: page.value.description, path, crumbs: [{ name: page.value.h1, path }] })
 </script>
@@ -34,6 +40,19 @@ useSeo({ title: page.value.title, description: page.value.description, path, cru
     <div class="container vs-wide vs-cintro__in" v-reveal>
       <h2>{{ accentLast(tx(brandsIntro.title)).a }} <span class="accent">{{ accentLast(tx(brandsIntro.title)).b }}</span></h2>
       <p>{{ tx(brandsIntro.text) }}</p>
+    </div>
+  </section>
+
+  <section id="catalog" class="section vs-catalog">
+    <div class="container vs-wide">
+      <h2 class="vs-catalog__h" v-reveal>{{ L('Весь', 'Full') }} <span class="accent">{{ L('каталог', 'catalogue') }}</span></h2>
+      <div class="vs-chips" role="group" :aria-label="L('Фильтр по бренду', 'Filter by brand')">
+        <button type="button" :aria-pressed="filter === 'all'" @click="filter = 'all'">{{ L('Все', 'All') }} <small>{{ catalog.length }}</small></button>
+        <button v-for="b in brands" :key="b.slug" type="button" :aria-pressed="filter === b.slug" @click="filter = b.slug">{{ tx(b.name) }} <small>{{ count(b.slug) }}</small></button>
+      </div>
+      <div class="vs-cgrid">
+        <ProductCard v-for="x in shown" :key="x.b.slug + x.p.name + x.p.weight" :p="x.p" :brand-name="tx(x.b.name)" />
+      </div>
     </div>
   </section>
 
