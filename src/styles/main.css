@@ -336,6 +336,9 @@ p {
 .mobile-menu {
   position: fixed;
   inset: var(--header-h) 0 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
   z-index: 49;
   background: rgba(10, 12, 16, 0.98);
   padding: 1.25rem 1.25rem 2rem;
@@ -1397,3 +1400,12 @@ a:hover > .pc, .pc:hover { transform: translateY(-4px); }
 .mm__foot .soc-ico { width: 24px; height: 24px; margin-right: 10px; }
 .vs-bhero__in { justify-content: flex-end; }
 .vs-bhero h1 { margin-top: 0; }
+
+@media (max-width: 899px) {
+  .mobile-menu { padding: 0.5rem 1.25rem calc(1.25rem + env(safe-area-inset-bottom)); gap: 1rem; }
+  .mm__links { gap: 0; }
+  .mm__links a { padding: 0.55rem 0; font-size: 1.3rem; }
+  .mm__sub { gap: 0; padding: 0.1rem 0 0.4rem 0.5rem; }
+  .mm__sub a { padding: 0.15rem 0; font-size: 1rem; min-height: 44px; display: flex; align-items: center; }
+  .mm__sub .nav-logo { width: 44px; height: 36px; }
+}

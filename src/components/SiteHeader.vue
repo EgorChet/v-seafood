@@ -56,7 +56,7 @@ watch(
   },
 )
 watch(open, (v) => {
-  if (typeof document !== 'undefined') document.body.style.overflow = v ? 'hidden' : ''
+  if (typeof document !== 'undefined') { document.body.style.overflow = v ? 'hidden' : ''; document.documentElement.style.overflow = v ? 'hidden' : '' }
 })
 </script>
 
