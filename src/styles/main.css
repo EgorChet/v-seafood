@@ -648,7 +648,7 @@ p {
 }
 
 main {
-  padding-bottom: 5.5rem;
+  padding-bottom: 0;
 }
 @media (min-width: 900px) {
   main {
