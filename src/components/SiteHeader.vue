@@ -3,12 +3,20 @@ import { ref, computed, onMounted, onBeforeUnmount, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import SocialIcon from './SocialIcon.vue'
 import { img } from '../data/site.js'
+import { content } from '../data/content.js'
 import { useLocale } from '../composables/useLocale.js'
 
 const scrolled = ref(false)
 const open = ref(false)
 const route = useRoute()
-const { menu, ui, homeTo, otherLangTo, site, companyName, address, isEn } = useLocale()
+const { menu, ui, tx, homeTo, otherLangTo, site, companyName, address, isEn } = useLocale()
+
+/** On a brand page the header carries the brand's logo instead of the company's. */
+const brand = computed(() => {
+  const m = route.path.replace(/\/$/, '').match(/^(?:\/en)?\/products\/([^/]+)$/)
+  if (!m) return null
+  return Object.values(content.brands).find((b) => b.slug === m[1] || b.slugEn === m[1]) || null
+})
 
 /** Home keeps a transparent header over the dark video hero until the user scrolls. */
 const isHome = computed(() => {
@@ -55,9 +63,18 @@ watch(open, (v) => {
 <template>
   <header class="site-header" :class="{ 'is-solid': solid, 'is-open': open, 'is-home': isHome }">
     <div class="container">
-      <router-link class="logo" :to="homeTo" :aria-label="`${companyName} — ${ui.home}`">
+      <router-link class="logo" :class="{ 'logo--brand': brand }" :to="homeTo" :aria-label="`${companyName} — ${ui.home}`">
+        <img
+          v-if="brand"
+          class="logo__img logo__img--light"
+          :src="img(brand.logo)"
+          :alt="tx(brand.name)"
+          width="88"
+          height="66"
+        />
         <!-- Opaque dark bar uses white logo; only transparent home-top needs white over video -->
         <img
+          v-else
           class="logo__img logo__img--light"
           :src="img('logo-white.webp')"
           :alt="companyName"

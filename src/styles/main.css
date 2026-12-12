@@ -1391,3 +1391,4 @@ a:hover > .pc, .pc:hover { transform: translateY(-4px); }
 .nav-logo { width: 52px; height: 42px; object-fit: contain; flex: none; }
 .nav-drop__menu a.has-logo, .mm__sub a.has-logo { display: flex; align-items: center; gap: 0.75rem; }
 .nav-drop__menu a.has-logo::after { margin-left: auto; }
+.logo--brand img { height: 62px; max-width: 84px; }

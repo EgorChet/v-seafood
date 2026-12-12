@@ -47,7 +47,6 @@ useSeo({
     <span class="vs-bhero__shade" :style="{ backgroundImage: vis.shade }" />
     <span class="vs-bhero__top" />
     <div class="container vs-bhero__in">
-      <img class="vs-bhero__logo" :src="img(brand.logo)" :alt="tx(brand.name)" width="160" height="120" />
       <h1>{{ tx(story.h1).split(' ').slice(0, -1).join(' ') }} <span class="accent">{{ tx(story.h1).split(' ').slice(-1)[0] }}</span></h1>
       <div class="hero__cta">
         <a class="btn js-primary-cta" href="#lead">{{ ui.ctaOffer }}</a>
