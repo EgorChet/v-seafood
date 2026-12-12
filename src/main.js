@@ -97,7 +97,7 @@ export const createApp = ViteSSG(
         const finish = () => {
           if (el.classList.contains('done')) return
           el.classList.add('done')
-          setTimeout(() => el.remove(), 1200)
+          setTimeout(() => el.remove(), 1700)
         }
         setTimeout(finish, Math.max(0, MIN - (performance.now() - t0)))
         setTimeout(finish, 5000)
