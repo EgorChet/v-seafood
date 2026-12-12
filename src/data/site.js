@@ -74,6 +74,7 @@ export const nav = {
       to: '/products',
       label: 'Продукция',
       children: [
+        { to: '/products/all', label: 'Весь каталог' },
         { to: '/products/avacha', label: 'Авача' },
         { to: '/products/korsakov', label: 'Корсаков' },
         { to: '/products/krasnoe-zoloto', label: 'Красное Золото' },
@@ -90,6 +91,7 @@ export const nav = {
       to: '/en/products',
       label: 'Products',
       children: [
+        { to: '/en/products/all', label: 'Full catalogue' },
         { to: '/en/products/avacha', label: 'Avacha' },
         { to: '/en/products/korsakov', label: 'Korsakov' },
         { to: '/en/products/red-gold', label: 'Red Gold' },
