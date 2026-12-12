@@ -56,7 +56,10 @@ const L = (ru, en) => (isEn.value ? en : ru)
 <template>
   <section class="hero">
     <div class="hero__media">
-      <img :src="img('hero-poster.webp')" alt="" width="1600" height="900" fetchpriority="high" />
+      <picture>
+        <source media="(max-width: 768px)" :srcset="img('hero-poster-mobile.webp')" />
+        <img :src="img('hero-poster.webp')" alt="" width="1600" height="900" fetchpriority="high" />
+      </picture>
       <video v-if="showVideo" :class="{ on: videoReady }" :src="videoSrc" autoplay muted loop playsinline preload="auto" @playing="videoReady = true" />
     </div>
     <div class="hero__shade" aria-hidden="true" />
