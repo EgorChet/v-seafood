@@ -185,13 +185,13 @@ export function brandSections(brand, items, loc) {
 
 export const brandStory = {
   avacha: {
-    h1: { ru: 'Продукция Авача', en: 'Avacha products' },
+    h1: { ru: 'Продукция бренда Авача', en: 'Avacha brand products' },
     introTitle: { ru: 'Красная рыба', en: 'Red fish' },
     intro: { ru: 'Красная рыба сочетает в себе нежный вкус, уникальный состав витаминов и минералов, а также высокую питательную ценность. Этот деликатес богат белками, омега-3 жирными кислотами и антиоксидантами, которые способствуют укреплению здоровья и поддержанию красоты. Красная рыба идеально подходит как для повседневного рациона, так и для праздничных блюд.', en: 'Red fish combines a delicate taste, a unique set of vitamins and minerals and high nutritional value. Rich in protein, omega-3 fatty acids and antioxidants, it suits both everyday meals and festive dishes.' },
     infoImg: 'products/v_foto45-1.webp',
   },
   korsakov: {
-    h1: { ru: 'Продукция Корсаков', en: 'Korsakov products' },
+    h1: { ru: 'Продукция бренда Корсаков', en: 'Korsakov brand products' },
     introTitle: { ru: 'Красная икра', en: 'Red caviar' },
     bandTitle: { ru: 'Корсаков — премиальная красная икра', en: 'Korsakov — premium red caviar' },
     intro: { ru: 'Бренд «Корсаков» — это красная икра премиум-класса для истинных ценителей. Мы отбираем только лучшие икринки, чтобы гарантировать богатый вкус, идеальную текстуру и высочайшее качество. Каждая баночка «Корсакова» станет украшением вашего стола и подарит незабываемые впечатления.', en: 'Korsakov is premium-class red caviar for true connoisseurs. We select only the best eggs to guarantee rich taste, perfect texture and the highest quality.' },
