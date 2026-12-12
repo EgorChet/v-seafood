@@ -16,8 +16,13 @@ const { updateAvailable, refreshApp, dismissUpdate } = useAppUpdate()
 </template>
 
 <style>
-.update-banner { position: fixed; z-index: 120; left: 50%; transform: translateX(-50%); bottom: 96px; width: min(560px, calc(100% - 24px)); display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 12px 14px 12px 18px; border-radius: 18px; background: rgba(20, 20, 24, 0.92); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border: 1px solid rgba(253, 0, 46, 0.55); box-shadow: 0 16px 50px -10px rgba(0, 0, 0, 0.7); font-size: 0.9rem; font-weight: 600; }
+.update-banner { position: fixed; z-index: 120; left: 50%; transform: translateX(-50%); bottom: 96px; width: min(560px, calc(100% - 24px)); display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 12px 14px 12px 18px; border-radius: 18px; background: #1d232c; color: #fff; border: 1px solid rgba(255, 255, 255, 0.14); box-shadow: 0 16px 50px -10px rgba(0, 0, 0, 0.7); font-size: 0.9rem; font-weight: 600; }
+.update-banner span { color: #fff; line-height: 1.35; }
 .update-banner div { display: flex; gap: 8px; }
+.update-banner .btn { min-height: 44px; }
+.update-banner .btn:not(.btn--ghost) { background: var(--c-brand-strong); color: #fff; border-color: transparent; }
+.update-banner .btn--ghost { background: transparent; color: #fff; border: 1px solid rgba(255, 255, 255, 0.4); }
+.update-banner .btn--ghost:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
 .upd-enter-active, .upd-leave-active { transition: opacity 0.35s, transform 0.45s var(--ease); }
 .upd-enter-from, .upd-leave-to { opacity: 0; transform: translate(-50%, 20px); }
 @media (min-width: 900px) { .update-banner { bottom: 24px; } }
