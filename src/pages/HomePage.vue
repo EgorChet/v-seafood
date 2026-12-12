@@ -16,12 +16,14 @@ const path = isEn.value ? '/en/' : '/'
 useSeo({ title: page.value.title, description: page.value.description, path, image: 'og-cover.webp' })
 
 const showVideo = ref(false)
+const videoSrc = ref('')
+const videoReady = ref(false)
 onMounted(() => {
   // Видео стартует после загрузки; на телефоне — через 0,6 с после загрузки и не при экономии трафика
   if (navigator.connection && navigator.connection.saveData) return
   const mobile = window.matchMedia('(max-width: 768px)').matches
   let started = false
-  const start = () => { if (!started) { started = true; showVideo.value = true } }
+  const start = () => { if (!started) { started = true; videoSrc.value = video(mobile ? 'hero-mobile.mp4' : 'hero.mp4'); showVideo.value = true } }
   const arm = () => setTimeout(start, mobile ? 600 : 300)
   if (document.readyState === 'complete') arm()
   else window.addEventListener('load', arm, { once: true })
@@ -54,10 +56,7 @@ const L = (ru, en) => (isEn.value ? en : ru)
   <section class="hero">
     <div class="hero__media">
       <img :src="img('hero-poster.webp')" alt="" width="1600" height="900" fetchpriority="high" />
-      <video v-if="showVideo" autoplay muted loop playsinline preload="none" :poster="img('hero-poster.webp')">
-        <source :src="video('hero-mobile.mp4')" type="video/mp4" media="(max-width: 768px)" />
-        <source :src="video('hero.mp4')" type="video/mp4" />
-      </video>
+      <video v-if="showVideo" :class="{ on: videoReady }" :src="videoSrc" autoplay muted loop playsinline preload="auto" @playing="videoReady = true" />
     </div>
     <div class="hero__shade" aria-hidden="true" />
     <div class="hero__content container">
