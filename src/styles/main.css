@@ -1354,3 +1354,8 @@ a:hover > .pc, .pc:hover { transform: translateY(-4px); }
 .vs-cgrid .pc { box-shadow: 0 6px 24px -10px rgba(8, 10, 14, 0.18); }
 .vs-cgrid { align-items: stretch; }
 .vs-cgrid .pc { height: auto; }
+
+.site-footer__top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.25rem; }
+.site-footer__top > a { display: inline-flex; min-height: 44px; align-items: center; padding: 0 !important; }
+.site-footer__top img { width: 64px; height: auto; }
+.site-footer__top .mm__soc { margin: 0; }
