@@ -39,6 +39,8 @@ const langTo = computed(() => {
   const { brand: b, type } = route.query
   return { path: otherLangTo.value, query: { ...(b && { brand: b }), ...(type && { type }) } }
 })
+/** Клик по ссылке на текущую страницу адрес не меняет, поэтому меню закрываем сами. */
+const onNavClick = (e) => { if (e.target.closest?.('a[href]')) { open.value = false; closeDrops() } }
 const burger = ref(null)
 let wide = null
 const onWide = (e) => { if (e.matches) open.value = false }
@@ -79,7 +81,7 @@ watch(open, (v) => {
 </script>
 
 <template>
-  <header class="site-header" :class="{ 'is-solid': solid, 'is-open': open, 'is-home': isHome }">
+  <header @click="onNavClick" class="site-header" :class="{ 'is-solid': solid, 'is-open': open, 'is-home': isHome }">
     <div class="container">
       <router-link class="logo" :class="{ 'logo--brand': brand }" :to="homeTo" :aria-label="`${companyName} — ${ui.home}`">
         <img
@@ -140,7 +142,7 @@ watch(open, (v) => {
     :class="{ 'is-open': open }"
     @click.self="open = false"
   >
-    <nav class="mm__links" :aria-label="isEn ? 'Mobile menu' : 'Мобильное меню'">
+    <nav @click="onNavClick" class="mm__links" :aria-label="isEn ? 'Mobile menu' : 'Мобильное меню'">
       <template v-for="n in menu" :key="n.to">
         <router-link :to="n.to">{{ n.label }}</router-link>
         <div v-if="n.children" class="mm__sub">

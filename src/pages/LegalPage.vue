@@ -33,14 +33,14 @@ useSeo({
         <p>We may collect your name, phone number, email address and message content when you submit a request.</p>
         <p>Data is used to respond to enquiries and for related business communication. Contact: {{ site.emails.info }}.</p>
         <p>Operator address: {{ address.full }}.</p>
-        <p><!-- TODO: add INN/OGRN and publication date when provided by the client --></p>
+        <!-- TODO: add INN/OGRN and publication date when provided by the client -->
       </template>
       <template v-else>
         <p>Настоящая Политика определяет порядок обработки персональных данных оператором {{ site.legalName }} на сайте v-seafood.ru.</p>
         <p>При отправке форм мы можем получать имя, телефон, адрес электронной почты и текст сообщения.</p>
         <p>Данные используются для ответа на обращения и связанной деловой коммуникации. Контакт: {{ site.emails.info }}.</p>
         <p>Адрес оператора: {{ address.full }}.</p>
-        <p><!-- TODO: добавить ИНН/ОГРН и дату публикации по данным заказчика. Полный текст 12 разделов — перенести дословно из /privacy-policy/ при финальной сверке. --></p>
+        <!-- TODO: добавить ИНН/ОГРН и дату публикации по данным заказчика. Полный текст 12 разделов — перенести дословно из /privacy-policy/ при финальной сверке. -->
       </template>
     </div>
   </section>

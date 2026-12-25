@@ -58,7 +58,7 @@ export const coopContent = {
     getPrice: 'Get price',
     products: [
       { img: 'coop/p-red.webp', t: 'Red caviar', d: 'Salmon fish caviar' },
-      { img: 'coop/p-caviar.webp', t: 'Caviar products', d: 'Structured and particulate caviar' },
+      { img: 'coop/p-caviar.webp', t: 'Caviar products', d: 'Structured caviar and whitefish roe' },
       { img: 'coop/p-salted.webp', t: 'Salted fish', d: 'Trout, Chum, Sockeye, Pink salmon' },
       { img: 'coop/p-dried.webp', t: 'Dried products', d: 'Fish caviar, fish sticks, mussels' },
     ],

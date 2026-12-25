@@ -20,8 +20,9 @@ const showVideo = ref(false)
 const videoSrc = ref('')
 const videoReady = ref(false)
 onMounted(() => {
-  // Видео стартует после загрузки; на телефоне — через 0,6 с после загрузки и не при экономии трафика
+  // Видео стартует после загрузки; на телефоне — через 0,6 с после загрузки и не при экономии трафика или отключённой анимации
   if (navigator.connection && navigator.connection.saveData) return
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return // остаётся постер
   const mobile = window.matchMedia('(max-width: 768px)').matches
   let started = false
   const start = () => { if (!started) { started = true; videoSrc.value = video(mobile ? 'hero-mobile.mp4' : 'hero.mp4'); showVideo.value = true } }

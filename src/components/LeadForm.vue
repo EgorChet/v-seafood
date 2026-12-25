@@ -1,13 +1,13 @@
 <script setup>
-import { ref, computed } from 'vue'
+import { ref, computed, toRef, toRefs } from 'vue'
 import { useRouter } from 'vue-router'
 import { site } from '../data/site.js'
 import { content } from '../data/content.js'
 import { requestTitle } from '../data/productNames.js'
-import { goal, attribution, attributionLine } from '../lib/analytics.js'
+import { goal, attribution, attributionText } from '../lib/analytics.js'
 import { lastLead, validPhone, validEmail, prettyPhone, focusInvalid } from '../lib/lead.js'
 import { useLocale } from '../composables/useLocale.js'
-import { useRequest } from '../composables/useRequest.js'
+import { useRequest, draft, clearDraft } from '../composables/useRequest.js'
 
 const props = defineProps({
   source: { type: String, default: 'site' },
@@ -24,12 +24,8 @@ const props = defineProps({
 const router = useRouter()
 const { ui, locale, privacyTo, isEn } = useLocale()
 
-const name = ref('')
-const phone = ref('')
-const email = ref('')
-const city = ref('')
-const clientType = ref('')
-const message = ref('')
+const { name, phone, email, city, clientType } = toRefs(draft)
+const message = toRef(draft, props.to === 'job' ? 'jobMessage' : 'message')
 const agree = ref(false)
 const hp = ref('')
 const state = ref('idle')
@@ -38,6 +34,20 @@ const tried = ref(false)
 const { items, remove, clear } = useRequest()
 const list = computed(() => (props.to === 'sales' ? items.value.map(({ id }) => ({ id, title: requestTitle(id, isEn.value, content.brands) })) : []))
 const L = (ru, en) => (isEn.value ? en : ru)
+const showMessage = computed(() => props.withMessage || list.value.length > 0)
+const pageName = computed(() => {
+  const brand = Object.values(content.brands).find((b) => props.source === `brand-${b.slug}`)
+  if (brand) return brand.name[locale.value]
+  return {
+    home: ui.value.home,
+    catalog: L('Весь каталог', 'Full catalogue'),
+    products: content.pages.products[locale.value].h1,
+    contacts: content.pages.contacts[locale.value].h1,
+    career: content.pages.career[locale.value].h1,
+    'cooperation-price': content.pages.cooperation[locale.value].h1,
+    'cooperation-offer': content.pages.cooperation[locale.value].h1,
+  }[props.source] || props.source
+})
 const err = computed(() => !tried.value ? {} : {
   phone: validPhone(phone.value) ? '' : L('Укажите телефон — не меньше 10 цифр', 'Enter a phone number, at least 10 digits'),
   email: !email.value || validEmail(email.value) ? '' : L('Проверьте адрес почты', 'Check the email address'),
@@ -75,14 +85,18 @@ async function submit() {
         body: JSON.stringify(payload),
       })
       if (!res.ok) throw new Error(String(res.status))
+      // заявка принята сервером: только теперь список и черновик больше не нужны
+      if (list.value.length) clear()
+      clearDraft()
     } catch {
       state.value = 'error'
       return
     }
   } else {
+    const subject = props.to === 'job' ? L('Отклик на вакансию', 'Job application') : L('Заявка с сайта', 'Website request')
     const row = (k, v) => v && `${k}: ${v}`
     const text = [
-      `${L('Заявка с сайта', 'Website request')} (${props.source})`,
+      subject,
       row(ui.value.formName, name.value),
       row(ui.value.formPhone, phone.value),
       row(ui.value.formEmail, email.value),
@@ -90,17 +104,16 @@ async function submit() {
       row(ui.value.formType, clientType.value),
       row(ui.value.formMessage, message.value),
       list.value.length && `\n${L('Позиции', 'Items')}:\n${list.value.map((x, i) => `${i + 1}. ${x.title}`).join('\n')}`,
-      attributionLine() && `\n${attributionLine()}`,
+      `\n${L('Страница', 'Page')}: ${pageName.value}`,
+      row(L('Реклама или поиск', 'Traffic source'), attributionText()),
     ].filter(Boolean).join('\n')
     const to = site.emails[props.to] || site.emails.sales
-    const subject = props.to === 'job' ? L('Отклик на вакансию', 'Job application') : L('Заявка с сайта', 'Website request')
     const href = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`
-    lastLead.value = { text, href, email: to }
+    lastLead.value = { text, href, email: to, items: list.value.length }
     window.location.href = href
   }
   goal('lead_form', { source: props.source })
   state.value = 'ok'
-  if (list.value.length) clear()
   router.push(isEn.value ? '/en/thanks' : '/thanks')
 }
 </script>
@@ -140,9 +153,9 @@ async function submit() {
         <option v-for="t in ui.formTypes" :key="t" :value="t">{{ t }}</option>
       </select>
     </label>
-    <label v-if="withMessage">
+    <label v-if="showMessage">
       <span>{{ ui.formMessage }}</span>
-      <textarea v-model="message" :placeholder="ui.formMessage" />
+      <textarea v-model="message" :placeholder="list.length ? L('Объёмы, сроки, вопросы', 'Volumes, timing, questions') : ui.formMessage" />
     </label>
     <label class="lead__consent">
       <input v-model="agree" type="checkbox" required :aria-invalid="!!err.agree" />

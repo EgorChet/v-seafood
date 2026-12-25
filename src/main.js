@@ -90,7 +90,7 @@ export const createApp = ViteSSG(
     scrollBehavior(to, from, saved) {
       if (saved) return saved
       if (to.path === from.path && !to.hash) return false // смена фильтра в адресе не прокручивает страницу
-      if (to.hash) return { el: to.hash, top: 90, behavior: 'smooth' }
+      if (to.hash) return { el: to.hash, top: 90, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }
       return { top: 0 }
     },
   },

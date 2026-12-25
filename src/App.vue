@@ -59,6 +59,12 @@ watch(
   () => route.fullPath,
   () => nextTick(() => setTimeout(watchCta, 350)),
 )
+// новая страница: фокус в начало контента, чтобы Tab и скринридер не оставались на старой ссылке
+watch(
+  () => route.path,
+  () => nextTick(() => document.getElementById('main')?.focus({ preventScroll: true })),
+  { flush: 'post' },
+)
 
 let raf = 0
 const onScroll = () => {
@@ -112,7 +118,7 @@ onBeforeUnmount(() => {
   <a class="skip" href="#main">{{ isEn ? 'Skip to content' : 'К содержимому' }}</a>
   <div class="progress" ref="bar" aria-hidden="true" />
   <SiteHeader />
-  <main id="main">
+  <main id="main" tabindex="-1">
     <!-- key: у каждой страницы свой заголовок, canonical и язык, поэтому при смене адреса страница создаётся заново -->
     <router-view v-slot="{ Component, route: r }"><component :is="Component" :key="r.path" /></router-view>
   </main>

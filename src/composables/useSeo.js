@@ -106,7 +106,7 @@ export function useSeo({
       { rel: 'canonical', href: url },
       { rel: 'alternate', hreflang: 'ru', href: abs(locale === 'ru' ? path : twinPath(path)) },
       { rel: 'alternate', hreflang: 'en', href: abs(locale === 'en' ? path : twinPath(path)) },
-      { rel: 'alternate', hreflang: 'x-default', href: abs('/') },
+      { rel: 'alternate', hreflang: 'x-default', href: abs(locale === 'ru' ? path : twinPath(path)) },
     ],
     script: graph.map((g) => ({ type: 'application/ld+json', innerHTML: JSON.stringify(g) })),
   })

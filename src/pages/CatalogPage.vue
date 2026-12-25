@@ -1,10 +1,11 @@
 <script setup>
-import { computed, ref, watch, onMounted } from 'vue'
+import { computed, ref, watch, onMounted, onBeforeUnmount } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { img } from '../data/site.js'
 import { content, productsFor } from '../data/content.js'
-import { productKind } from '../data/visuals.js'
-import { productNameEn } from '../data/productNames.js'
+import { productKind, isRedCaviar } from '../data/visuals.js'
+import { productNameEn, packEn } from '../data/productNames.js'
+import { parseQuery, searchIndex, matches } from '../lib/search.js'
 import { useLocale } from '../composables/useLocale.js'
 import { useSeo } from '../composables/useSeo.js'
 import LeadForm from '../components/LeadForm.vue'
@@ -22,11 +23,19 @@ const filter = ref('all')
 const kind = ref('all')
 const q = ref('')
 const kinds = [{ id: 'all', t: L('Всё', 'All types') }, { id: 'fish', t: L('Рыба', 'Fish') }, { id: 'caviar', t: L('Икра', 'Caviar') }]
-const norm = (s) => s.toLowerCase().replace(/ё/g, 'е')
-const catalog = computed(() => brands.flatMap((b) => productsFor(b.slug).map((p) => ({ p, b, kind: productKind(p), text: norm(`${isEn.value ? productNameEn(p.name) : p.name} ${p.weight} ${p.details}`) }))))
-const words = computed(() => norm(q.value).split(/\s+/).filter(Boolean))
+const extra = (p, b) => {
+  const kindWords = isRedCaviar(p) ? 'красная икра red caviar' : productKind(p) === 'fish' ? 'рыба fish' : 'икра caviar roe'
+  const herring = /сельд/i.test(p.name) ? 'селедка' : ''
+  const redFish = productKind(p) === 'fish' && /форел|нерк|горбуш|кет/i.test(p.name) ? 'красная лосось red salmon' : ''
+  return `${b.name.ru} ${b.name.en} ${kindWords} ${redFish} ${herring} ${/копчен/i.test(p.name) ? 'копченая smoked' : ''} ${isEn.value ? p.name : ''}`
+}
+const catalog = computed(() => brands.flatMap((b) => productsFor(b.slug).map((p) => ({
+  p, b, kind: productKind(p),
+  index: searchIndex({ name: isEn.value ? productNameEn(p.name) : p.name, weight: p.weight, details: isEn.value ? packEn(p.details.split('. Срок')[0]) : p.details.split('. Срок')[0], extra: extra(p, b) }),
+}))))
+const words = computed(() => parseQuery(q.value))
 const match = (x, brand) =>
-  (brand === 'all' || x.b.slug === brand) && (kind.value === 'all' || x.kind === kind.value) && words.value.every((w) => x.text.includes(w))
+  (brand === 'all' || x.b.slug === brand) && (kind.value === 'all' || x.kind === kind.value) && matches(x.index, words.value)
 const shown = computed(() => catalog.value.filter((x) => match(x, filter.value)))
 const count = (slug) => catalog.value.filter((x) => match(x, slug)).length
 const reset = () => { filter.value = 'all'; kind.value = 'all'; q.value = '' }
@@ -36,14 +45,19 @@ onMounted(() => {
   if (brands.some((b) => b.slug === route.query.brand)) filter.value = route.query.brand
   if (['fish', 'caviar'].includes(route.query.type)) kind.value = route.query.type
   if (typeof route.query.q === 'string') q.value = route.query.q
-  watch([filter, kind, q], () => {
+  // адрес обновляем после паузы в наборе: Safari ограничивает частоту изменений истории
+  let timer = 0
+  onBeforeUnmount(() => clearTimeout(timer))
+  const sync = () => {
     if (route.path !== at) return // уже уходим на другую страницу
     const query = {}
     if (filter.value !== 'all') query.brand = filter.value
     if (kind.value !== 'all') query.type = kind.value
     if (q.value.trim()) query.q = q.value.trim()
     router.replace({ query })
-  })
+  }
+  watch([filter, kind], () => { clearTimeout(timer); sync() })
+  watch(q, () => { clearTimeout(timer); timer = setTimeout(sync, 300) })
   // повторный клик «Весь каталог» в меню открывает каталог без фильтров
   watch(() => route.query, (v) => { if (route.path === at && !Object.keys(v).length) reset() })
 })

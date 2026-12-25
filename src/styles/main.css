@@ -1,6 +1,5 @@
 @import '@fontsource-variable/manrope';
 @import '@fontsource-variable/source-serif-4';
-@import '@fontsource-variable/inter';
 
 :root {
   /* алиасы прежних имён на токены дизайн-системы (tokens.css) */
@@ -316,6 +315,9 @@ p {
 .site-header.is-open .burger span:nth-child(3) {
   transform: translateY(-7px) rotate(-45deg);
 }
+.header-phone {
+  display: none;
+}
 @media (min-width: 1040px) {
   .nav {
     display: flex;
@@ -323,14 +325,15 @@ p {
   .burger {
     display: none;
   }
-  .header-phone {
-    display: inline;
-    font-size: 0.9rem;
-    color: rgba(255, 255, 255, 0.85);
-  }
 }
-.header-phone {
-  display: none;
+/* телефон отдела продаж: там, где меню и номер помещаются в одну строку */
+@media (min-width: 1200px) {
+  .header-phone {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--tap);
+    font-size: 0.9rem;
+  }
 }
 
 .mobile-menu {
@@ -1371,20 +1374,20 @@ a:hover > .pc, .pc:hover { transform: translateY(-4px); }
   .site-footer__top img { width: 52px; }
   .site-footer__grid { grid-template-columns: 1fr 1fr; gap: 0.25rem 1rem; font-size: 0.92rem; }
   .site-footer__grid > :first-child { grid-column: 1 / -1; }
-  .site-footer__grid p { margin: 0 0 0.6rem; }
+  .site-footer__grid p { margin: 0; }
   .site-footer__addr { max-width: none; color: var(--text-dim); line-height: 1.45; }
-  .site-footer h3 { margin: 0.4rem 0 0.1rem; font-size: 0.7rem; }
-  .site-footer a { padding-top: 8px; padding-bottom: 8px; line-height: 1.25; }
+  .site-footer h3 { margin: 0.4rem 0 0; font-size: 0.7rem; }
+  .site-footer a { padding-top: 12px; padding-bottom: 12px; line-height: 20px; }
   .site-footer__nav { gap: 0 1.1rem; margin-top: 0.5rem; padding-top: 0.4rem; font-size: 0.92rem; }
-  .site-footer__nav a { padding: 9px 0; }
+  .site-footer__nav a { padding: 12px 0; }
   .site-footer__copy { margin-top: 0.6rem; padding-top: 0.7rem; display: grid; gap: 0.1rem; font-size: 0.78rem; }
-  .site-footer__copy a { padding: 8px 0; }
+  .site-footer__copy a { padding: 12px 0; }
 }
 .site-footer__top .mm__soc { display: flex; gap: 0.25rem; margin-left: auto; }
 @media (max-width: 899px) {
   .site-footer__q { grid-column: 1 / -1; }
   .site-footer__q p { margin: 0; }
-  .site-footer__ph { padding-top: 7px; padding-bottom: 7px; }
+  .site-footer__ph { padding-top: 12px; padding-bottom: 12px; }
 }
 
 .vs-allbtn { margin-top: 1rem; }
@@ -1510,3 +1513,21 @@ main .vs-ccard__info .mm__soc a { display: inline-flex; }
 .site-footer a.site-footer__ph { display: block; width: fit-content; }
 .site-footer { margin-top: -1px; position: relative; } /* без светлой линии от дробной высоты секции над подвалом */
 @media (max-width: 899px) { .site-footer h3 { font-size: var(--fs-2xs); letter-spacing: 0.08em; } }
+
+/* видимый фокус у кнопки видео и у области содержимого */
+.vs-video button:focus-visible { outline: 3px solid #fff; outline-offset: -6px; border-radius: 20px; }
+#main:focus { outline: none; }
+
+/* текст инфографики бренда: на телефоне буквы на картинке около 5 px, поэтому повторяем их текстом */
+.vs-intro__facts { margin: 1rem 0 0; display: grid; gap: 0.5rem; }
+.vs-intro__facts div { padding: 0.75rem 1rem; border-radius: 14px; background: #fff; }
+.vs-intro__facts dt { font-weight: 700; color: #2b313a; }
+.vs-intro__facts dd { margin: 0.15rem 0 0; font-size: 0.95rem; color: #485666; }
+@media (min-width: 720px) {
+  .vs-intro__facts { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+
+main .vs-ccard__info > a.vs-ccard__map[href] { display: inline-flex; color: var(--c-brand-ink); font-weight: 600; margin-bottom: 0.5rem; }
+.thanks__list { padding: 1rem; border-radius: 14px; background: #fff; }
+.thanks__list button { all: unset; cursor: pointer; display: block; margin: 0.25rem auto 0; min-height: 44px; line-height: 44px; font-weight: 700; color: var(--c-brand-ink); text-decoration: underline; text-underline-offset: 3px; }
+.thanks__list button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 8px; }

@@ -56,6 +56,9 @@ export function productKind(p) {
   return /икра/i.test(p.name) && !/Палочки/i.test(p.name) ? 'caviar' : 'fish'
 }
 
+/** Красная (лососёвая) икра: зернистая, без имитированной и структурированной — как в разделах бренда. */
+export const isRedCaviar = (p) => productKind(p) === 'caviar' && (p.brand === 'korsakov' || /"Авача"/.test(p.name))
+
 export const brandVisuals = {
   avacha: {
     bg: 'photos/avacha-hero.webp',
@@ -94,9 +97,9 @@ export const fishCards = {
   ],
   en: [
     { name: 'Trout', whole: 'products/forel.webp', cut: 'products/forel2-1.webp', taste: 'Delicate, mild, with a slight sweetness. Often considered a delicacy and very versatile.', color: 'Pink-orange, uniform. Can be bright, especially in farm-raised fish.', structure: 'Tender and buttery, high in fat. Separates easily into fibers.' },
-    { name: 'Sockeye salmon', whole: 'products/sockeye_salmon-1.webp', cut: 'products/nerka2.webp', taste: 'Bright, rich, with pronounced fishy notes. One of the most aromatic species.', color: 'Deep red-orange, rich and very vibrant.', structure: 'Dense and elastic, leaner than trout and chum.' },
-    { name: 'Chum salmon', whole: 'products/keta.webp', cut: 'products/keta2.webp', taste: 'Soft and balanced, with light sweetness. Leaner than sockeye.', color: 'Light pink, paler than sockeye.', structure: 'Firm, juicy, with good fibrousness.' },
-    { name: 'Pink salmon', whole: 'products/gorbusha4-1.webp', cut: 'products/gorbusha2-1.webp', taste: 'Delicate and mild with light sweet notes. The most neutral of the salmons.', color: 'Light pink, gentle.', structure: 'Tender and soft, lower in fat. Great for light dishes.' },
+    { name: 'Sockeye salmon', whole: 'products/sockeye_salmon-1.webp', cut: 'products/nerka2.webp', taste: 'Bright, rich, with pronounced fishy notes. One of the most flavorful species.', color: 'Deep red-orange, rich and vibrant. Distinctive and very expressive.', structure: 'Dense, fleshy, with a distinct texture. The least fatty, but very juicy when cooked.' },
+    { name: 'Chum salmon', whole: 'products/keta.webp', cut: 'products/keta2.webp', taste: 'Moderately rich, mild, with a slight “sea” note. Less oily than trout.', color: 'Light orange, more pastel than trout and sockeye.', structure: 'Medium density, drier than trout. Easy to break into large pieces.' },
+    { name: 'Pink salmon', whole: 'products/gorbusha4-1.webp', cut: 'products/gorbusha2-1.webp', taste: 'Less rich than other species. Can sometimes be a little dry.', color: 'Light pink, sometimes closer to whitish. The least colorful of the fish listed.', structure: 'The meat is dry and less fatty than in other species. May seem dense.' },
   ],
 }
 
@@ -158,11 +161,6 @@ export function brandSections(brand, items, loc) {
       {
         id: 'caviar', title: T('Красная икра', 'Red caviar'), img: 'photos/caviar-bg.webp',
         text: T('Икра — это настоящий источник полезных веществ и энергии, подаренный самой природой. Она не только украшает праздничный стол, но и является одним из самых ценных в пищевом отношении продуктов. Красная икра добывается из лососевых рыб и сочетает в себе богатый вкус, уникальный состав и питательную ценность.', 'Caviar is a true source of nutrients and energy given by nature. It decorates the festive table and is among the most valuable foods. Red caviar comes from salmon and combines rich taste, unique composition and nutritional value.'),
-        facts: [
-          { k: T('Состав', 'Ingredients'), v: T('Икра лососевых рыб, соль пищевая, масло растительное, консерванты Е200, Е211', 'Salmon caviar, food salt, vegetable oil, preservatives E200, E211') },
-          { k: T('В 100 г содержится', 'Per 100 g'), v: T('Белки — 31 г, жиры — 12 г. Энергетическая ценность — 232 кКал (971 кДж)', 'Protein 31 g, fat 12 g. Energy 232 kcal (971 kJ)') },
-          { k: T('Витамины и минералы', 'Vitamins and minerals'), v: T('А, В1, В2, В5, В6, В9, В12, D, Е, холин, кальций, магний, фосфор, железо, медь', 'A, B1, B2, B5, B6, B9, B12, D, E, choline, calcium, magnesium, phosphorus, iron, copper') },
-        ],
         items,
       },
     ]
@@ -188,20 +186,35 @@ export const brandStory = {
     h1: { ru: 'Продукция бренда Авача', en: 'Avacha brand products' },
     introTitle: { ru: 'Красная рыба', en: 'Red fish' },
     intro: { ru: 'Красная рыба сочетает в себе нежный вкус, уникальный состав витаминов и минералов, а также высокую питательную ценность. Этот деликатес богат белками, омега-3 жирными кислотами и антиоксидантами, которые способствуют укреплению здоровья и поддержанию красоты. Красная рыба идеально подходит как для повседневного рациона, так и для праздничных блюд.', en: 'Red fish combines a delicate taste, a unique set of vitamins and minerals and high nutritional value. Rich in protein, omega-3 fatty acids and antioxidants, it suits both everyday meals and festive dishes.' },
-    infoImg: 'products/v_foto45-1.webp',
+    infoImg: { ru: 'products/v_foto45-1.webp', en: 'products/fish_en.webp' },
+    facts: [
+      { k: { ru: 'Виды рыб', en: 'Types of fish' }, v: { ru: 'В ассортименте изысканные виды красной рыбы: филе форели, горбуши, кеты и нерки', en: 'The range includes exquisite types of red fish: trout, pink salmon, chum salmon and sockeye salmon fillets' } },
+      { k: { ru: 'В 100 г содержится', en: '100 g contains' }, v: { ru: 'Белки — 20 г, жиры — 13 г. Энергетическая ценность — 208 кКал (871 кДж)', en: 'Proteins 20 g, fats 13 g. Energy value 208 kcal (871 kJ)' } },
+      { k: { ru: 'Витамины и минералы', en: 'Vitamins and minerals' }, v: { ru: 'A, D, E, B1, B2, B6, B12, магний, фосфор, калий, кальций, селен и железо', en: 'A, D, E, B1, B2, B6, B12, magnesium, phosphorus, potassium, calcium, selenium and iron' } },
+    ],
   },
   korsakov: {
     h1: { ru: 'Продукция бренда Корсаков', en: 'Korsakov brand products' },
     introTitle: { ru: 'Красная икра', en: 'Red caviar' },
     bandTitle: { ru: 'Корсаков — премиальная красная икра', en: 'Korsakov — premium red caviar' },
     intro: { ru: 'Бренд «Корсаков» — это красная икра премиум-класса для истинных ценителей. Мы отбираем только лучшие икринки, чтобы гарантировать богатый вкус, идеальную текстуру и высочайшее качество. Каждая баночка «Корсакова» станет украшением вашего стола и подарит незабываемые впечатления.', en: 'Korsakov is premium-class red caviar for true connoisseurs. We select only the best eggs to guarantee rich taste, perfect texture and the highest quality.' },
-    infoImg: 'products/v_red_caviar-1.webp',
+    infoImg: { ru: 'products/v_red_caviar-1.webp', en: 'products/redcaviar_en.webp' },
+    facts: [
+      { k: { ru: 'Состав', en: 'Ingredients' }, v: { ru: 'Икра лососевых рыб, соль пищевая, масло растительное, консерванты Е200, Е211', en: 'Salmon caviar, edible salt, vegetable oil, preservatives E200, E211' } },
+      { k: { ru: 'В 100 г содержится', en: '100 g contains' }, v: { ru: 'Белки — 31 г, жиры — 12 г. Энергетическая ценность — 232 кКал (971 кДж)', en: 'Proteins 31 g, fats 12 g. Energy value 232 kcal (971 kJ)' } },
+      { k: { ru: 'Витамины и минералы', en: 'Vitamins and minerals' }, v: { ru: 'A, B1, B2, B5, B6, B9, B12, D, E, холин, кальций, магний, фосфор, железо, медь', en: 'A, B1, B2, B5, B6, B9, B12, D, E, choline, calcium, magnesium, phosphorus, iron, copper' } },
+    ],
   },
   'krasnoe-zoloto': {
     h1: { ru: 'Продукция Красное Золото', en: 'Red Gold products' },
     introTitle: { ru: 'Премиальный стандарт качества', en: 'Premium quality standard' },
     intro: { ru: 'Красное Золото – это продукция эталонного качества, которая проходит усиленный контроль с участием ведущих специалистов.\n\nВ производстве продукции используется только отборное сырьё, современные технологии обработки и строгие стандарты качества.\n\nДля выпуска продукции компания «Виктория» сотрудничает с ведущими добывающими предприятиями Камчатки: ООО «Восточный Берег», ООО «РПЗ Максимовский», АО «Колхоз имени Бекерева», ООО «Укинский лиман», ООО «Вывенское», ООО «Корякморепродукт», РКЗ «Хайрюзовский», РА «Белореченск».', en: 'Red Gold is reference-quality produce under enhanced control by leading specialists.\n\nOnly selected raw materials, modern processing technology and strict quality standards are used in production.\n\nVictoria works with the leading Kamchatka fishing companies: Vostochny Bereg, RPZ Maximovsky, Kolkhoz named after Bekerev, Ukinsky Liman, Vyvenskoe, Koryakmoreprodukt, RKZ Khairyuzovsky, RA Belorechensk.' },
-    infoImg: 'products/ryba_kz_1-min.webp',
+    infoImg: { ru: 'products/ryba_kz_1-min.webp', en: 'products/ryba_kz_2-min.webp' },
+    facts: [
+      { k: { ru: 'Премиальное сырьё', en: 'Premium raw materials' }, v: { ru: 'Только отборная красная рыба, выловленная в экологически чистых водах', en: 'Only selected red fish caught in ecologically clean waters' } },
+      { k: { ru: 'Безупречная рецептура', en: 'Impeccable recipe' }, v: { ru: 'Традиционные технологии слабосоления и холодного копчения с сохранением естественного вкуса', en: 'Traditional technologies of light salting and cold smoking while preserving natural taste' } },
+      { k: { ru: 'Контроль качества', en: 'Quality control' }, v: { ru: 'Продукция проходит дополнительную проверку экспертами ГК «Красное Золото»', en: 'The products undergo additional testing by experts from the Red Gold Group' } },
+    ],
   },
 }
 

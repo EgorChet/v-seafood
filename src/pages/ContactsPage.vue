@@ -10,6 +10,8 @@ import LineIcon from '../components/LineIcon.vue'
 
 const { locale, ui, isEn, site, address } = useLocale()
 const page = computed(() => content.pages.contacts[locale.value])
+// поиск по адресу: точных координат производства заказчик пока не дал
+const mapUrl = `https://yandex.ru/maps/?text=${encodeURIComponent(site.address.ru.full)}`
 const path = isEn.value ? '/en/contacts' : '/contacts'
 
 useSeo({
@@ -47,6 +49,7 @@ useSeo({
           <a :href="`mailto:${site.emails.sales}`" data-track="email_click"><LineIcon name="mail" :size="20" />{{ site.emails.sales }} <small>{{ isEn ? '(sales)' : '(продажи)' }}</small></a>
           <h3>{{ isEn ? 'Address' : 'Адрес' }}</h3>
           <p class="vs-ccard__addr"><LineIcon name="pin" :size="20" />{{ address.full }}</p>
+          <a class="vs-ccard__map" :href="mapUrl" target="_blank" rel="noopener" data-track="maps_click">{{ isEn ? 'Open in Yandex Maps' : 'Открыть на Яндекс Картах' }} →</a>
           <div class="mm__soc">
             <a :href="site.social.telegram" target="_blank" rel="noopener" data-track="telegram_click" aria-label="Telegram"><SocialIcon name="telegram" /></a>
             <a :href="site.social.vk" target="_blank" rel="noopener" data-track="vk_click" aria-label="VK"><SocialIcon name="vk" /></a>

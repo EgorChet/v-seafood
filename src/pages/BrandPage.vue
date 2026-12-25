@@ -66,9 +66,12 @@ useSeo({
         <p class="eyebrow">{{ tx(brand.name) }}</p>
         <h2>{{ tx(story.introTitle) }}</h2>
         <p v-for="(t, ti) in (isKors ? sections[0].text : tx(story.intro)).split('\n\n')" :key="ti">{{ t }}</p>
-        
-              </div>
-      <figure class="vs-intro__pic vs-intro__pic--free"><img :src="img(story.infoImg)" :alt="tx(brand.name)" width="900" height="600" loading="lazy" /></figure>
+      </div>
+      <figure class="vs-intro__pic vs-intro__pic--free">
+        <img :src="img(tx(story.infoImg))" :alt="tx(story.introTitle)" width="640" :height="brand.slug === 'krasnoe-zoloto' ? 578 : 593" loading="lazy" />
+        <!-- текст с картинки: на телефоне он нечитаемо мелкий, на компьютере нужен скринридерам -->
+        <dl class="vs-intro__facts"><div v-for="f in story.facts" :key="f.k.en"><dt>{{ tx(f.k) }}</dt><dd>{{ tx(f.v) }}</dd></div></dl>
+      </figure>
     </div>
   </section>
 
