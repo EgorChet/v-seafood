@@ -1509,3 +1509,4 @@ main .vs-ccard__info .mm__soc a { display: inline-flex; }
 /* телефоны и почты в подвале — каждый с новой строки на любой ширине */
 .site-footer a.site-footer__ph { display: block; width: fit-content; }
 .site-footer { margin-top: -1px; position: relative; } /* без светлой линии от дробной высоты секции над подвалом */
+@media (max-width: 899px) { .site-footer h3 { font-size: var(--fs-2xs); letter-spacing: 0.08em; } }
