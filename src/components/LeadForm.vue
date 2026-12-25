@@ -78,7 +78,10 @@ async function submit() {
   tried.value = true
   if (err.value.phone || err.value.email || err.value.agree) {
     state.value = 'idle'
-    return focusInvalid(form.value)
+    await focusInvalid(form.value)
+    // если поле видно наполовину, браузер сам не прокручивает: выводим его вместе с подписью из-под шапки
+    document.activeElement?.closest('label')?.scrollIntoView({ block: 'nearest' })
+    return
   }
   state.value = 'sending'
   const payload = {
