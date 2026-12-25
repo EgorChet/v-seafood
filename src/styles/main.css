@@ -590,8 +590,9 @@ p {
   border-radius: 12px;
   border: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.04);
-  color: #fff;
+  color: var(--text); /* поля стоят и на светлых, и на тёмных блоках */
   padding: 0.7rem 0.9rem;
+  scroll-margin-top: 2.25rem; /* подпись поля видна под шапкой */
 }
 .section--soft .lead input,
 .section--soft .lead textarea,
