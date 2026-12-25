@@ -1,7 +1,6 @@
 <script setup>
 import { computed, ref, watch, onMounted, onBeforeUnmount } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { img } from '../data/site.js'
 import { content, productsFor } from '../data/content.js'
 import { productKind, isRedCaviar } from '../data/visuals.js'
 import { productNameEn, packEn } from '../data/productNames.js'
@@ -10,6 +9,7 @@ import { useLocale } from '../composables/useLocale.js'
 import { useSeo } from '../composables/useSeo.js'
 import LeadForm from '../components/LeadForm.vue'
 import ProductCard from '../components/ProductCard.vue'
+import PhotoBg from '../components/PhotoBg.vue'
 
 const { locale, ui, tx, isEn } = useLocale()
 const L = (ru, en) => (isEn.value ? en : ru)
@@ -72,7 +72,7 @@ useSeo({
 
 <template>
   <header class="vs-ph vs-ph--slim">
-    <img class="vs-ph__bg" :src="img('career/hero.webp')" alt="" width="1920" height="600" fetchpriority="high" />
+    <PhotoBg class="vs-ph__bg" src="career/hero.webp" alt="" width="1920" height="600" fetchpriority="high" />
     <span class="vs-ph__shade" />
     <div class="container vs-wide"><h1>{{ L('Весь каталог', 'Full catalogue') }}</h1></div>
   </header>

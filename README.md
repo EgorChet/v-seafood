@@ -19,6 +19,8 @@ npm run preview
 | Телефоны, адрес, соцсети | `src/data/site.js` |
 | Тексты RU/EN, бренды, вакансии, пресса | `src/data/content.js` |
 | SKU | `src/data/products.json` |
+| Поиск по каталогу (окончания, «250г», «красная икра») | `src/lib/search.js` |
+| Фоны под телефон и малые логотипы | `scripts/mobile-crops.mjs` |
 
 ## Переменные (GitHub → Settings → Variables)
 

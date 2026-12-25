@@ -8,6 +8,7 @@ import { useSeo } from '../composables/useSeo.js'
 import { aboutContent } from '../data/about.js'
 import JourneySlider from '../components/JourneySlider.vue'
 import LeadForm from '../components/LeadForm.vue'
+import PhotoBg from '../components/PhotoBg.vue'
 
 const { locale, ui, tx, isEn } = useLocale()
 const page = computed(() => content.pages.products[locale.value])
@@ -27,7 +28,7 @@ useSeo({ title: page.value.title, description: page.value.description, path, cru
 
 <template>
   <header class="vs-ph">
-    <img class="vs-ph__bg" :src="img('career/hero.webp')" alt="" width="1920" height="600" fetchpriority="high" />
+    <PhotoBg class="vs-ph__bg" src="career/hero.webp" alt="" width="1920" height="600" fetchpriority="high" />
     <span class="vs-ph__shade" />
     <div class="container vs-wide"><h1>{{ page.h1 }}</h1></div>
   </header>

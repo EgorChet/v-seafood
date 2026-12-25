@@ -4,6 +4,7 @@ import { img } from '../data/site.js'
 import { content, t } from '../data/content.js'
 import { useLocale } from '../composables/useLocale.js'
 import { useSeo } from '../composables/useSeo.js'
+import PhotoBg from '../components/PhotoBg.vue'
 
 const { locale, ui, isEn } = useLocale()
 const page = computed(() => content.pages.press[locale.value])
@@ -19,7 +20,7 @@ useSeo({
 
 <template>
   <header class="vs-ph">
-    <img class="vs-ph__bg" :src="img('career/hero.webp')" alt="" width="1920" height="600" fetchpriority="high" />
+    <PhotoBg class="vs-ph__bg" src="career/hero.webp" alt="" width="1920" height="600" fetchpriority="high" />
     <span class="vs-ph__shade" />
     <div class="container vs-wide"><h1>{{ page.h1 }}</h1></div>
   </header>

@@ -9,6 +9,7 @@ import CountUp from '../components/CountUp.vue'
 import LogoMarquee from '../components/LogoMarquee.vue'
 import JourneySlider from '../components/JourneySlider.vue'
 import VideoPoster from '../components/VideoPoster.vue'
+import PhotoBg from '../components/PhotoBg.vue'
 
 const { locale, isEn } = useLocale()
 const page = computed(() => content.pages.about[locale.value])
@@ -29,7 +30,7 @@ useSeo({
 
 <template>
   <header class="vs-ph">
-    <img class="vs-ph__bg" :src="img('career/hero.webp')" alt="" width="1920" height="600" fetchpriority="high" />
+    <PhotoBg class="vs-ph__bg" src="career/hero.webp" alt="" width="1920" height="600" fetchpriority="high" />
     <span class="vs-ph__shade" />
     <div class="container vs-wide"><h1>{{ page.h1 }}</h1></div>
   </header>

@@ -12,7 +12,7 @@ const { menu, ui, privacyTo, homeTo, companyName, copyright, site, address, isEn
     <div class="container">
       <div class="site-footer__top">
         <router-link :to="homeTo" :aria-label="companyName">
-          <img :src="img('logo-white.webp')" :alt="companyName" width="120" height="105" />
+          <img :src="img('logo-white-sm.webp')" :alt="companyName" width="120" height="105" />
         </router-link>
         <div class="mm__soc">
           <a :href="site.social.telegram" target="_blank" rel="noopener" data-track="telegram_click" aria-label="Telegram"

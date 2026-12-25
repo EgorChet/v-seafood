@@ -5,6 +5,7 @@ import { img } from '../data/site.js'
 import { content, t } from '../data/content.js'
 import { useLocale } from '../composables/useLocale.js'
 import { useSeo } from '../composables/useSeo.js'
+import PhotoBg from '../components/PhotoBg.vue'
 
 const route = useRoute()
 const { locale, isEn } = useLocale()
@@ -27,7 +28,7 @@ useSeo({
 <template>
   <article>
     <header class="vs-ph">
-      <img class="vs-ph__bg" :src="img('career/hero.webp')" alt="" width="1920" height="600" fetchpriority="high" />
+      <PhotoBg class="vs-ph__bg" src="career/hero.webp" alt="" width="1920" height="600" fetchpriority="high" />
       <span class="vs-ph__shade" />
       <div class="container vs-wide">
         <p class="vs-ph__date">{{ post.date }}</p>

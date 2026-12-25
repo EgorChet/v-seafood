@@ -4,10 +4,13 @@ import { useRoute } from 'vue-router'
 import SocialIcon from './SocialIcon.vue'
 import { img } from '../data/site.js'
 import { content } from '../data/content.js'
+import { late } from '../composables/useLate.js'
 import { useLocale } from '../composables/useLocale.js'
 
+const small = (f) => f.replace('.webp', '-sm.webp') // копии логотипов под размер шапки
 const scrolled = ref(false)
 const open = ref(false)
+const ready = ref(false)
 const route = useRoute()
 const { menu, ui, tx, homeTo, otherLangTo, site, companyName, address, isEn } = useLocale()
 
@@ -36,7 +39,7 @@ const onDoc = (e) => { if (!e.target.closest?.('.nav-drop')) closeDrops() }
 const onDropBlur = (e) => { if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) e.currentTarget.removeAttribute('open') }
 /** Переключение языка сохраняет фильтры каталога (поисковый запрос — нет: он на другом языке). */
 const langTo = computed(() => {
-  const { brand: b, type } = route.query
+  const { brand: b, type } = ready.value ? route.query : {} // при оживлении страницы ссылка совпадает с готовой разметкой
   return { path: otherLangTo.value, query: { ...(b && { brand: b }), ...(type && { type }) } }
 })
 /** Клик по ссылке на текущую страницу адрес не меняет, поэтому меню закрываем сами. */
@@ -52,6 +55,7 @@ const onKey = (e) => {
   if (open.value) { open.value = false; nextTick(() => burger.value?.focus()) }
 }
 onMounted(() => {
+  ready.value = true
   onScroll()
   window.addEventListener('scroll', onScroll, { passive: true })
   window.addEventListener('keydown', onKey)
@@ -87,7 +91,7 @@ watch(open, (v) => {
         <img
           v-if="brand"
           class="logo__img logo__img--light"
-          :src="img(brand.logo)"
+          :src="img(small(brand.logo))"
           :alt="tx(brand.name)"
           width="88"
           height="66"
@@ -96,7 +100,7 @@ watch(open, (v) => {
         <img
           v-else
           class="logo__img logo__img--light"
-          :src="img('logo-white.webp')"
+          :src="img('logo-white-sm.webp')"
           :alt="companyName"
           width="88"
           height="78"
@@ -110,7 +114,7 @@ watch(open, (v) => {
               <div class="nav-drop__menu">
                 <router-link :to="n.to">{{ n.label }}</router-link>
                 <router-link v-for="c in n.children" :key="c.to" :to="c.to" :class="{ 'has-logo': c.logo }">
-                  <img v-if="c.logo" class="nav-logo" :src="img(c.logo)" alt="" width="40" height="32" loading="lazy" />{{ c.label }}
+                  <img v-if="c.logo" class="nav-logo" :src="late || open ? img(small(c.logo)) : undefined" alt="" width="40" height="32" loading="lazy" />{{ c.label }}
                 </router-link>
               </div>
             </details>
@@ -147,7 +151,7 @@ watch(open, (v) => {
         <router-link :to="n.to">{{ n.label }}</router-link>
         <div v-if="n.children" class="mm__sub">
           <router-link v-for="c in n.children" :key="c.to" :to="c.to" :class="{ 'has-logo': c.logo }">
-            <img v-if="c.logo" class="nav-logo" :src="img(c.logo)" alt="" width="40" height="32" loading="lazy" />{{ c.label }}
+            <img v-if="c.logo" class="nav-logo" :src="late || open ? img(small(c.logo)) : undefined" alt="" width="40" height="32" loading="lazy" />{{ c.label }}
           </router-link>
         </div>
       </template>
@@ -156,10 +160,10 @@ watch(open, (v) => {
       <a class="btn" :href="`tel:${site.phones.sales[0].href}`" data-track="phone_click">{{ isEn ? site.phones.sales[0].intl : site.phones.sales[0].label }}</a>
       <div class="mm__soc">
         <a :href="site.social.telegram" target="_blank" rel="noopener" data-track="telegram_click">
-          <SocialIcon name="telegram" /> Telegram
+          <SocialIcon name="telegram" /><span>Telegram</span>
         </a>
         <a :href="site.social.vk" target="_blank" rel="noopener" data-track="vk_click">
-          <SocialIcon name="vk" /> VK
+          <SocialIcon name="vk" /><span>VK</span>
         </a>
       </div>
       <p>{{ address.short }}</p>

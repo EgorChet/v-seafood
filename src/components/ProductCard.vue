@@ -3,7 +3,7 @@ import { computed } from 'vue'
 import { img } from '../data/site.js'
 import { content } from '../data/content.js'
 import { productImage } from '../data/visuals.js'
-import { productNameEn, requestTitle, shelfEn, packEn, weightEn } from '../data/productNames.js'
+import { productNameEn, productNameRu, requestTitle, shelfEn, packEn, weightEn } from '../data/productNames.js'
 import { useLocale } from '../composables/useLocale.js'
 import { useRequest } from '../composables/useRequest.js'
 
@@ -15,7 +15,7 @@ const shelf = computed(() => {
   const m = props.p.details.match(/Срок годности: (.+?)\.?$/)
   return m ? m[1] : ''
 })
-const name = computed(() => (isEn.value ? productNameEn(props.p.name) : props.p.name))
+const name = computed(() => (isEn.value ? productNameEn(props.p.name) : productNameRu(props.p.name)))
 const weight = computed(() => (isEn.value ? weightEn(props.p.weight) : props.p.weight))
 const { has, toggle } = useRequest()
 const id = computed(() => `${props.p.brand}|${props.p.name}|${props.p.weight}|${pack.value}`)

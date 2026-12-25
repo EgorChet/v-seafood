@@ -4,27 +4,23 @@ import { useRoute } from 'vue-router'
 import { useHead } from '@unhead/vue'
 import manropeCyr from '@fontsource-variable/manrope/files/manrope-cyrillic-wght-normal.woff2?url'
 import manropeLat from '@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2?url'
-import serifCyr from '@fontsource-variable/source-serif-4/files/source-serif-4-cyrillic-wght-normal.woff2?url'
-import serifLat from '@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-normal.woff2?url'
 import SiteHeader from './components/SiteHeader.vue'
 import SiteFooter from './components/SiteFooter.vue'
 import AppUpdateBanner from './components/AppUpdateBanner.vue'
 import { useLocale } from './composables/useLocale.js'
+import { startLate } from './composables/useLate.js'
 import { useRequest, restoreRequest } from './composables/useRequest.js'
-
-useHead({
-  link: [manropeCyr, manropeLat, serifCyr, serifLat].map((href) => ({
-    rel: 'preload',
-    as: 'font',
-    type: 'font/woff2',
-    href,
-    crossorigin: 'anonymous',
-  })),
-})
 
 const bar = ref(null)
 const route = useRoute()
-const { ui, isEn, homeTo } = useLocale()
+const { ui, isEn } = useLocale()
+
+// заранее грузим только шрифт первого экрана; кириллица английским страницам не нужна
+useHead({
+  link: computed(() => (isEn.value ? [manropeLat] : [manropeCyr, manropeLat]).map((href) => ({
+    rel: 'preload', as: 'font', type: 'font/woff2', href, crossorigin: 'anonymous',
+  }))),
+})
 
 const { count } = useRequest()
 const isCareer = computed(() => /\/career\/?$/.test(route.path))
@@ -37,7 +33,7 @@ const cta = computed(() => {
 })
 
 const barHidden = ref(false)
-const CTA_SEL = 'main .lead, main .cta-band, main .js-primary-cta, .site-footer'
+const CTA_SEL = 'main .lead, main .cta-band, main .js-primary-cta, main .vs-badge, .site-footer'
 let io = null
 const visible = new Set()
 const watchCta = () => {
@@ -97,6 +93,7 @@ const leave = (e) => {
 
 onMounted(() => {
   restoreRequest()
+  startLate()
   window.addEventListener('scroll', onScroll, { passive: true })
   onScroll()
   setTimeout(watchCta, 350)

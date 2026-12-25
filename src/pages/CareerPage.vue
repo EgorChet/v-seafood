@@ -6,6 +6,7 @@ import { careerContent } from '../data/career.js'
 import { useLocale } from '../composables/useLocale.js'
 import { useSeo } from '../composables/useSeo.js'
 import LeadForm from '../components/LeadForm.vue'
+import PhotoBg from '../components/PhotoBg.vue'
 
 const { locale, isEn } = useLocale()
 const page = computed(() => content.pages.career[locale.value])
@@ -24,7 +25,7 @@ useSeo({
 
 <template>
   <header class="vs-ph">
-    <img class="vs-ph__bg" :src="img(c.heroImg)" alt="" width="1920" height="600" fetchpriority="high" />
+    <PhotoBg class="vs-ph__bg" :src="c.heroImg" alt="" width="1920" height="600" fetchpriority="high" />
     <span class="vs-ph__shade" />
     <div class="container vs-wide"><h1>{{ page.h1 }}</h1></div>
   </header>

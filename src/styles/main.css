@@ -19,7 +19,7 @@
   --radius: var(--r-md);
   --radius-sm: var(--r-sm);
   --font: var(--font-body);
-  --serif: var(--font-serif);
+  --serif: Georgia, serif; /* фирменный шрифт с засечками догружается после первого экрана: useLate.js */
   color-scheme: dark;
 }
 
@@ -1519,7 +1519,7 @@ main .vs-ccard__info .mm__soc a { display: inline-flex; }
 #main:focus { outline: none; }
 
 /* текст инфографики бренда: на телефоне буквы на картинке около 5 px, поэтому повторяем их текстом */
-.vs-intro__facts { margin: 1rem 0 0; display: grid; gap: 0.5rem; }
+.vs-intro__facts { margin: 0; display: grid; gap: 0.5rem; }
 .vs-intro__facts div { padding: 0.75rem 1rem; border-radius: 14px; background: #fff; }
 .vs-intro__facts dt { font-weight: 700; color: #2b313a; }
 .vs-intro__facts dd { margin: 0.15rem 0 0; font-size: 0.95rem; color: #485666; }
@@ -1531,3 +1531,31 @@ main .vs-ccard__info > a.vs-ccard__map[href] { display: inline-flex; color: var(
 .thanks__list { padding: 1rem; border-radius: 14px; background: #fff; }
 .thanks__list button { all: unset; cursor: pointer; display: block; margin: 0.25rem auto 0; min-height: 44px; line-height: 44px; font-weight: 700; color: var(--c-brand-ink); text-decoration: underline; text-underline-offset: 3px; }
 .thanks__list button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 8px; }
+
+.photo-bg { display: contents; }
+.vs-bhero, .vs-band { background-color: #12161d; } /* белый текст читается и до загрузки фото */
+.vs-cprice__cover { height: auto; }
+@media (pointer: coarse) { .btn--sm { min-height: var(--tap); } }
+.thanks h1, .nf h1 { font-family: var(--font); font-weight: 800; letter-spacing: -0.03em; }
+
+/* 320–400 px: колонки сеток не шире экрана, длинные слова и кавычки не выпадают */
+.vs-why, .vs-usps, .vs-lstats, .vs-cprod__grid, .vs-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 800px) { .vs-lstats, .vs-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 900px) { .vs-why, .vs-usps, .vs-cprod__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.vs-stats--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 400px) {
+  .vs-cgrid .pc__body { padding-inline: 0.45rem; }
+  .vs-cgrid .pc__body h3 { font-size: 0.85rem; }
+}
+html.is-late { --serif: var(--font-serif); }
+@media (max-width: 359px) {
+  .vs-why, .vs-lstats, .vs-cprod__grid { gap: 0.6rem; }
+  .vs-why article { padding: 1rem 0.5rem; }
+  .vs-why h3 { font-size: 0.95rem; overflow-wrap: anywhere; hyphens: auto; }
+  .vs-why p { font-size: var(--fs-2xs); overflow-wrap: anywhere; }
+  .vs-lstat { padding: 0.9rem 0.4rem; }
+  .vs-lstat > span { font-size: 0.85rem; }
+  .vs-lstat b, .vs-lstat b .count { font-size: 2rem !important; }
+  .site-footer__grid { font-size: 0.84rem; column-gap: 0.6rem; }
+  .site-footer h3 { letter-spacing: 0.02em; }
+}

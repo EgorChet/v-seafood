@@ -8,6 +8,7 @@ import { useLocale } from '../composables/useLocale.js'
 import { useSeo } from '../composables/useSeo.js'
 import LeadForm from '../components/LeadForm.vue'
 import ProductCard from '../components/ProductCard.vue'
+import PhotoBg from '../components/PhotoBg.vue'
 
 const route = useRoute()
 const { locale, ui, tx, isEn } = useLocale()
@@ -28,8 +29,7 @@ const h1p = computed(() => {
   return { pre: h.slice(0, i), name: n, post: h.slice(i + n.length) }
 })
 const isKors = computed(() => brand.value.slug === 'korsakov')
-const esc = (t) => t.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c])
-const accentLast = (t) => { const w = t.split(' '); return `${esc(w.slice(0, -1).join(' '))} <span class="accent">${esc(w[w.length - 1])}</span>` }
+const accentLast = (t) => { const w = t.split(' '); return { a: w.slice(0, -1).join(' '), b: w[w.length - 1] } }
 const bandTitle = (s) => (isKors.value ? tx(story.value.bandTitle) : s.title)
 const bandText = (s) => (isKors.value ? tx(story.value.intro) : s.text)
 
@@ -48,7 +48,7 @@ useSeo({
 <template>
   <div :class="`brand-${brand.slug}`">
   <header class="vs-bhero">
-    <img class="vs-bhero__bg" :src="img(vis.bg)" :style="{ '--pos': vis.pos, '--pos-m': vis.posM }" :alt="tx(brand.name)" width="1600" height="900" fetchpriority="high" />
+    <PhotoBg class="vs-bhero__bg" :src="vis.bg" :style="{ '--pos': vis.pos, '--pos-m': vis.posM }" :alt="tx(brand.name)" width="1600" height="900" fetchpriority="high" />
     <span class="vs-bhero__shade" :style="{ backgroundImage: vis.shade }" />
     <span class="vs-bhero__top" />
     <div class="container vs-bhero__in">
@@ -69,15 +69,15 @@ useSeo({
       </div>
       <figure class="vs-intro__pic vs-intro__pic--free">
         <img :src="img(tx(story.infoImg))" :alt="tx(story.introTitle)" width="640" :height="brand.slug === 'krasnoe-zoloto' ? 578 : 593" loading="lazy" />
-        <!-- текст с картинки: на телефоне он нечитаемо мелкий, на компьютере нужен скринридерам -->
-        <dl class="vs-intro__facts"><div v-for="f in story.facts" :key="f.k.en"><dt>{{ tx(f.k) }}</dt><dd>{{ tx(f.v) }}</dd></div></dl>
       </figure>
+      <!-- текст с картинки: на телефоне он нечитаемо мелкий, на компьютере нужен скринридерам -->
+      <dl class="vs-intro__facts"><div v-for="f in story.facts" :key="f.k.en"><dt>{{ tx(f.k) }}</dt><dd>{{ tx(f.v) }}</dd></div></dl>
     </div>
   </section>
 
   <template v-for="(s, si) in sections" :key="s.id">
     <section :id="s.id" class="vs-band vs-band--flat">
-      <img class="vs-band__bg" :src="img(s.img)" :alt="s.title" width="1600" height="900" loading="lazy" />
+      <PhotoBg class="vs-band__bg" :src="s.img" :alt="s.title" width="1600" height="900" loading="lazy" />
       <span class="vs-band__shade" />
       <div class="container vs-band__in" v-reveal>
         <h2><span class="accent">{{ bandTitle(s).split(' ')[0] }}</span> {{ bandTitle(s).split(' ').slice(1).join(' ') }}</h2>
@@ -88,7 +88,7 @@ useSeo({
       <div v-if="si === 0" id="catalog" class="vs-anchor" />
       <div class="container">
         <template v-for="(g, gi) in (s.groups || [{ title: L('Линейка продукции', 'Product line'), items: s.items }])" :key="gi">
-          <h3 v-if="g.title" class="vs-gtitle" v-reveal><span v-html="accentLast(g.title)" /></h3>
+          <h3 v-if="g.title" class="vs-gtitle" v-reveal>{{ accentLast(g.title).a }} <span class="accent">{{ accentLast(g.title).b }}</span></h3>
           <div class="vs-pgrid" :class="{ 'vs-pgrid--top': !g.title }">
             <ProductCard v-for="(p, i) in g.items" :key="p.name + p.weight + p.details" :p="p" v-reveal="(i % 4) * 50" />
           </div>
@@ -98,14 +98,14 @@ useSeo({
   </template>
 
   <section id="lead" class="section section--dark vs-formband vs-cprice">
-    <img class="vs-formband__bg" :src="img('coop/price-bg.webp')" alt="" width="1920" height="700" loading="lazy" />
+    <PhotoBg class="vs-formband__bg" src="coop/price-bg.webp" alt="" width="1920" height="700" loading="lazy" />
     <div class="container vs-wide vs-cprice__in">
       <div v-reveal>
         <h2><span class="accent">{{ L('Получите', 'Get the') }}</span> {{ L('актуальный прайс-лист и каталог', 'current price list and catalogue') }}</h2>
         <p>{{ L('Предоставим каталог с продукцией, актуальными ценами и коммерческим предложением.', 'We will provide a catalogue with products, current prices and a commercial offer.') }}</p>
         <LeadForm :source="`brand-${brand.slug}`" title="" with-email with-city />
       </div>
-      <img class="vs-cprice__cover" :src="img('coop/price-cover.webp')" alt="" width="300" height="410" loading="lazy" />
+      <img class="vs-cprice__cover" :src="img('coop/price-cover.webp')" alt="" width="576" height="794" loading="lazy" />
     </div>
   </section>
   </div>

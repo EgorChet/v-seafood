@@ -75,7 +75,7 @@ const chipTo = ['/products/all?type=fish', '/products/all?type=caviar', '/produc
         <router-link class="btn btn--ghost" :to="isEn ? '/en/products' : '/products'">{{ ui.ctaProducts }}</router-link>
       </div>
       <ul class="hero__brands" :aria-label="L('Бренды', 'Brands')">
-        <li v-for="b in brands" :key="b.slug"><router-link :to="brandTo(b)" :style="{ background: brandVisuals[b.slug].logoBg }"><img :src="img(b.logo)" :alt="tx(b.name)" width="120" height="90" /></router-link></li>
+        <li v-for="b in brands" :key="b.slug"><router-link :to="brandTo(b)" :style="{ background: brandVisuals[b.slug].logoBg }"><img :src="img(b.logo)" :alt="tx(b.name)" width="120" height="90" loading="lazy" /></router-link></li>
       </ul>
     </div>
   </section>

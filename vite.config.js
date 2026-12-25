@@ -11,6 +11,7 @@ const pressSlugs = ['avacha-lightly-salted-line']
 
 export default defineConfig({
   base: process.env.BASE_PATH || '/',
+  build: { cssCodeSplit: false }, // один файл стилей вместо трёх блокирующих запросов
   define: { __APP_BUILD_ID__: JSON.stringify(buildId) },
   plugins: [
     vue(),

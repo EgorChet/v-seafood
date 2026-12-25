@@ -8,6 +8,7 @@ import { useSeo } from '../composables/useSeo.js'
 import LeadForm from '../components/LeadForm.vue'
 import LineIcon from '../components/LineIcon.vue'
 import VideoPoster from '../components/VideoPoster.vue'
+import PhotoBg from '../components/PhotoBg.vue'
 
 const { locale, isEn } = useLocale()
 const page = computed(() => content.pages.cooperation[locale.value])
@@ -27,7 +28,7 @@ useSeo({
 
 <template>
   <header class="vs-bhero vs-chero">
-    <img class="vs-bhero__bg" :src="img('photos/avacha-hero.webp')" alt="" width="1920" height="1080" fetchpriority="high" />
+    <PhotoBg class="vs-bhero__bg" src="photos/avacha-hero.webp" alt="" width="1920" height="1080" fetchpriority="high" />
     <span class="vs-bhero__shade" style="background-image: linear-gradient(90deg, rgba(14, 22, 30, 0.9) 35%, rgba(14, 22, 30, 0.45) 75%)" />
     <span class="vs-bhero__top" />
     <div class="container vs-bhero__in vs-chero__in">
@@ -37,7 +38,7 @@ useSeo({
         <li v-for="u in c.usps" :key="u.t"><LineIcon :name="u.i" /><span>{{ u.t }}</span></li>
       </ul>
       <a class="vs-badge" href="#offer" :aria-label="c.badgeShort">
-        <svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="vsc" d="M100 100 m-80 0 a80 80 0 1 1 160 0 a80 80 0 1 1 -160 0" /></defs><text><textPath href="#vsc" startOffset="0" textLength="500" lengthAdjust="spacing">{{ c.badge }}</textPath></text></svg>
+        <svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="vsc" d="M100 100 m-80 0 a80 80 0 1 1 160 0 a80 80 0 1 1 -160 0" /></defs><text><textPath href="#vsc" startOffset="0" textLength="500" lengthAdjust="spacing">{{ c.badge.trim() }}</textPath></text></svg>
         <span>{{ c.badgeShort }}</span>
       </a>
     </div>
@@ -59,14 +60,14 @@ useSeo({
   </section>
 
   <section id="price" class="section section--dark vs-formband vs-cprice">
-    <img class="vs-formband__bg" :src="img('coop/price-bg.webp')" alt="" width="1920" height="700" loading="lazy" />
+    <PhotoBg class="vs-formband__bg" src="coop/price-bg.webp" alt="" width="1920" height="700" loading="lazy" />
     <div class="container vs-wide vs-cprice__in">
       <div v-reveal>
         <h2><span class="accent">{{ accentFirst(c.priceTitle).a }}</span> {{ accentFirst(c.priceTitle).b }}</h2>
         <p>{{ c.priceText }}</p>
         <LeadForm source="cooperation-price" title="" with-email />
       </div>
-      <img class="vs-cprice__cover" :src="img('coop/price-cover.webp')" alt="" width="300" height="410" loading="lazy" />
+      <img class="vs-cprice__cover" :src="img('coop/price-cover.webp')" alt="" width="576" height="794" loading="lazy" />
     </div>
   </section>
 

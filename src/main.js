@@ -98,4 +98,9 @@ export const createApp = ViteSSG(
     app.directive('reveal', reveal)
     if (isClient) initAnalytics(router)
   },
+  {
+    // «оживляем» готовую разметку, а не рисуем страницу заново: текст на телефоне не появляется дважды.
+    // Исключение — 404.html: хостинг отдаёт его на любом адресе и в любом языке, поэтому там рисуем с нуля.
+    hydration: typeof document !== 'undefined' && !document.querySelector('.nf'),
+  },
 )

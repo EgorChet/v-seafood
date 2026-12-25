@@ -16,6 +16,8 @@ const EXACT = {
   'Икра минтая вяленая': 'Dried pollock roe',
   'Икра сельди деликатесная соленая': 'Delicatessen salted herring roe',
 }
+/** Прямые кавычки в названиях → «ёлочки» (исходное название остаётся ключом). */
+export const productNameRu = (name) => name.replace(/"([^"]+)"/g, '«$1»')
 const cap = (s) => s[0].toUpperCase() + s.slice(1)
 
 export function productNameEn(name) {
@@ -39,7 +41,7 @@ export const shelfEn = (s) =>
 export function requestTitle(id, isEn, brands) {
   const [brand, name, weight] = id.split('|')
   const b = brands[brand]?.name[isEn ? 'en' : 'ru'] || ''
-  const title = `${isEn ? productNameEn(name) : name}, ${isEn ? weightEn(weight) : weight}`
+  const title = `${isEn ? productNameEn(name) : productNameRu(name)}, ${isEn ? weightEn(weight) : weight}`
   return !b || title.includes(b) ? title : `${title} (${b})`
 }
 export const packEn = (s) =>
