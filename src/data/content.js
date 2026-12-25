@@ -129,8 +129,8 @@ const press = [
       en: 'New line of lightly salted salmon fish under the AVACHA brand',
     },
     excerpt: {
-      ru: 'С удовольствием представляем вам нашу новую линейку слабосоленой лососевой рыбы — истинного деликатеса для гурманов! В этой категории',
-      en: 'We are pleased to present our new line of lightly salted salmon — a true delicacy for gourmets! In this category',
+      ru: 'С удовольствием представляем вам нашу новую линейку слабосоленой лососевой рыбы — истинного деликатеса для гурманов! Горбуша, нерка и кета.',
+      en: 'We are pleased to present our new line of lightly salted salmon — a true delicacy for gourmets! Pink salmon, sockeye and chum.',
     },
     body: {
       ru: [
@@ -392,8 +392,8 @@ const pages = {
     },
   },
   press: {
-    ru: { title: 'Пресс-центр — Виктория', description: 'Новости компании «Виктория».', h1: 'Пресс-центр' },
-    en: { title: 'Press Center — Victoria', description: 'Victoria company news.', h1: 'Press Center' },
+    ru: { title: 'Пресс-центр — Виктория', description: 'Новости компании «Виктория»: новые линейки рыбы и икры под брендами «Авача», «Корсаков» и «Красное Золото».', h1: 'Пресс-центр' },
+    en: { title: 'Press Center — Victoria', description: 'Victoria company news: new fish and caviar lines under the Avacha, Korsakov and Red Gold brands.', h1: 'Press Center' },
   },
   contacts: {
     ru: {
@@ -411,7 +411,7 @@ const pages = {
   },
   privacy: {
     ru: { title: 'Политика конфиденциальности — Виктория', description: 'Политика в отношении обработки персональных данных ООО «Виктория».', h1: 'Политика конфиденциальности' },
-    en: { title: 'Privacy Policy — Victoria', description: 'Personal data processing policy of Victoria LLC.', h1: 'Privacy Policy' },
+    en: { title: 'Privacy Policy — Victoria', description: 'Personal data processing policy of Victoria LLC: what the website forms collect and why.', h1: 'Privacy Policy' },
   },
 }
 

@@ -4,7 +4,7 @@ import { img } from '../data/site.js'
 import { useLocale } from '../composables/useLocale.js'
 import { track } from '../lib/analytics.js'
 
-const { menu, ui, privacyTo, homeTo, companyName, copyright, site, address } = useLocale()
+const { menu, ui, privacyTo, homeTo, companyName, copyright, site, address, isEn } = useLocale()
 </script>
 
 <template>
@@ -37,7 +37,7 @@ const { menu, ui, privacyTo, homeTo, companyName, copyright, site, address } = u
               class="site-footer__ph"
               data-track="phone_click"
               @click="track('phone_click')"
-              >{{ p.label }}</a
+              >{{ isEn ? p.intl : p.label }}</a
             >
           </p>
         </div>
@@ -51,7 +51,7 @@ const { menu, ui, privacyTo, homeTo, companyName, copyright, site, address } = u
         <div class="site-footer__q">
           <h3>{{ ui.quality }}</h3>
           <p>
-            <a :href="`tel:${site.phones.quality.href}`" data-track="phone_click">{{ site.phones.quality.label }}</a>
+            <a :href="`tel:${site.phones.quality.href}`" data-track="phone_click">{{ isEn ? site.phones.quality.intl : site.phones.quality.label }}</a>
           </p>
         </div>
       </div>

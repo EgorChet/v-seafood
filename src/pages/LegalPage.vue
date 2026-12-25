@@ -29,7 +29,7 @@ useSeo({
   <section class="section vs-post">
     <div class="container" style="max-width: 760px" v-reveal>
       <template v-if="isEn">
-        <p>This Privacy Policy describes how {{ site.legalName }} (“we”) processes personal data collected via {{ site.name.en }} website forms.</p>
+        <p>This Privacy Policy describes how Victoria LLC (“we”) processes personal data collected via {{ site.name.en }} website forms.</p>
         <p>We may collect your name, phone number, email address and message content when you submit a request.</p>
         <p>Data is used to respond to enquiries and for related business communication. Contact: {{ site.emails.info }}.</p>
         <p>Operator address: {{ address.full }}.</p>

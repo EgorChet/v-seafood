@@ -84,7 +84,7 @@ useSeo({
         <a class="vs-ccta__mail" :href="`mailto:${site.emails.job}`" data-track="email_click">{{ site.emails.job }}</a>
       </div>
       <div class="vs-ccta__form" v-reveal="80">
-        <LeadForm source="career" :title="c.formTitle" with-email with-message />
+        <LeadForm source="career" to="job" :title="c.formTitle" with-email with-message />
       </div>
     </div>
   </section>

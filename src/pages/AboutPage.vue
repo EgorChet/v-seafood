@@ -51,7 +51,7 @@ useSeo({
       <h2 v-reveal><span class="accent">{{ accentFirst(c.leaders).a }}</span> {{ accentFirst(c.leaders).b }}</h2>
       <div class="vs-lstats">
         <div v-for="s in c.stats" :key="s.unit" class="vs-lstat" v-reveal>
-          <b><CountUp :to="s.to" plain />&nbsp;<em>{{ s.unit }}</em></b>
+          <b><CountUp :to="s.to" />&nbsp;<em>{{ s.unit }}</em></b>
           <span>{{ s.label }}</span>
         </div>
       </div>

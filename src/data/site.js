@@ -118,6 +118,7 @@ export function twinPath(path = '/') {
     '/': '/en/',
     '/about': '/en/about',
     '/products': '/en/products',
+    '/products/all': '/en/products/all',
     '/products/avacha': '/en/products/avacha',
     '/products/korsakov': '/en/products/korsakov',
     '/products/krasnoe-zoloto': '/en/products/red-gold',
@@ -133,5 +134,8 @@ export function twinPath(path = '/') {
   if (map[clean]) return map[clean]
   if (reverse[clean]) return reverse[clean]
   if (reverse[path]) return reverse[path]
+  // новости: одинаковый адрес в обоих языках
+  if (clean.startsWith('/press/')) return `/en${clean}`
+  if (clean.startsWith('/en/press/')) return clean.slice(3)
   return path.startsWith('/en') ? '/' : '/en/'
 }

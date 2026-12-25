@@ -16,7 +16,8 @@ const brands = Object.values(content.brands)
 const brandTo = (b) => (isEn.value ? `/en/products/${b.slugEn}` : `/products/${b.slug}`)
 const fish = computed(() => fishCards[locale.value])
 const about = computed(() => aboutContent[locale.value])
-const accentFirst = (t) => { const w = t.split(' '); return { a: w[0], b: w.slice(1).join(' ') } }
+/** название бренда выделяется акцентом целиком: «Красное Золото — …» */
+const bandTitle = (slug) => { const [a, ...b] = tx(brandsIntro.bands[slug].title).split(' — '); return { a, b: `— ${b.join(' — ')}` } }
 const accentLast = (t) => { const w = t.split(' '); return { a: w.slice(0, -1).join(' '), b: w[w.length - 1] } }
 const L = (ru, en) => (isEn.value ? en : ru)
 
@@ -44,7 +45,7 @@ useSeo({ title: page.value.title, description: page.value.description, path, cru
     <span class="vs-band__shade" :style="{ backgroundImage: brandVisuals[b.slug].shade }" />
     <div class="container vs-band__in" v-reveal>
       <img class="vs-pband__logo" :src="img(b.logo)" :alt="tx(b.name)" width="160" height="120" loading="lazy" />
-      <h2><span class="accent">{{ accentFirst(tx(brandsIntro.bands[b.slug].title)).a }}</span> {{ accentFirst(tx(brandsIntro.bands[b.slug].title)).b }}</h2>
+      <h2><span class="accent">{{ bandTitle(b.slug).a }}</span> {{ bandTitle(b.slug).b }}</h2>
       <p class="vs-band__text">{{ tx(brandsIntro.bands[b.slug].text) }}</p>
       <router-link class="btn btn--sm" :to="brandTo(b)">{{ ui.ctaProducts }}</router-link>
     </div>

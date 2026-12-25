@@ -1,5 +1,5 @@
 <script setup>
-import { ref, computed, onMounted, onBeforeUnmount, watch } from 'vue'
+import { ref, computed, nextTick, onMounted, onBeforeUnmount, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import SocialIcon from './SocialIcon.vue'
 import { img } from '../data/site.js'
@@ -22,7 +22,7 @@ const brand = computed(() => {
 const isHome = computed(() => {
   const p = route.path.replace(/\/$/, '') || '/'
   // brand pages open with a full-screen photo hero, header floats over it like on the original
-  return p === '/' || p === '/en' || /^(\/en)?\/products\/[^/]+$/.test(p) || /^(\/en)?\/(career|about|cooperation|contacts|press|privacy|press\/[^/]+)$/.test(p)
+  return p === '/' || p === '/en' || /^(\/en)?\/products(\/[^/]+)?$/.test(p) || /^(\/en)?\/(career|about|cooperation|contacts|press|privacy|press\/[^/]+)$/.test(p)
 })
 
 /** Solid bar: always on inner pages; on home after a short scroll; also while menu is open. */
@@ -33,19 +33,35 @@ const onScroll = () => {
 }
 const closeDrops = () => document.querySelectorAll('.nav-drop[open]').forEach((d) => d.removeAttribute('open'))
 const onDoc = (e) => { if (!e.target.closest?.('.nav-drop')) closeDrops() }
+const onDropBlur = (e) => { if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) e.currentTarget.removeAttribute('open') }
+/** Переключение языка сохраняет фильтры каталога (поисковый запрос — нет: он на другом языке). */
+const langTo = computed(() => {
+  const { brand: b, type } = route.query
+  return { path: otherLangTo.value, query: { ...(b && { brand: b }), ...(type && { type }) } }
+})
+const burger = ref(null)
+let wide = null
+const onWide = (e) => { if (e.matches) open.value = false }
 const onKey = (e) => {
-  if (e.key === 'Escape') { open.value = false; closeDrops() }
+  if (e.key !== 'Escape') return
+  const drop = document.querySelector('.nav-drop[open]')
+  if (drop?.contains(document.activeElement)) drop.querySelector('summary').focus()
+  closeDrops()
+  if (open.value) { open.value = false; nextTick(() => burger.value?.focus()) }
 }
 onMounted(() => {
   onScroll()
   window.addEventListener('scroll', onScroll, { passive: true })
   window.addEventListener('keydown', onKey)
   document.addEventListener('click', onDoc)
+  wide = window.matchMedia('(min-width: 1040px)')
+  wide.addEventListener('change', onWide)
 })
 onBeforeUnmount(() => {
   window.removeEventListener('scroll', onScroll)
   window.removeEventListener('keydown', onKey)
   document.removeEventListener('click', onDoc)
+  wide?.removeEventListener('change', onWide)
 })
 watch(
   () => route.fullPath,
@@ -56,7 +72,9 @@ watch(
   },
 )
 watch(open, (v) => {
-  if (typeof document !== 'undefined') { document.body.style.overflow = v ? 'hidden' : ''; document.documentElement.style.overflow = v ? 'hidden' : '' }
+  document.body.style.overflow = document.documentElement.style.overflow = v ? 'hidden' : ''
+  // пока меню открыто, фокус не уходит на страницу под ним
+  document.querySelectorAll('#main, .site-footer, .float-cta').forEach((el) => { el.inert = v })
 })
 </script>
 
@@ -83,9 +101,9 @@ watch(open, (v) => {
         />
       </router-link>
       <div class="header-actions">
-        <nav class="nav" aria-label="Main">
+        <nav class="nav" :aria-label="isEn ? 'Main menu' : 'Главное меню'">
           <template v-for="n in menu" :key="n.to">
-            <details v-if="n.children" class="nav-drop">
+            <details v-if="n.children" class="nav-drop" @focusout="onDropBlur">
               <summary>{{ n.label }}</summary>
               <div class="nav-drop__menu">
                 <router-link :to="n.to">{{ n.label }}</router-link>
@@ -98,11 +116,14 @@ watch(open, (v) => {
           </template>
         </nav>
         <a class="header-phone" :href="`tel:${site.phones.sales[0].href}`" data-track="phone_click">
-          {{ site.phones.sales[0].label }}
+          {{ isEn ? site.phones.sales[0].intl : site.phones.sales[0].label }}
         </a>
-        <router-link class="lang-switch" :to="otherLangTo">{{ ui.lang }}</router-link>
+        <router-link class="lang-switch" :to="langTo" :aria-label="isEn ? 'RU — русская версия' : 'EN — English version'">{{ ui.lang }}</router-link>
         <button
+          ref="burger"
+          type="button"
           class="burger"
+          aria-controls="mobile-menu"
           :aria-expanded="open"
           :aria-label="isEn ? 'Menu' : 'Меню'"
           @click="open = !open"
@@ -114,6 +135,7 @@ watch(open, (v) => {
   </header>
 
   <div
+    id="mobile-menu"
     class="mobile-menu"
     :class="{ 'is-open': open }"
     @click.self="open = false"
@@ -129,7 +151,7 @@ watch(open, (v) => {
       </template>
     </nav>
     <div class="mm__foot">
-      <a class="btn" :href="`tel:${site.phones.sales[0].href}`" data-track="phone_click">{{ site.phones.sales[0].label }}</a>
+      <a class="btn" :href="`tel:${site.phones.sales[0].href}`" data-track="phone_click">{{ isEn ? site.phones.sales[0].intl : site.phones.sales[0].label }}</a>
       <div class="mm__soc">
         <a :href="site.social.telegram" target="_blank" rel="noopener" data-track="telegram_click">
           <SocialIcon name="telegram" /> Telegram

@@ -1,6 +1,8 @@
 <script setup>
 import { ref } from 'vue'
 import { img } from '../data/site.js'
+import { useLocale } from '../composables/useLocale.js'
+const { isEn } = useLocale()
 const props = defineProps({ slides: { type: Array, required: true } })
 const slide = ref(0)
 const go = (d) => { slide.value = (slide.value + d + props.slides.length) % props.slides.length }
@@ -29,10 +31,10 @@ const num = (i) => String(i + 1).padStart(2, '0')
           <img :src="img(s.img)" :alt="s.t" width="600" height="600" loading="lazy" />
         </article>
       </div>
-      <div class="vs-slider__bar"><span>{{ num(slide) }}</span><i><b :style="{ width: ((slide + 1) / slides.length) * 100 + '%' }" /></i><span>{{ num(slides.length - 1) }}</span>
+      <div class="vs-slider__bar"><span aria-live="polite">{{ num(slide) }}</span><i><b :style="{ width: ((slide + 1) / slides.length) * 100 + '%' }" /></i><span>{{ num(slides.length - 1) }}</span>
         <div class="vs-slider__nav">
-          <button type="button" aria-label="←" @click="go(-1)">←</button>
-          <button type="button" aria-label="→" @click="go(1)">→</button>
+          <button type="button" :aria-label="isEn ? 'Previous slide' : 'Предыдущий слайд'" @click="go(-1)">←</button>
+          <button type="button" :aria-label="isEn ? 'Next slide' : 'Следующий слайд'" @click="go(1)">→</button>
         </div>
       </div>
     </div>

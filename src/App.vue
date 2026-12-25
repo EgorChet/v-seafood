@@ -1,5 +1,5 @@
 <script setup>
-import { ref, watch, nextTick, onMounted, onBeforeUnmount } from 'vue'
+import { ref, computed, watch, nextTick, onMounted, onBeforeUnmount } from 'vue'
 import { useRoute } from 'vue-router'
 import { useHead } from '@unhead/vue'
 import manropeCyr from '@fontsource-variable/manrope/files/manrope-cyrillic-wght-normal.woff2?url'
@@ -10,6 +10,7 @@ import SiteHeader from './components/SiteHeader.vue'
 import SiteFooter from './components/SiteFooter.vue'
 import AppUpdateBanner from './components/AppUpdateBanner.vue'
 import { useLocale } from './composables/useLocale.js'
+import { useRequest, restoreRequest } from './composables/useRequest.js'
 
 useHead({
   link: [manropeCyr, manropeLat, serifCyr, serifLat].map((href) => ({
@@ -24,6 +25,16 @@ useHead({
 const bar = ref(null)
 const route = useRoute()
 const { ui, isEn, homeTo } = useLocale()
+
+const { count } = useRequest()
+const isCareer = computed(() => /\/career\/?$/.test(route.path))
+/** нижняя плашка: собранная заявка → отклик на вакансию → общее предложение */
+const cta = computed(() => {
+  const p = isEn.value ? '/en' : ''
+  if (count.value) return { to: `${p}/contacts#lead`, text: isEn.value ? `Send request: ${count.value} item${count.value > 1 ? 's' : ''}` : `Отправить заявку · позиций: ${count.value}` }
+  if (isCareer.value) return { to: `${p}/career#lead`, text: ui.value.ctaApply }
+  return { to: `${p}/contacts#lead`, text: ui.value.floatCta }
+})
 
 const barHidden = ref(false)
 const CTA_SEL = 'main .lead, main .cta-band, main .js-primary-cta, .site-footer'
@@ -79,6 +90,7 @@ const leave = (e) => {
 }
 
 onMounted(() => {
+  restoreRequest()
   window.addEventListener('scroll', onScroll, { passive: true })
   onScroll()
   setTimeout(watchCta, 350)
@@ -97,16 +109,18 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
+  <a class="skip" href="#main">{{ isEn ? 'Skip to content' : 'К содержимому' }}</a>
   <div class="progress" ref="bar" aria-hidden="true" />
   <SiteHeader />
-  <main>
-    <router-view />
+  <main id="main">
+    <!-- key: у каждой страницы свой заголовок, canonical и язык, поэтому при смене адреса страница создаётся заново -->
+    <router-view v-slot="{ Component, route: r }"><component :is="Component" :key="r.path" /></router-view>
   </main>
   <SiteFooter />
   <AppUpdateBanner />
-  <div class="float-cta" :class="{ 'is-hidden': barHidden }">
-    <router-link class="float-cta__inner js-float-cta" :to="isEn ? '/en/contacts#lead' : '/contacts#lead'">
-      <span>{{ ui.floatCta }}</span>
+  <div class="float-cta" :class="{ 'is-hidden': barHidden || /\/thanks/.test(route.path), 'has-items': count }">
+    <router-link class="float-cta__inner js-float-cta" :to="cta.to">
+      <span>{{ cta.text }}</span>
       <span aria-hidden="true">→</span>
     </router-link>
   </div>

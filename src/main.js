@@ -1,6 +1,7 @@
 import { ViteSSG } from 'vite-ssg'
 import { initAnalytics } from './lib/analytics.js'
 import App from './App.vue'
+import { content } from './data/content.js'
 import './styles/tokens.css'
 import './styles/main.css'
 import './styles/ds.css'
@@ -21,16 +22,21 @@ const pages = {
   NotFound: () => import('./pages/NotFoundPage.vue'),
 }
 
+// несуществующий бренд или новость — честная 404, а не чужая страница
+const slugs = (list) => `(${list.join('|')})`
+const brandParam = `:brand${slugs(['avacha', 'korsakov', 'krasnoe-zoloto', 'red-gold'])}`
+const postParam = `:slug${slugs(content.press.map((p) => p.slug))}`
+
 const ru = [
   { path: '/', component: pages.Home },
   { path: '/about', component: pages.About },
   { path: '/products', component: pages.Products },
   { path: '/products/all', component: pages.Catalog },
-  { path: '/products/:brand', component: pages.Brand },
+  { path: `/products/${brandParam}`, component: pages.Brand },
   { path: '/cooperation', component: pages.Cooperation },
   { path: '/career', component: pages.Career },
   { path: '/press', component: pages.Press },
-  { path: '/press/:slug', component: pages.PressPost },
+  { path: `/press/${postParam}`, component: pages.PressPost },
   { path: '/contacts', component: pages.Contacts },
   { path: '/privacy', component: pages.Legal, props: { doc: 'privacy' } },
   { path: '/thanks', component: pages.Thanks, meta: { noindex: true } },
@@ -41,17 +47,18 @@ const en = [
   { path: '/en/about', component: pages.About },
   { path: '/en/products', component: pages.Products },
   { path: '/en/products/all', component: pages.Catalog },
-  { path: '/en/products/:brand', component: pages.Brand },
+  { path: `/en/products/${brandParam}`, component: pages.Brand },
   { path: '/en/cooperation', component: pages.Cooperation },
   { path: '/en/career', component: pages.Career },
   { path: '/en/press', component: pages.Press },
-  { path: '/en/press/:slug', component: pages.PressPost },
+  { path: `/en/press/${postParam}`, component: pages.PressPost },
   { path: '/en/contacts', component: pages.Contacts },
   { path: '/en/privacy', component: pages.Legal, props: { doc: 'privacy' } },
   { path: '/en/thanks', component: pages.Thanks, meta: { noindex: true } },
 ]
 
-const routes = [...ru, ...en, { path: '/:pathMatch(.*)*', component: pages.NotFound }]
+// /404 собирается в dist/404.html (его отдаёт хостинг на неизвестных адресах)
+const routes = [...ru, ...en, { path: '/404', component: pages.NotFound }, { path: '/:pathMatch(.*)*', component: pages.NotFound }]
 
 const reveal = {
   mounted(el, binding) {
@@ -82,6 +89,7 @@ export const createApp = ViteSSG(
     base: import.meta.env.BASE_URL,
     scrollBehavior(to, from, saved) {
       if (saved) return saved
+      if (to.path === from.path && !to.hash) return false // смена фильтра в адресе не прокручивает страницу
       if (to.hash) return { el: to.hash, top: 90, behavior: 'smooth' }
       return { top: 0 }
     },

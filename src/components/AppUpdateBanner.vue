@@ -1,15 +1,17 @@
 <script setup>
 import { useAppUpdate } from '../composables/useAppUpdate.js'
+import { useLocale } from '../composables/useLocale.js'
+const { isEn } = useLocale()
 const { updateAvailable, refreshApp, dismissUpdate } = useAppUpdate()
 </script>
 
 <template>
   <Transition name="upd">
     <div v-if="updateAvailable" class="update-banner" role="status">
-      <span>Доступна новая версия сайта</span>
+      <span>{{ isEn ? 'A new version of the site is available' : 'Доступна новая версия сайта' }}</span>
       <div>
-        <button type="button" class="btn btn--sm" @click="refreshApp">Обновить</button>
-        <button type="button" class="btn btn--ghost btn--sm" @click="dismissUpdate">Не сейчас</button>
+        <button type="button" class="btn btn--sm" @click="refreshApp">{{ isEn ? 'Refresh' : 'Обновить' }}</button>
+        <button type="button" class="btn btn--ghost btn--sm" @click="dismissUpdate">{{ isEn ? 'Not now' : 'Не сейчас' }}</button>
       </div>
     </div>
   </Transition>

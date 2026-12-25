@@ -10,13 +10,15 @@ const props = defineProps({
   plain: Boolean,
 })
 
-const fmt = (n) => Math.round(n).toLocaleString('ru-RU').replace(/ /g, ' ')
+// plain — без разделителя тысяч (год основания)
+const fmt = (n) => (props.plain ? String(Math.round(n)) : Math.round(n).toLocaleString('ru-RU'))
 const shown = ref(fmt(props.to))
 const el = ref(null)
 
 onMounted(() => {
   if (typeof IntersectionObserver === 'undefined' || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-  shown.value = fmt(0)
+  const from = props.plain ? props.to - 60 : 0
+  shown.value = fmt(from)
   const io = new IntersectionObserver(
     ([e]) => {
       if (!e.isIntersecting) return
@@ -25,7 +27,7 @@ onMounted(() => {
       const tick = (t) => {
         const p = Math.min((t - t0) / props.duration, 1)
         const eased = 1 - Math.pow(1 - p, 4)
-        shown.value = fmt(props.to * eased)
+        shown.value = fmt(from + (props.to - from) * eased)
         if (p < 1) requestAnimationFrame(tick)
       }
       requestAnimationFrame(tick)

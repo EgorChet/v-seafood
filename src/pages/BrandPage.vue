@@ -87,7 +87,7 @@ useSeo({
         <template v-for="(g, gi) in (s.groups || [{ title: L('Линейка продукции', 'Product line'), items: s.items }])" :key="gi">
           <h3 v-if="g.title" class="vs-gtitle" v-reveal><span v-html="accentLast(g.title)" /></h3>
           <div class="vs-pgrid" :class="{ 'vs-pgrid--top': !g.title }">
-            <ProductCard v-for="(p, i) in g.items" :key="p.name + p.weight" :p="p" v-reveal="(i % 4) * 50" />
+            <ProductCard v-for="(p, i) in g.items" :key="p.name + p.weight + p.details" :p="p" v-reveal="(i % 4) * 50" />
           </div>
         </template>
       </div>

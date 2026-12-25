@@ -7,7 +7,7 @@ import { useLocale } from '../composables/useLocale.js'
 import { useSeo } from '../composables/useSeo.js'
 
 const route = useRoute()
-const { locale, ui, isEn } = useLocale()
+const { locale, isEn } = useLocale()
 const post = computed(() => content.press.find((p) => p.slug === route.params.slug) || content.press[0])
 const path = computed(() => (isEn.value ? `/en/press/${post.value.slug}` : `/press/${post.value.slug}`))
 
@@ -41,7 +41,7 @@ useSeo({
           <h2 v-if="para.startsWith('## ')" class="vs-post__h">{{ para.slice(3) }}</h2>
           <p v-else>{{ para }}</p>
         </template>
-        <router-link class="btn" :to="isEn ? '/en/press' : '/press'">← {{ ui.ctaMore }}</router-link>
+        <router-link class="btn" :to="isEn ? '/en/press' : '/press'">← {{ content.pages.press[locale].h1 }}</router-link>
       </div>
     </section>
   </article>

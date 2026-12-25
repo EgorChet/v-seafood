@@ -51,6 +51,8 @@ const feat = computed(() =>
     .filter(Boolean),
 )
 const L = (ru, en) => (isEn.value ? en : ru)
+// чипы в блоке «О компании» ведут в соответствующий раздел каталога
+const chipTo = ['/products/all?type=fish', '/products/all?type=caviar', '/products/korsakov', '/products'].map((p) => (isEn.value ? '/en' : '') + p)
 </script>
 
 <template>
@@ -71,7 +73,7 @@ const L = (ru, en) => (isEn.value ? en : ru)
         <router-link class="btn js-primary-cta" :to="isEn ? '/en/contacts#lead' : '/contacts#lead'">{{ ui.ctaLead }}</router-link>
         <router-link class="btn btn--ghost" :to="isEn ? '/en/products' : '/products'">{{ ui.ctaProducts }}</router-link>
       </div>
-      <ul class="hero__brands" aria-label="Бренды">
+      <ul class="hero__brands" :aria-label="L('Бренды', 'Brands')">
         <li v-for="b in brands" :key="b.slug"><router-link :to="brandTo(b)" :style="{ background: brandVisuals[b.slug].logoBg }"><img :src="img(b.logo)" :alt="tx(b.name)" width="120" height="90" /></router-link></li>
       </ul>
     </div>
@@ -83,7 +85,7 @@ const L = (ru, en) => (isEn.value ? en : ru)
         <p class="eyebrow">{{ ui.ctaAbout }}</p>
         <h2>{{ page.aboutTitle }}</h2>
         <p>{{ page.aboutText }}</p>
-        <div class="chips"><span v-for="c in page.chips" :key="c" class="chip">{{ c }}</span></div>
+        <div class="chips"><router-link v-for="(c, i) in page.chips" :key="c" class="chip" :to="chipTo[i]">{{ c }}</router-link></div>
         <router-link class="btn btn--dark" :to="isEn ? '/en/about' : '/about'">{{ ui.ctaAbout }}</router-link>
       </div>
       <div v-reveal="100" class="vs-collage" aria-hidden="true">
@@ -135,9 +137,9 @@ const L = (ru, en) => (isEn.value ? en : ru)
     </div>
     <div class="vs-rail" v-reveal>
       <div class="vs-rail__track">
-        <router-link v-for="f in feat" :key="f.p.name + f.p.weight" class="vs-rail__item" :to="brandTo(f.brand)">
-          <ProductCard :p="f.p" :brand-name="tx(f.brand.name)" />
-        </router-link>
+        <div v-for="f in feat" :key="f.p.name + f.p.weight" class="vs-rail__item">
+          <ProductCard :p="f.p" :brand-name="tx(f.brand.name)" :to="brandTo(f.brand)" />
+        </div>
       </div>
     </div>
   </section>
@@ -177,7 +179,7 @@ const L = (ru, en) => (isEn.value ? en : ru)
         <p class="eyebrow">{{ L('Сотрудничество', 'Partnership') }}</p>
         <h2>{{ L('Рыба и икра оптом от производителя', 'Fish and caviar wholesale from the producer') }}</h2>
         <p>{{ L('Предоставим каталог с продукцией, актуальными ценами и коммерческим предложением.', 'We will send the catalogue with products, current prices and a commercial offer.') }}</p>
-        <a class="vs-cta__phone" :href="`tel:${site.phones.sales[0].href}`">{{ site.phones.sales[0].label }}</a>
+        <a class="vs-cta__phone" :href="`tel:${site.phones.sales[0].href}`">{{ isEn ? site.phones.sales[0].intl : site.phones.sales[0].label }}</a>
       </div>
       <div v-reveal="100" class="vs-cta__form"><LeadForm :source="'home'" :title="ui.ctaLead" with-city with-email /></div>
     </div>
