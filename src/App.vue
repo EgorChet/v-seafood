@@ -54,10 +54,25 @@ watch(
   () => route.fullPath,
   () => nextTick(() => setTimeout(watchCta, 350)),
 )
-// новая страница: фокус в начало контента, чтобы Tab и скринридер не оставались на старой ссылке
+/** Фокус в начало контента. tabindex живёт, только пока фокус там: постоянный ловил бы любой щелчок по тексту,
+ *  и следующий Tab уводил бы к началу страницы. pointerdown снимает его раньше, чем щелчок передаст фокус. */
+const focusMain = () => {
+  const el = document.getElementById('main')
+  if (!el) return
+  const off = () => {
+    el.removeEventListener('blur', off)
+    document.removeEventListener('pointerdown', off, true)
+    el.removeAttribute('tabindex')
+  }
+  el.tabIndex = -1
+  el.focus({ preventScroll: true })
+  el.addEventListener('blur', off)
+  document.addEventListener('pointerdown', off, true)
+}
+// новая страница: чтобы Tab и скринридер не оставались на старой ссылке
 watch(
   () => route.path,
-  () => nextTick(() => document.getElementById('main')?.focus({ preventScroll: true })),
+  () => nextTick(focusMain),
   { flush: 'post' },
 )
 
@@ -111,10 +126,10 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <a class="skip" href="#main">{{ isEn ? 'Skip to content' : 'К содержимому' }}</a>
+  <a class="skip" href="#main" @click="focusMain">{{ isEn ? 'Skip to content' : 'К содержимому' }}</a>
   <div class="progress" ref="bar" aria-hidden="true" />
   <SiteHeader />
-  <main id="main" tabindex="-1">
+  <main id="main">
     <!-- key: у каждой страницы свой заголовок, canonical и язык, поэтому при смене адреса страница создаётся заново -->
     <router-view v-slot="{ Component, route: r }"><component :is="Component" :key="r.path" /></router-view>
   </main>
