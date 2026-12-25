@@ -16,7 +16,7 @@ export function restoreRequest() {
 
 /** Черновик контактов: одинаков для всех форм сайта и живёт только в памяти вкладки.
  *  Если почтовая программа не открылась и посетитель вернулся назад, вводить всё заново не нужно. */
-const emptyDraft = () => ({ name: '', phone: '', email: '', city: '', clientType: '', message: '', jobMessage: '' })
+const emptyDraft = () => ({ name: '', phone: '', email: '', city: '', clientType: '', /* номер варианта, а не текст: переживает смену языка */ message: '', jobMessage: '' })
 export const draft = reactive(emptyDraft())
 export const clearDraft = () => Object.assign(draft, emptyDraft())
 

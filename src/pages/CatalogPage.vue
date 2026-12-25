@@ -2,9 +2,9 @@
 import { computed, ref, watch, onMounted, onBeforeUnmount } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { content, productsFor } from '../data/content.js'
-import { productKind, isRedCaviar } from '../data/visuals.js'
-import { productNameEn, packEn } from '../data/productNames.js'
-import { parseQuery, searchIndex, matches } from '../lib/search.js'
+import { productKind } from '../data/visuals.js'
+import { searchWords } from '../data/productNames.js'
+import { searchIndex, matcher } from '../lib/search.js'
 import { useLocale } from '../composables/useLocale.js'
 import { useSeo } from '../composables/useSeo.js'
 import LeadForm from '../components/LeadForm.vue'
@@ -23,21 +23,12 @@ const filter = ref('all')
 const kind = ref('all')
 const q = ref('')
 const kinds = [{ id: 'all', t: L('Всё', 'All types') }, { id: 'fish', t: L('Рыба', 'Fish') }, { id: 'caviar', t: L('Икра', 'Caviar') }]
-const extra = (p, b) => {
-  const kindWords = isRedCaviar(p) ? 'красная икра red caviar' : productKind(p) === 'fish' ? 'рыба fish' : 'икра caviar roe'
-  const herring = /сельд/i.test(p.name) ? 'селедка' : ''
-  const redFish = productKind(p) === 'fish' && /форел|нерк|горбуш|кет/i.test(p.name) ? 'красная лосось red salmon' : ''
-  return `${b.name.ru} ${b.name.en} ${kindWords} ${redFish} ${herring} ${/копчен/i.test(p.name) ? 'копченая smoked' : ''} ${isEn.value ? p.name : ''}`
-}
-const catalog = computed(() => brands.flatMap((b) => productsFor(b.slug).map((p) => ({
-  p, b, kind: productKind(p),
-  index: searchIndex({ name: isEn.value ? productNameEn(p.name) : p.name, weight: p.weight, details: isEn.value ? packEn(p.details.split('. Срок')[0]) : p.details.split('. Срок')[0], extra: extra(p, b) }),
-}))))
-const words = computed(() => parseQuery(q.value))
+const catalog = brands.flatMap((b) => productsFor(b.slug).map((p) => ({ p, b, kind: productKind(p), index: searchIndex({ text: searchWords(p, b), weight: p.weight }) })))
+const found = computed(() => matcher(q.value, catalog.map((x) => x.index)))
 const match = (x, brand) =>
-  (brand === 'all' || x.b.slug === brand) && (kind.value === 'all' || x.kind === kind.value) && matches(x.index, words.value)
-const shown = computed(() => catalog.value.filter((x) => match(x, filter.value)))
-const count = (slug) => catalog.value.filter((x) => match(x, slug)).length
+  (brand === 'all' || x.b.slug === brand) && (kind.value === 'all' || x.kind === kind.value) && found.value(x.index)
+const shown = computed(() => catalog.filter((x) => match(x, filter.value)))
+const count = (slug) => catalog.filter((x) => match(x, slug)).length
 const reset = () => { filter.value = 'all'; kind.value = 'all'; q.value = '' }
 // фильтр хранится в адресе: ссылкой можно поделиться, «Назад» его не теряет
 onMounted(() => {
@@ -64,7 +55,7 @@ onMounted(() => {
 
 useSeo({
   title: `${L('Весь каталог', 'Full catalogue')} — ${page.value.h1}`,
-  description: L(`Все ${catalog.value.length} позиций: слабосолёная и копчёная рыба, красная и частиковая икра брендов Авача, Корсаков и Красное Золото. Фасовка и сроки годности.`, `All ${catalog.value.length} products: lightly salted and smoked fish, red caviar and roe by Avacha, Korsakov and Red Gold. Pack sizes and shelf life.`),
+  description: L(`Все ${catalog.length} позиций: слабосолёная и копчёная рыба, красная и частиковая икра брендов Авача, Корсаков и Красное Золото. Фасовка и сроки годности.`, `All ${catalog.length} products: lightly salted and smoked fish, red caviar and roe by Avacha, Korsakov and Red Gold. Pack sizes and shelf life.`),
   path,
   crumbs: [{ name: page.value.h1, path: productsTo }, { name: L('Весь каталог', 'Full catalogue'), path }],
 })

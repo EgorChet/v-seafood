@@ -44,9 +44,9 @@ const phone = site.phones.sales[0]
       <p v-if="!online && lead" class="thanks__to">{{ L('Адрес для заявки', 'Send it to') }}: <a :href="`mailto:${lead.email}`">{{ lead.email }}</a></p>
       <pre v-if="!online && lead" class="thanks__text" tabindex="0">{{ lead.text }}</pre>
       <p role="status" class="thanks__st">{{ copied === 'fail' ? L('Не удалось скопировать — выделите текст вручную.', 'Could not copy, please select the text manually.') : '' }}</p>
-      <p v-if="!online && lead?.items && count" class="thanks__list">
-        {{ L('Список позиций сохранён, пока вы не отправите письмо.', 'Your item list is kept until you send the email.') }}
-        <button type="button" @click="clear">{{ L('Письмо отправлено, очистить список', 'Email sent, clear the list') }}</button>
+      <p v-if="!online && count && (!lead || lead.items)" class="thanks__list">
+        {{ L(`Список позиций сохранён: ${count}.`, `Your item list is saved: ${count}.`) }}
+        <button type="button" @click="clear">{{ lead ? L('Письмо отправлено, очистить список', 'Email sent, clear the list') : L('Очистить список', 'Clear the list') }}</button>
       </p>
       <router-link class="thanks__home" :to="homeTo">{{ ui.backHome }}</router-link>
     </div>

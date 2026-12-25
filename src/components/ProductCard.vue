@@ -34,7 +34,7 @@ const add = () => toggle(id.value, requestTitle(id.value, isEn.value, content.br
       <h3><router-link v-if="to" :to="to">{{ name }}</router-link><template v-else>{{ name }}</template></h3>
       <p class="pc__pack">{{ isEn ? packEn(pack) : pack }}</p>
       <p v-if="shelf" class="pc__shelf">{{ isEn ? 'Shelf life' : 'Срок годности' }}: {{ isEn ? shelfEn(shelf) : shelf }}</p>
-      <button class="pc__add" type="button" :aria-pressed="added" :aria-label="`${isEn ? 'Add to request' : 'Добавить в заявку'}: ${name}, ${weight}`" @click="add">{{ added ? (isEn ? '✓ In request' : '✓ В заявке') : (isEn ? '+ Request' : '+ В заявку') }}</button>
+      <button class="pc__add" type="button" :aria-pressed="added" :aria-label="`${added ? (isEn ? '✓ In request' : '✓ В заявке') : (isEn ? '+ Request' : '+ В заявку')}: ${name}, ${weight}`" @click="add">{{ added ? (isEn ? '✓ In request' : '✓ В заявке') : (isEn ? '+ Request' : '+ В заявку') }}</button>
     </div>
   </article>
 </template>

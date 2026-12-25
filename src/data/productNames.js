@@ -1,3 +1,5 @@
+import { isRedCaviar, productKind } from './visuals.js'
+
 // Английские названия позиций: перевод с сохранением порядка «вид рыбы — разделка — обработка».
 const SPECIES = { Форель: 'Trout', форель: 'trout', Форели: 'trout', форели: 'trout', Нерка: 'Sockeye salmon', нерка: 'sockeye salmon', нерки: 'sockeye salmon', Горбуша: 'Pink salmon', горбуша: 'pink salmon', горбуши: 'pink salmon', Кета: 'Chum salmon', кета: 'chum salmon', кеты: 'chum salmon', минтая: 'pollock', палтуса: 'halibut', сельди: 'herring', трески: 'cod' }
 const EXACT = {
@@ -45,5 +47,32 @@ export function requestTitle(id, isEn, brands) {
   return !b || title.includes(b) ? title : `${title} (${b})`
 }
 export const packEn = (s) =>
-  s.replace('Вакуумная упаковка', 'Vacuum pack').replace('Стеклянная банка', 'Glass jar').replace('Железная банка', 'Tin can').replace('Пластиковая банка', 'Plastic jar').replace('Крафт', 'Kraft')
+  s.replace(/«(.+?)»/g, '“$1”').replace('Вакуумная упаковка', 'Vacuum pack').replace('Стеклянная банка', 'Glass jar').replace('Железная банка', 'Tin can').replace('Пластиковая банка', 'Plastic jar').replace('Крафт', 'Kraft')
 export const weightEn = (s) => s.replace(' г', ' g').replace('Весовой', 'By weight')
+
+/** Слова, по которым позицию находит поиск: название и упаковка на обоих языках плюс обиходные названия. */
+const COMMON = [
+  [/форел/i, 'форелевая'],
+  [/нерк/i, 'нерковая'],
+  [/кет/i, 'кетовая keta'],
+  [/горбуш/i, 'горбушовая'],
+  [/сельд/i, 'селедка'],
+  [/слабосолен/i, 'соленая малосольная salted'],
+  [/копчен/i, 'копченая smoked'],
+  [/ломтик/i, 'нарезка slices sliced'],
+  [/имитирован/i, 'имитация imitation'],
+  [/пробойная|сельди/i, 'частиковая whitefish'],
+  [/весовой/i, 'весовая вес развес weight bulk'],
+]
+export function searchWords(p, brand) {
+  const pack = p.details.split('. Срок')[0]
+  const all = `${p.name} ${p.weight}`
+  const caviar = productKind(p) === 'caviar'
+  return [
+    p.name, productNameEn(p.name), pack, packEn(pack), brand.name.ru, brand.name.en, brand.name.ru.replace(' ', ''), brand.name.en.replace(' ', ''),
+    caviar ? 'икра икорная caviar roe' : 'рыба рыбная fish',
+    isRedCaviar(p) ? 'красная лососевая red salmon' : '',
+    !caviar && /форел|нерк|горбуш|кет/i.test(p.name) ? 'красная лосось red salmon' : '',
+    ...COMMON.filter(([re]) => re.test(all)).map(([, w]) => w),
+  ].join(' ')
+}

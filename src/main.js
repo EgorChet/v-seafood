@@ -24,7 +24,7 @@ const pages = {
 
 // несуществующий бренд или новость — честная 404, а не чужая страница
 const slugs = (list) => `(${list.join('|')})`
-const brandParam = `:brand${slugs(['avacha', 'korsakov', 'krasnoe-zoloto', 'red-gold'])}`
+const brandParam = (last) => `:brand${slugs(['avacha', 'korsakov', last])}`
 const postParam = `:slug${slugs(content.press.map((p) => p.slug))}`
 
 const ru = [
@@ -32,7 +32,7 @@ const ru = [
   { path: '/about', component: pages.About },
   { path: '/products', component: pages.Products },
   { path: '/products/all', component: pages.Catalog },
-  { path: `/products/${brandParam}`, component: pages.Brand },
+  { path: `/products/${brandParam('krasnoe-zoloto')}`, component: pages.Brand },
   { path: '/cooperation', component: pages.Cooperation },
   { path: '/career', component: pages.Career },
   { path: '/press', component: pages.Press },
@@ -47,7 +47,7 @@ const en = [
   { path: '/en/about', component: pages.About },
   { path: '/en/products', component: pages.Products },
   { path: '/en/products/all', component: pages.Catalog },
-  { path: `/en/products/${brandParam}`, component: pages.Brand },
+  { path: `/en/products/${brandParam('red-gold')}`, component: pages.Brand },
   { path: '/en/cooperation', component: pages.Cooperation },
   { path: '/en/career', component: pages.Career },
   { path: '/en/press', component: pages.Press },
@@ -58,7 +58,12 @@ const en = [
 ]
 
 // /404 собирается в dist/404.html (его отдаёт хостинг на неизвестных адресах)
-const routes = [...ru, ...en, { path: '/404', component: pages.NotFound }, { path: '/:pathMatch(.*)*', component: pages.NotFound }]
+const redirects = [
+  { path: '/index.html', redirect: '/' },
+  { path: '/products/red-gold', redirect: '/products/krasnoe-zoloto' },
+  { path: '/en/products/krasnoe-zoloto', redirect: '/en/products/red-gold' },
+]
+const routes = [...ru, ...en, ...redirects, { path: '/404', component: pages.NotFound }, { path: '/:pathMatch(.*)*', component: pages.NotFound }]
 
 const reveal = {
   mounted(el, binding) {

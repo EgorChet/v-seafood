@@ -32,15 +32,14 @@ const cta = computed(() => {
   return { to: `${p}/contacts#lead`, text: ui.value.floatCta }
 })
 
-const barHidden = ref(false)
+const barHidden = ref(true) // до первой проверки скрыта, чтобы не мелькать поверх кнопок первого экрана
 const CTA_SEL = 'main .lead, main .cta-band, main .js-primary-cta, main .vs-badge, .site-footer'
 let io = null
 const visible = new Set()
 const watchCta = () => {
   io?.disconnect()
   visible.clear()
-  barHidden.value = false
-  if (typeof IntersectionObserver === 'undefined') return
+  if (typeof IntersectionObserver === 'undefined') { barHidden.value = false; return }
   io = new IntersectionObserver(
     (entries) => {
       for (const e of entries) e.isIntersecting ? visible.add(e.target) : visible.delete(e.target)

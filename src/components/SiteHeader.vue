@@ -80,7 +80,7 @@ watch(
 watch(open, (v) => {
   document.body.style.overflow = document.documentElement.style.overflow = v ? 'hidden' : ''
   // пока меню открыто, фокус не уходит на страницу под ним
-  document.querySelectorAll('#main, .site-footer, .float-cta').forEach((el) => { el.inert = v })
+  document.querySelectorAll('.skip, #main, .site-footer, .float-cta').forEach((el) => { el.inert = v })
 })
 </script>
 

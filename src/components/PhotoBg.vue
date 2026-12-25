@@ -8,7 +8,7 @@ const crop = props.src.replace(/\.webp$/, '-m.webp')
 
 <template>
   <picture class="photo-bg">
-    <source media="(max-width: 719px) and (orientation: portrait)" :srcset="img(crop)" />
+    <source media="(max-width: 719px) and (max-aspect-ratio: 3/4)" :srcset="img(crop)" />
     <img v-bind="$attrs" :src="img(src)" />
   </picture>
 </template>

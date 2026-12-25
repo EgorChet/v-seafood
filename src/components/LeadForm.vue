@@ -1,5 +1,5 @@
 <script setup>
-import { ref, computed, toRef, toRefs } from 'vue'
+import { ref, computed, nextTick, toRef, toRefs } from 'vue'
 import { useRouter } from 'vue-router'
 import { site } from '../data/site.js'
 import { content } from '../data/content.js'
@@ -35,6 +35,26 @@ const { items, remove, clear } = useRequest()
 const list = computed(() => (props.to === 'sales' ? items.value.map(({ id }) => ({ id, title: requestTitle(id, isEn.value, content.brands) })) : []))
 const L = (ru, en) => (isEn.value ? en : ru)
 const showMessage = computed(() => props.withMessage || list.value.length > 0)
+/** Поля контактов общие для всех форм, но отправляем только те, которые посетитель видит здесь. */
+const shown = computed(() => ({
+  name: name.value,
+  phone: phone.value,
+  email: props.withEmail ? email.value : '',
+  city: props.withCity ? city.value : '',
+  clientType: props.withType && clientType.value !== '' ? ui.value.formTypes[clientType.value] : '',
+  message: showMessage.value ? message.value : '',
+}))
+/** 10 цифр, начинающихся с 89 или 79, — это российский мобильный без одной цифры, а не номер другого региона. */
+const shortMobile = (v) => /^[78]9\d{8}$/.test(String(v).replace(/\D/g, ''))
+const okPhone = (v) => validPhone(v) && !shortMobile(v)
+const tidyPhone = () => { if (okPhone(phone.value)) phone.value = prettyPhone(phone.value) }
+/** Кнопка «×» исчезает вместе с позицией: фокус переходит на соседнюю или на первое поле. */
+const drop = async (id, i) => {
+  remove(id)
+  await nextTick()
+  const left = form.value.querySelectorAll('.lead__items button')
+  ;(left[Math.min(i, left.length - 1)] || form.value.querySelector('input')).focus()
+}
 const pageName = computed(() => {
   const brand = Object.values(content.brands).find((b) => props.source === `brand-${b.slug}`)
   if (brand) return brand.name[locale.value]
@@ -49,8 +69,8 @@ const pageName = computed(() => {
   }[props.source] || props.source
 })
 const err = computed(() => !tried.value ? {} : {
-  phone: validPhone(phone.value) ? '' : L('Укажите телефон — не меньше 10 цифр', 'Enter a phone number, at least 10 digits'),
-  email: !email.value || validEmail(email.value) ? '' : L('Проверьте адрес почты', 'Check the email address'),
+  phone: okPhone(phone.value) ? '' : shortMobile(phone.value) ? L('В номере не хватает цифры', 'One digit is missing') : L('Укажите телефон — не меньше 10 цифр', 'Enter a phone number, at least 10 digits'),
+  email: !shown.value.email || validEmail(shown.value.email) ? '' : L('Проверьте адрес почты', 'Check the email address'),
   agree: agree.value ? '' : L('Нужно согласие на обработку данных', 'Your consent is required'),
 })
 
@@ -65,12 +85,7 @@ async function submit() {
   }
   state.value = 'sending'
   const payload = {
-    name: name.value,
-    phone: phone.value,
-    email: email.value,
-    city: city.value,
-    clientType: clientType.value,
-    message: message.value,
+    ...shown.value,
     items: list.value.map((x) => x.title),
     source: props.source,
     locale: locale.value,
@@ -97,12 +112,12 @@ async function submit() {
     const row = (k, v) => v && `${k}: ${v}`
     const text = [
       subject,
-      row(ui.value.formName, name.value),
-      row(ui.value.formPhone, phone.value),
-      row(ui.value.formEmail, email.value),
-      row(ui.value.formCity, city.value),
-      row(ui.value.formType, clientType.value),
-      row(ui.value.formMessage, message.value),
+      row(ui.value.formName, shown.value.name),
+      row(ui.value.formPhone, shown.value.phone),
+      row(ui.value.formEmail, shown.value.email),
+      row(ui.value.formCity, shown.value.city),
+      row(ui.value.formType, shown.value.clientType),
+      row(ui.value.formMessage, shown.value.message),
       list.value.length && `\n${L('Позиции', 'Items')}:\n${list.value.map((x, i) => `${i + 1}. ${x.title}`).join('\n')}`,
       `\n${L('Страница', 'Page')}: ${pageName.value}`,
       row(L('Реклама или поиск', 'Traffic source'), attributionText()),
@@ -125,7 +140,7 @@ async function submit() {
     <div v-if="list.length" class="lead__items">
       <b>{{ L('В заявке', 'In your request') }}: {{ list.length }}</b>
       <ul>
-        <li v-for="x in list" :key="x.id"><span>{{ x.title }}</span><button type="button" :aria-label="`${L('Убрать', 'Remove')}: ${x.title}`" @click="remove(x.id)">×</button></li>
+        <li v-for="(x, i) in list" :key="x.id"><span>{{ x.title }}</span><button type="button" :aria-label="`${L('Убрать', 'Remove')}: ${x.title}`" @click="drop(x.id, i)">×</button></li>
       </ul>
     </div>
     <label>
@@ -134,7 +149,7 @@ async function submit() {
     </label>
     <label>
       <span>{{ ui.formPhone }} *</span>
-      <input v-model="phone" type="tel" autocomplete="tel" inputmode="tel" required :placeholder="isEn ? ui.formPhone : '+7 (___) ___-__-__'" :aria-invalid="!!err.phone" @blur="phone = prettyPhone(phone)" />
+      <input v-model="phone" type="tel" autocomplete="tel" inputmode="tel" required :placeholder="isEn ? ui.formPhone : '+7 (___) ___-__-__'" :aria-invalid="!!err.phone" @blur="tidyPhone" />
       <em v-if="err.phone" class="field-err">{{ err.phone }}</em>
     </label>
     <label v-if="withEmail">
@@ -150,7 +165,7 @@ async function submit() {
       <span>{{ ui.formType }}</span>
       <select v-model="clientType">
         <option value="" disabled>{{ ui.formType }}</option>
-        <option v-for="t in ui.formTypes" :key="t" :value="t">{{ t }}</option>
+        <option v-for="(t, i) in ui.formTypes" :key="i" :value="i">{{ t }}</option>
       </select>
     </label>
     <label v-if="showMessage">

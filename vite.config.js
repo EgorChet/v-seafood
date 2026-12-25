@@ -7,6 +7,7 @@ const buildId = process.env.APP_BUILD_ID
 
 const brandSlugs = ['avacha', 'korsakov', 'krasnoe-zoloto']
 const brandSlugsEn = ['avacha', 'korsakov', 'red-gold']
+const redirected = ['/products/red-gold', '/en/products/krasnoe-zoloto'] // перенаправления из src/main.js, страницы для них не нужны
 const pressSlugs = ['avacha-lightly-salted-line']
 
 export default defineConfig({
@@ -29,7 +30,7 @@ export default defineConfig({
     dirStyle: 'nested',
     crittersOptions: false,
     includedRoutes(paths) {
-      const fixed = paths.filter((p) => !p.includes(':') && !p.includes('*'))
+      const fixed = paths.filter((p) => !p.includes(':') && !p.includes('*') && !p.endsWith('.html') && !redirected.includes(p))
       return [
         ...fixed,
         ...brandSlugs.map((s) => `/products/${s}`),
