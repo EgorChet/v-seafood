@@ -5,7 +5,7 @@ import { site } from '../data/site.js'
 import { content } from '../data/content.js'
 import { requestTitle } from '../data/productNames.js'
 import { goal, attribution, attributionText } from '../lib/analytics.js'
-import { lastLead, validPhone, validEmail, prettyPhone, focusInvalid } from '../lib/lead.js'
+import { lastLead, validPhone, shortMobile, validEmail, prettyPhone, focusInvalid } from '../lib/lead.js'
 import { useLocale } from '../composables/useLocale.js'
 import { useRequest, draft, clearDraft } from '../composables/useRequest.js'
 
@@ -44,10 +44,7 @@ const shown = computed(() => ({
   clientType: props.withType && clientType.value !== '' ? ui.value.formTypes[clientType.value] : '',
   message: showMessage.value ? message.value : '',
 }))
-/** 10 цифр, начинающихся с 89 или 79, — это российский мобильный без одной цифры, а не номер другого региона. */
-const shortMobile = (v) => /^[78]9\d{8}$/.test(String(v).replace(/\D/g, ''))
-const okPhone = (v) => validPhone(v) && !shortMobile(v)
-const tidyPhone = () => { if (okPhone(phone.value)) phone.value = prettyPhone(phone.value) }
+const tidyPhone = () => { if (validPhone(phone.value)) phone.value = prettyPhone(phone.value) }
 /** Кнопка «×» исчезает вместе с позицией: фокус переходит на соседнюю или на первое поле. */
 const drop = async (id, i) => {
   remove(id)
@@ -69,7 +66,7 @@ const pageName = computed(() => {
   }[props.source] || props.source
 })
 const err = computed(() => !tried.value ? {} : {
-  phone: okPhone(phone.value) ? '' : shortMobile(phone.value) ? L('В номере не хватает цифры', 'One digit is missing') : L('Укажите телефон — не меньше 10 цифр', 'Enter a phone number, at least 10 digits'),
+  phone: validPhone(phone.value) ? '' : shortMobile(phone.value) ? L('В номере не хватает цифры', 'One digit is missing') : L('Укажите телефон — не меньше 10 цифр', 'Enter a phone number, at least 10 digits'),
   email: !shown.value.email || validEmail(shown.value.email) ? '' : L('Проверьте адрес почты', 'Check the email address'),
   agree: agree.value ? '' : L('Нужно согласие на обработку данных', 'Your consent is required'),
 })
